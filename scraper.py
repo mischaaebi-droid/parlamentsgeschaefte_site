@@ -52,16 +52,85 @@ def hole_aktuelle_geschaefte():
                 page.remove_listener("response", handle_response)
                 continue
 
-            text = responses[-1]
 
-            # Die Felder stehen in der Curia-Vista-Antwort direkt hintereinander.
-            affairs = re.findall(
-                r'"PdAffairId":"(\d+)",'
-                r'"PdAffairIdFormatted":"([^"]+)",'
-                r'"PdAffairTypeId":"([^"]*)",'
-                r'"PdAffairTypeName":"([^"]*)"',
-                text
-            )
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+            
+            affairs = []
+
+            def extrahiere(obj):
+                if isinstance(obj, dict):
+                    if all(k in obj for k in (
+                        "PdAffairId",
+                        "PdAffairIdFormatted",
+                        "PdAffairTypeId",
+                        "PdAffairTypeName"
+                    )):
+                        if str(obj["PdAffairId"]).isdigit():
+                            affairs.append((
+                                str(obj["PdAffairId"]),
+                                str(obj["PdAffairIdFormatted"]),
+                                str(obj["PdAffairTypeId"] or ""),
+                                str(obj["PdAffairTypeName"] or "")
+                            ))
+
+                    for value in obj.values():
+                        extrahiere(value)
+
+                elif isinstance(obj, list):
+                    for value in obj:
+                        extrahiere(value)
+
+                elif isinstance(obj, str):
+                    if obj.strip().startswith(("{", "[")):
+                        try:
+                            extrahiere(json.loads(obj))
+                        except (ValueError, TypeError):
+                            pass
+
+            for text in responses:
+                try:
+                    extrahiere(json.loads(text))
+                except (ValueError, TypeError):
+                    pass
+
+            
+            if not affairs and seite == 0:
+                print("DIAGNOSE: Keine Geschäfte erkannt.")
+                print(f"Aktuelle URL: {page.url}")
+                print(f"Seitentitel: {page.title()}")
+                print(f"Anzahl Antworten: {len(responses)}")
+
+                for nr, text in enumerate(responses):
+                    print(f"Antwort {nr}: {len(text)} Zeichen")
+                    pos = text.find("PdAffairId")
+
+                    if pos >= 0:
+                        print("PdAffairId gefunden!")
+                        print(text[max(0, pos - 300):pos + 2500])
+                    else:
+                        print("PdAffairId NICHT gefunden.")
+                        print(text[:2000])
+
+                print("Sichtbarer Seiteninhalt:")
+                print(page.locator("body").inner_text()[:4000])
+
+
+
+
+
 
             neu_auf_seite = 0
             for affair_id, formatted_id, type_id, type_name in affairs:
