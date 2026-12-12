@@ -1,7 +1,99 @@
 [
   {
+    "id": 20270018,
+    "updated": "2026-12-11T17:03:54Z",
+    "affairType": {
+      "abbreviation": "BRG",
+      "id": 1,
+      "name": "Geschäft des Bundesrates"
+    },
+    "deposit": {
+      "date": "2026-12-11T00:00:00Z",
+      "legislativePeriod": 52,
+      "session": "5216"
+    },
+    "descriptors": [],
+    "drafts": [
+      {
+        "consultation": {
+          "resolutions": []
+        },
+        "federalCouncilProposal": {},
+        "index": 0,
+        "links": [],
+        "preConsultations": [],
+        "references": [
+          {
+            "date": "/Date(1796943600000+0100)/",
+            "publication": {
+              "isOldFormat": false,
+              "type": {
+                "id": 1,
+                "name": "Bundesblatt",
+                "shortName": "BBl"
+              }
+            },
+            "type": {
+              "id": 1,
+              "name": "Beratungsgegenstand / Entwurf"
+            }
+          }
+        ],
+        "relatedDepartments": [
+          {
+            "abbreviation": "BK",
+            "id": 10,
+            "name": "Bundeskanzlei",
+            "leading": true
+          }
+        ],
+        "states": [
+          {
+            "date": "/Date(1796857200000+0100)/",
+            "id": 201,
+            "name": "Angemeldet"
+          },
+          {
+            "date": "/Date(1796943600000+0100)/",
+            "id": 202,
+            "name": "Eingereicht"
+          }
+        ],
+        "texts": []
+      }
+    ],
+    "language": "de",
+    "relatedAffairs": [],
+    "roles": [],
+    "shortId": "27.018",
+    "state": {
+      "id": 202,
+      "name": "Eingereicht",
+      "doneKey": "0",
+      "newKey": 1
+    },
+    "texts": [
+      {
+        "type": {
+          "id": 1,
+          "name": "Titel des Geschäftes"
+        },
+        "value": "Publikationsgesetzes. Änderung"
+      }
+    ],
+    "title": "Publikationsgesetzes. Änderung",
+    "_site": {
+      "formatted_id": "27.018",
+      "type_id": "1",
+      "type_name": "Geschäft des Bundesrates",
+      "curia_rank": 1,
+      "fetched_at": "2026-12-12T01:29:56.149979+00:00"
+    }
+  },
+  {
     "id": 20264791,
-    "updated": "2026-12-10T15:03:29Z",
+    "updated": "2026-12-11T10:13:58Z",
+    "additionalIndexing": "2831;34",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -120,13 +212,14 @@
       "formatted_id": "26.4791",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 1,
-      "fetched_at": "2026-12-11T01:32:45.034408+00:00"
+      "curia_rank": 2,
+      "fetched_at": "2026-12-12T01:29:57.248604+00:00"
     }
   },
   {
     "id": 20264790,
-    "updated": "2026-12-10T13:05:08Z",
+    "updated": "2026-12-11T10:11:25Z",
+    "additionalIndexing": "2811;10;08",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -301,13 +394,14 @@
       "formatted_id": "26.4790",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 2,
-      "fetched_at": "2026-12-11T01:32:45.638380+00:00"
+      "curia_rank": 3,
+      "fetched_at": "2026-12-12T01:29:57.780361+00:00"
     }
   },
   {
     "id": 20264789,
-    "updated": "2026-12-10T15:02:22Z",
+    "updated": "2026-12-11T10:08:01Z",
+    "additionalIndexing": "04;24;52;08",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -400,13 +494,14 @@
       "formatted_id": "26.4789",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 3,
-      "fetched_at": "2026-12-11T01:32:46.164436+00:00"
+      "curia_rank": 4,
+      "fetched_at": "2026-12-12T01:29:58.618243+00:00"
     }
   },
   {
     "id": 20264788,
-    "updated": "2026-12-10T14:57:59Z",
+    "updated": "2026-12-11T10:05:07Z",
+    "additionalIndexing": "34;15;04",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -1511,13 +1606,14 @@
       "formatted_id": "26.4788",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 4,
-      "fetched_at": "2026-12-11T01:32:46.764289+00:00"
+      "curia_rank": 5,
+      "fetched_at": "2026-12-12T01:29:59.234613+00:00"
     }
   },
   {
     "id": 20264787,
-    "updated": "2026-12-10T10:53:32Z",
+    "updated": "2026-12-11T10:02:43Z",
+    "additionalIndexing": "1216;12;24",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -1706,8 +1802,8 @@
       "formatted_id": "26.4787",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 5,
-      "fetched_at": "2026-12-11T01:32:47.310081+00:00"
+      "curia_rank": 6,
+      "fetched_at": "2026-12-12T01:29:59.789652+00:00"
     }
   },
   {
@@ -1812,13 +1908,14 @@
       "formatted_id": "26.4786",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 6,
-      "fetched_at": "2026-12-11T01:32:47.873981+00:00"
+      "curia_rank": 7,
+      "fetched_at": "2026-12-12T01:30:00.331939+00:00"
     }
   },
   {
     "id": 20264785,
-    "updated": "2026-12-10T10:11:34Z",
+    "updated": "2026-12-11T09:56:10Z",
+    "additionalIndexing": "52;2841",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -1930,13 +2027,14 @@
       "formatted_id": "26.4785",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 7,
-      "fetched_at": "2026-12-11T01:32:48.437560+00:00"
+      "curia_rank": 8,
+      "fetched_at": "2026-12-12T01:30:00.882076+00:00"
     }
   },
   {
     "id": 20264784,
-    "updated": "2026-12-10T14:56:27Z",
+    "updated": "2026-12-11T09:52:40Z",
+    "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -2048,13 +2146,14 @@
       "formatted_id": "26.4784",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 8,
-      "fetched_at": "2026-12-11T01:32:48.970144+00:00"
+      "curia_rank": 9,
+      "fetched_at": "2026-12-12T01:30:01.405629+00:00"
     }
   },
   {
     "id": 20264783,
-    "updated": "2026-12-10T14:55:47Z",
+    "updated": "2026-12-11T09:50:23Z",
+    "additionalIndexing": "28;2446;32",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -2166,13 +2265,14 @@
       "formatted_id": "26.4783",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 9,
-      "fetched_at": "2026-12-11T01:32:49.487030+00:00"
+      "curia_rank": 10,
+      "fetched_at": "2026-12-12T01:30:01.987047+00:00"
     }
   },
   {
     "id": 20261073,
-    "updated": "2026-12-10T13:15:55Z",
+    "updated": "2026-12-11T09:44:46Z",
+    "additionalIndexing": "2836;24",
     "affairType": {
       "abbreviation": "A",
       "id": 18,
@@ -2284,13 +2384,14 @@
       "formatted_id": "26.1073",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 10,
-      "fetched_at": "2026-12-11T01:32:49.987055+00:00"
+      "curia_rank": 11,
+      "fetched_at": "2026-12-12T01:30:02.505584+00:00"
     }
   },
   {
     "id": 20261072,
-    "updated": "2026-12-10T09:16:36Z",
+    "updated": "2026-12-11T09:41:47Z",
+    "additionalIndexing": "2811",
     "affairType": {
       "abbreviation": "A",
       "id": 18,
@@ -2402,13 +2503,14 @@
       "formatted_id": "26.1072",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 11,
-      "fetched_at": "2026-12-11T01:32:50.558995+00:00"
+      "curia_rank": 12,
+      "fetched_at": "2026-12-12T01:30:03.038014+00:00"
     }
   },
   {
     "id": 20261071,
-    "updated": "2026-12-10T09:07:09Z",
+    "updated": "2026-12-11T09:39:29Z",
+    "additionalIndexing": "PAKET_SCHWEIZ-EU;10;04",
     "affairType": {
       "abbreviation": "A",
       "id": 18,
@@ -2520,8 +2622,8 @@
       "formatted_id": "26.1071",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 12,
-      "fetched_at": "2026-12-11T01:32:51.084843+00:00"
+      "curia_rank": 13,
+      "fetched_at": "2026-12-12T01:30:03.562045+00:00"
     }
   },
   {
@@ -2619,8 +2721,8 @@
       "formatted_id": "26.228",
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
-      "curia_rank": 13,
-      "fetched_at": "2026-12-11T01:32:51.610579+00:00"
+      "curia_rank": 14,
+      "fetched_at": "2026-12-12T01:30:04.189338+00:00"
     }
   },
   {
@@ -2718,13 +2820,13 @@
       "formatted_id": "26.227",
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
-      "curia_rank": 14,
-      "fetched_at": "2026-12-11T01:32:52.119843+00:00"
+      "curia_rank": 15,
+      "fetched_at": "2026-12-12T01:30:04.739883+00:00"
     }
   },
   {
     "id": 20268262,
-    "updated": "2026-12-09T16:52:18Z",
+    "updated": "2026-12-11T14:05:38Z",
     "additionalIndexing": "04;34;15;66",
     "affairType": {
       "abbreviation": "Fra.",
@@ -2769,7 +2871,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -2837,13 +2946,13 @@
       "formatted_id": "26.8262",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 16,
-      "fetched_at": "2026-12-11T01:32:53.187328+00:00"
+      "curia_rank": 17,
+      "fetched_at": "2026-12-12T01:30:05.984673+00:00"
     }
   },
   {
     "id": 20268261,
-    "updated": "2026-12-09T15:38:52Z",
+    "updated": "2026-12-11T14:05:53Z",
     "additionalIndexing": "2811",
     "affairType": {
       "abbreviation": "Fra.",
@@ -2888,7 +2997,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -2956,13 +3072,13 @@
       "formatted_id": "26.8261",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 17,
-      "fetched_at": "2026-12-11T01:32:53.710785+00:00"
+      "curia_rank": 18,
+      "fetched_at": "2026-12-12T01:30:06.490525+00:00"
     }
   },
   {
     "id": 20268260,
-    "updated": "2026-12-09T16:51:57Z",
+    "updated": "2026-12-11T14:06:04Z",
     "additionalIndexing": "66;52",
     "affairType": {
       "abbreviation": "Fra.",
@@ -3007,7 +3123,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -3075,13 +3198,13 @@
       "formatted_id": "26.8260",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 18,
-      "fetched_at": "2026-12-11T01:32:54.267051+00:00"
+      "curia_rank": 19,
+      "fetched_at": "2026-12-12T01:30:07.020630+00:00"
     }
   },
   {
     "id": 20268259,
-    "updated": "2026-12-09T15:39:28Z",
+    "updated": "2026-12-11T14:06:19Z",
     "additionalIndexing": "2811;28;09",
     "affairType": {
       "abbreviation": "Fra.",
@@ -3126,7 +3249,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -3194,13 +3324,13 @@
       "formatted_id": "26.8259",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 19,
-      "fetched_at": "2026-12-11T01:32:54.869366+00:00"
+      "curia_rank": 20,
+      "fetched_at": "2026-12-12T01:30:07.547738+00:00"
     }
   },
   {
     "id": 20268258,
-    "updated": "2026-12-09T15:40:23Z",
+    "updated": "2026-12-11T14:06:30Z",
     "additionalIndexing": "28;32",
     "affairType": {
       "abbreviation": "Fra.",
@@ -3245,7 +3375,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -3313,13 +3450,13 @@
       "formatted_id": "26.8258",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 20,
-      "fetched_at": "2026-12-11T01:32:55.472030+00:00"
+      "curia_rank": 21,
+      "fetched_at": "2026-12-12T01:30:08.181500+00:00"
     }
   },
   {
     "id": 20268257,
-    "updated": "2026-12-09T15:41:55Z",
+    "updated": "2026-12-11T14:06:45Z",
     "additionalIndexing": "08;28;10",
     "affairType": {
       "abbreviation": "Fra.",
@@ -3364,7 +3501,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -3432,13 +3576,13 @@
       "formatted_id": "26.8257",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 21,
-      "fetched_at": "2026-12-11T01:32:56.035983+00:00"
+      "curia_rank": 22,
+      "fetched_at": "2026-12-12T01:30:08.697608+00:00"
     }
   },
   {
     "id": 20268256,
-    "updated": "2026-12-09T16:49:55Z",
+    "updated": "2026-12-11T14:06:56Z",
     "additionalIndexing": "08;1231",
     "affairType": {
       "abbreviation": "Fra.",
@@ -3483,7 +3627,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -3551,13 +3702,13 @@
       "formatted_id": "26.8256",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 22,
-      "fetched_at": "2026-12-11T01:32:56.539555+00:00"
+      "curia_rank": 23,
+      "fetched_at": "2026-12-12T01:30:09.224910+00:00"
     }
   },
   {
     "id": 20268255,
-    "updated": "2026-12-09T11:35:10Z",
+    "updated": "2026-12-11T14:07:01Z",
     "additionalIndexing": "2811",
     "affairType": {
       "abbreviation": "Fra.",
@@ -3602,7 +3753,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -3670,13 +3828,13 @@
       "formatted_id": "26.8255",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 23,
-      "fetched_at": "2026-12-11T01:32:57.059754+00:00"
+      "curia_rank": 24,
+      "fetched_at": "2026-12-12T01:30:09.922080+00:00"
     }
   },
   {
     "id": 20268254,
-    "updated": "2026-12-09T11:34:50Z",
+    "updated": "2026-12-11T14:07:22Z",
     "additionalIndexing": "48;09",
     "affairType": {
       "abbreviation": "Fra.",
@@ -3721,7 +3879,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -3789,13 +3954,13 @@
       "formatted_id": "26.8254",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 24,
-      "fetched_at": "2026-12-11T01:32:57.664463+00:00"
+      "curia_rank": 25,
+      "fetched_at": "2026-12-12T01:30:10.502871+00:00"
     }
   },
   {
     "id": 20268253,
-    "updated": "2026-12-09T11:34:19Z",
+    "updated": "2026-12-11T14:07:32Z",
     "additionalIndexing": "34;08",
     "affairType": {
       "abbreviation": "Fra.",
@@ -3840,7 +4005,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "BK",
+            "id": 10,
+            "name": "Bundeskanzlei",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -3908,13 +4080,13 @@
       "formatted_id": "26.8253",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 25,
-      "fetched_at": "2026-12-11T01:32:58.223215+00:00"
+      "curia_rank": 26,
+      "fetched_at": "2026-12-12T01:30:11.141894+00:00"
     }
   },
   {
     "id": 20268252,
-    "updated": "2026-12-09T11:33:18Z",
+    "updated": "2026-12-11T14:08:03Z",
     "additionalIndexing": "2811;09",
     "affairType": {
       "abbreviation": "Fra.",
@@ -3959,7 +4131,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -4027,13 +4206,13 @@
       "formatted_id": "26.8252",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 26,
-      "fetched_at": "2026-12-11T01:32:58.788850+00:00"
+      "curia_rank": 27,
+      "fetched_at": "2026-12-12T01:30:11.701367+00:00"
     }
   },
   {
     "id": 20268251,
-    "updated": "2026-12-10T12:07:04Z",
+    "updated": "2026-12-11T14:08:18Z",
     "additionalIndexing": "48;44;09",
     "affairType": {
       "abbreviation": "Fra.",
@@ -4078,7 +4257,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -4146,13 +4332,13 @@
       "formatted_id": "26.8251",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 27,
-      "fetched_at": "2026-12-11T01:32:59.295150+00:00"
+      "curia_rank": 28,
+      "fetched_at": "2026-12-12T01:30:12.253239+00:00"
     }
   },
   {
     "id": 20268250,
-    "updated": "2026-12-10T17:26:11Z",
+    "updated": "2026-12-11T14:08:24Z",
     "additionalIndexing": "15;2841;28",
     "affairType": {
       "abbreviation": "Fra.",
@@ -4197,7 +4383,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -4265,13 +4458,13 @@
       "formatted_id": "26.8250",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 28,
-      "fetched_at": "2026-12-11T01:32:59.837110+00:00"
+      "curia_rank": 29,
+      "fetched_at": "2026-12-12T01:30:12.756726+00:00"
     }
   },
   {
     "id": 20268249,
-    "updated": "2026-12-09T11:31:04Z",
+    "updated": "2026-12-11T14:08:44Z",
     "additionalIndexing": "28;48",
     "affairType": {
       "abbreviation": "Fra.",
@@ -4316,7 +4509,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -4369,7 +4569,7 @@
           "id": 5,
           "name": "Eingereichter Text"
         },
-        "value": "<p>Gemäss Behindertengleichstellungsgesetz hätten bestehende Bushaltestellen bis Ende 2023 hindernisfrei angepasst werden müssen. Laut BAV-Standbericht vom September 2026 sind aber immer noch 42 Prozent der Bushaltekanten weder autonom noch mit Personalhilfe zugänglich. Welche Massnahmen ergreift der Bund, um die ausstehenden Anpassungen durch Kantone und Gemeinden zu beschleunigen? Ist er bereit, in Form einer Liste Transparenz darüber zu schaffen, welche Haltekanten bis wann angepasst werden?</p>"
+        "value": "<p>Gemäss Behindertengleichstellungsgesetz hätten bestehende Bushaltestellen bis Ende 2023 hindernisfrei angepasst werden müssen. Laut BAV-Standbericht vom September 2026 sind aber immer noch 42 Prozent der Bushaltekanten weder autonom noch mit Personalhilfe zugänglich.&nbsp;<br>- Welche Massnahmen ergreift der Bund, um die ausstehenden Anpassungen durch Kantone und Gemeinden zu beschleunigen?&nbsp;<br>- Ist er bereit, in Form einer Liste Transparenz darüber zu schaffen, welche Haltekanten bis wann angepasst werden?</p>"
       },
       {
         "type": {
@@ -4384,13 +4584,13 @@
       "formatted_id": "26.8249",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 29,
-      "fetched_at": "2026-12-11T01:33:00.396287+00:00"
+      "curia_rank": 30,
+      "fetched_at": "2026-12-12T01:30:13.260332+00:00"
     }
   },
   {
     "id": 20268248,
-    "updated": "2026-12-09T11:30:39Z",
+    "updated": "2026-12-11T14:08:49Z",
     "additionalIndexing": "48;28",
     "affairType": {
       "abbreviation": "Fra.",
@@ -4435,7 +4635,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -4488,7 +4695,7 @@
           "id": 5,
           "name": "Eingereichter Text"
         },
-        "value": "<p>Am runden Tisch zur BehiG-Umsetzung im ÖV kam 2026 kein verbindliches Commitment von Bund, Kantonen, Gemeinden und Verkehrsunternehmen zustande. Wie will der Bund darauf hinwirken, dass die jährlichen Treffen zu einem gemeinsamen Umsetzungsprogramm mit verbindlichen Zielen und Fristen führen, damit der gesetzliche Auftrag zur Barrierefreiheit endlich erfüllt wird? Welche Gremien und Fachstellen könnte der Bund für die Koordination und Unterstützung (Know-how-Transfer, Best Practice) einbinden?</p>"
+        "value": "<p>Am runden Tisch zur BehiG-Umsetzung im ÖV kam 2026 kein verbindliches Commitment von Bund, Kantonen, Gemeinden und Verkehrsunternehmen zustande.&nbsp;<br>- Wie will der Bund darauf hinwirken, dass die jährlichen Treffen zu einem gemeinsamen Umsetzungsprogramm mit verbindlichen Zielen und Fristen führen, damit der gesetzliche Auftrag zur Barrierefreiheit endlich erfüllt wird?&nbsp;<br>- Welche Gremien und Fachstellen könnte der Bund für die Koordination und Unterstützung (Know-how-Transfer, Best Practice) einbinden?</p>"
       },
       {
         "type": {
@@ -4503,13 +4710,13 @@
       "formatted_id": "26.8248",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 30,
-      "fetched_at": "2026-12-11T01:33:00.947687+00:00"
+      "curia_rank": 31,
+      "fetched_at": "2026-12-12T01:30:13.766263+00:00"
     }
   },
   {
     "id": 20268247,
-    "updated": "2026-12-09T11:30:03Z",
+    "updated": "2026-12-11T14:31:53Z",
     "additionalIndexing": "421;04",
     "affairType": {
       "abbreviation": "Fra.",
@@ -4614,7 +4821,7 @@
           "id": 5,
           "name": "Eingereichter Text"
         },
-        "value": "<p>Kurz vor Fristende wurden zum Geschäft 26.023 Stabilisierung/Weiterentwicklung der Beziehungen Schweiz-EU knapp 100 Einzelanträge <strong>auf Papier</strong> eingereicht. Wieviele zusätzliche Stunden Aufwand und Kosten sind dadurch dem Parlamentsdienst, dem Büro und weiteren Verwaltungsstellen entstanden? Dies interessiert insbesondere, da offensichtlich zahlreiche Anträge unsorgfältig formuliert sind und kaum einer konkreten Bestimmung zugeordnet werden können, da es sich vielmehr um Prüfungsanträge handelt.&nbsp;</p>"
+        "value": "<p>Kurz vor Fristende wurden zum Geschäft 26.023 Stabilisierung/Weiterentwicklung der Beziehungen Schweiz-EU knapp 100 Einzelanträge <strong>auf Papier</strong> eingereicht.&nbsp;<br>Wieviele zusätzliche Stunden Aufwand und Kosten sind dadurch dem Parlamentsdienst, dem Büro und weiteren Verwaltungsstellen entstanden?&nbsp;<br>Dies interessiert insbesondere, da offensichtlich zahlreiche Anträge unsorgfältig formuliert sind und kaum einer konkreten Bestimmung zugeordnet werden können, da es sich vielmehr um Prüfungsanträge handelt.&nbsp;</p>"
       },
       {
         "type": {
@@ -4629,13 +4836,13 @@
       "formatted_id": "26.8247",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 31,
-      "fetched_at": "2026-12-11T01:33:01.449451+00:00"
+      "curia_rank": 32,
+      "fetched_at": "2026-12-12T01:30:14.448679+00:00"
     }
   },
   {
     "id": 20268246,
-    "updated": "2026-12-09T11:27:03Z",
+    "updated": "2026-12-11T14:09:20Z",
     "additionalIndexing": "2811;09",
     "affairType": {
       "abbreviation": "Fra.",
@@ -4680,7 +4887,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -4748,13 +4962,13 @@
       "formatted_id": "26.8246",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 32,
-      "fetched_at": "2026-12-11T01:33:01.956490+00:00"
+      "curia_rank": 33,
+      "fetched_at": "2026-12-12T01:30:15.013831+00:00"
     }
   },
   {
     "id": 20268245,
-    "updated": "2026-12-09T11:26:13Z",
+    "updated": "2026-12-11T14:09:35Z",
     "additionalIndexing": "34;04;15",
     "affairType": {
       "abbreviation": "Fra.",
@@ -4799,7 +5013,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -4867,13 +5088,13 @@
       "formatted_id": "26.8245",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 33,
-      "fetched_at": "2026-12-11T01:33:02.452753+00:00"
+      "curia_rank": 34,
+      "fetched_at": "2026-12-12T01:30:15.653162+00:00"
     }
   },
   {
     "id": 20268244,
-    "updated": "2026-12-10T17:26:32Z",
+    "updated": "2026-12-11T14:09:52Z",
     "additionalIndexing": "08;28",
     "affairType": {
       "abbreviation": "Fra.",
@@ -4918,7 +5139,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -4986,13 +5214,13 @@
       "formatted_id": "26.8244",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 34,
-      "fetched_at": "2026-12-11T01:33:02.952522+00:00"
+      "curia_rank": 35,
+      "fetched_at": "2026-12-12T01:30:16.328757+00:00"
     }
   },
   {
     "id": 20268243,
-    "updated": "2026-12-09T11:22:44Z",
+    "updated": "2026-12-11T14:10:13Z",
     "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Fra.",
@@ -5037,7 +5265,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -5090,7 +5325,7 @@
           "id": 5,
           "name": "Eingereichter Text"
         },
-        "value": "<p>Der Bundesrat hat in der Fragestunde vom 7. Dezember bestätigt, dass eine Genehmigung der neuen Tarifstruktur für die Physiotherapie bis Ende Jahr nicht mehr möglich ist. Ist er bereit, die gewonnene Zeit zu nutzen, um die tariflichen Fehlanreize, die Einhaltung der WZW-Kriterien und die Auswirkungen auf die Versorgungssicherheit vertieft zu prüfen und die Tarifstruktur zur Überarbeitung zurückzuweisen?</p>"
+        "value": "<p>Der Bundesrat hat in der Fragestunde vom 7. Dezember bestätigt, dass eine Genehmigung der neuen Tarifstruktur für die Physiotherapie bis Ende Jahr nicht mehr möglich ist.&nbsp;<br>Ist er bereit, die gewonnene Zeit zu nutzen, um die tariflichen Fehlanreize, die Einhaltung der WZW-Kriterien und die Auswirkungen auf die Versorgungssicherheit vertieft zu prüfen und die Tarifstruktur zur Überarbeitung zurückzuweisen?</p>"
       },
       {
         "type": {
@@ -5105,13 +5340,13 @@
       "formatted_id": "26.8243",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 35,
-      "fetched_at": "2026-12-11T01:33:03.501602+00:00"
+      "curia_rank": 36,
+      "fetched_at": "2026-12-12T01:30:16.837845+00:00"
     }
   },
   {
     "id": 20268242,
-    "updated": "2026-12-09T11:22:18Z",
+    "updated": "2026-12-11T14:10:29Z",
     "additionalIndexing": "34;28;09",
     "affairType": {
       "abbreviation": "Fra.",
@@ -5156,7 +5391,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -5224,13 +5466,13 @@
       "formatted_id": "26.8242",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 36,
-      "fetched_at": "2026-12-11T01:33:04.075620+00:00"
+      "curia_rank": 37,
+      "fetched_at": "2026-12-12T01:30:17.509329+00:00"
     }
   },
   {
     "id": 20268241,
-    "updated": "2026-12-09T15:42:25Z",
+    "updated": "2026-12-11T15:18:44Z",
     "additionalIndexing": "2811",
     "affairType": {
       "abbreviation": "Fra.",
@@ -5275,7 +5517,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -5343,13 +5592,13 @@
       "formatted_id": "26.8241",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 37,
-      "fetched_at": "2026-12-11T01:33:05.050077+00:00"
+      "curia_rank": 38,
+      "fetched_at": "2026-12-12T01:30:18.018131+00:00"
     }
   },
   {
     "id": 20268240,
-    "updated": "2026-12-10T17:26:47Z",
+    "updated": "2026-12-11T15:18:18Z",
     "additionalIndexing": "08;24",
     "affairType": {
       "abbreviation": "Fra.",
@@ -5394,7 +5643,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "WBF",
+            "id": 8,
+            "name": "Departement für Wirtschaft, Bildung und Forschung",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -5462,13 +5718,13 @@
       "formatted_id": "26.8240",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 38,
-      "fetched_at": "2026-12-11T01:33:05.769296+00:00"
+      "curia_rank": 39,
+      "fetched_at": "2026-12-12T01:30:18.562069+00:00"
     }
   },
   {
     "id": 20268239,
-    "updated": "2026-12-10T08:55:53Z",
+    "updated": "2026-12-11T15:17:47Z",
     "additionalIndexing": "09;08",
     "affairType": {
       "abbreviation": "Fra.",
@@ -5513,7 +5769,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -5581,13 +5844,13 @@
       "formatted_id": "26.8239",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 39,
-      "fetched_at": "2026-12-11T01:33:06.334436+00:00"
+      "curia_rank": 40,
+      "fetched_at": "2026-12-12T01:30:19.115523+00:00"
     }
   },
   {
     "id": 20268238,
-    "updated": "2026-12-09T15:42:41Z",
+    "updated": "2026-12-11T15:17:22Z",
     "additionalIndexing": "2836;15;2446",
     "affairType": {
       "abbreviation": "Fra.",
@@ -5632,7 +5895,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -5700,13 +5970,13 @@
       "formatted_id": "26.8238",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 40,
-      "fetched_at": "2026-12-11T01:33:06.851312+00:00"
+      "curia_rank": 41,
+      "fetched_at": "2026-12-12T01:30:19.673037+00:00"
     }
   },
   {
     "id": 20268237,
-    "updated": "2026-12-09T11:19:04Z",
+    "updated": "2026-12-11T15:16:56Z",
     "additionalIndexing": "66;52",
     "affairType": {
       "abbreviation": "Fra.",
@@ -5751,7 +6021,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -5819,13 +6096,13 @@
       "formatted_id": "26.8237",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 41,
-      "fetched_at": "2026-12-11T01:33:07.406133+00:00"
+      "curia_rank": 42,
+      "fetched_at": "2026-12-12T01:30:20.247053+00:00"
     }
   },
   {
     "id": 20268236,
-    "updated": "2026-12-09T15:46:59Z",
+    "updated": "2026-12-11T15:16:31Z",
     "additionalIndexing": "66;2846",
     "affairType": {
       "abbreviation": "Fra.",
@@ -5870,7 +6147,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -5938,13 +6222,13 @@
       "formatted_id": "26.8236",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 42,
-      "fetched_at": "2026-12-11T01:33:07.989221+00:00"
+      "curia_rank": 43,
+      "fetched_at": "2026-12-12T01:30:20.758469+00:00"
     }
   },
   {
     "id": 20268235,
-    "updated": "2026-12-09T15:48:01Z",
+    "updated": "2026-12-11T15:16:10Z",
     "additionalIndexing": "66;15",
     "affairType": {
       "abbreviation": "Fra.",
@@ -5989,7 +6273,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -6057,13 +6348,13 @@
       "formatted_id": "26.8235",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 43,
-      "fetched_at": "2026-12-11T01:33:08.591193+00:00"
+      "curia_rank": 44,
+      "fetched_at": "2026-12-12T01:30:21.292610+00:00"
     }
   },
   {
     "id": 20268234,
-    "updated": "2026-12-10T15:02:17Z",
+    "updated": "2026-12-11T15:15:39Z",
     "additionalIndexing": "08",
     "affairType": {
       "abbreviation": "Fra.",
@@ -6108,7 +6399,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -6176,13 +6474,13 @@
       "formatted_id": "26.8234",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 44,
-      "fetched_at": "2026-12-11T01:33:09.103413+00:00"
+      "curia_rank": 45,
+      "fetched_at": "2026-12-12T01:30:21.964064+00:00"
     }
   },
   {
     "id": 20268233,
-    "updated": "2026-12-10T14:03:37Z",
+    "updated": "2026-12-11T15:15:01Z",
     "additionalIndexing": "34;28;1216",
     "affairType": {
       "abbreviation": "Fra.",
@@ -6227,7 +6525,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -6295,13 +6600,13 @@
       "formatted_id": "26.8233",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 45,
-      "fetched_at": "2026-12-11T01:33:09.674715+00:00"
+      "curia_rank": 46,
+      "fetched_at": "2026-12-12T01:30:22.473127+00:00"
     }
   },
   {
     "id": 20268232,
-    "updated": "2026-12-10T17:30:10Z",
+    "updated": "2026-12-11T15:14:25Z",
     "additionalIndexing": "48;28",
     "affairType": {
       "abbreviation": "Fra.",
@@ -6346,7 +6651,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -6414,13 +6726,13 @@
       "formatted_id": "26.8232",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 46,
-      "fetched_at": "2026-12-11T01:33:10.219328+00:00"
+      "curia_rank": 47,
+      "fetched_at": "2026-12-12T01:30:22.987496+00:00"
     }
   },
   {
     "id": 20268231,
-    "updated": "2026-12-09T11:12:48Z",
+    "updated": "2026-12-11T15:13:54Z",
     "additionalIndexing": "34;09;15",
     "affairType": {
       "abbreviation": "Fra.",
@@ -6465,7 +6777,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "VBS",
+            "id": 6,
+            "name": "Departement für Verteidigung, Bevölkerungsschutz und Sport",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -6533,13 +6852,13 @@
       "formatted_id": "26.8231",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 47,
-      "fetched_at": "2026-12-11T01:33:10.874639+00:00"
+      "curia_rank": 48,
+      "fetched_at": "2026-12-12T01:30:23.494513+00:00"
     }
   },
   {
     "id": 20268230,
-    "updated": "2026-12-10T14:04:28Z",
+    "updated": "2026-12-11T15:13:19Z",
     "additionalIndexing": "34;04;32",
     "affairType": {
       "abbreviation": "Fra.",
@@ -6584,7 +6903,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EFD",
+            "id": 7,
+            "name": "Finanzdepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -6652,13 +6978,13 @@
       "formatted_id": "26.8230",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 48,
-      "fetched_at": "2026-12-11T01:33:11.429510+00:00"
+      "curia_rank": 49,
+      "fetched_at": "2026-12-12T01:30:24.003555+00:00"
     }
   },
   {
     "id": 20268229,
-    "updated": "2026-12-10T11:31:16Z",
+    "updated": "2026-12-11T15:12:48Z",
     "additionalIndexing": "34;04",
     "affairType": {
       "abbreviation": "Fra.",
@@ -6703,7 +7029,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EFD",
+            "id": 7,
+            "name": "Finanzdepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -6771,13 +7104,13 @@
       "formatted_id": "26.8229",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 49,
-      "fetched_at": "2026-12-11T01:33:11.999257+00:00"
+      "curia_rank": 50,
+      "fetched_at": "2026-12-12T01:30:24.511306+00:00"
     }
   },
   {
     "id": 20268228,
-    "updated": "2026-12-09T11:23:45Z",
+    "updated": "2026-12-11T15:12:22Z",
     "additionalIndexing": "2811",
     "affairType": {
       "abbreviation": "Fra.",
@@ -6822,7 +7155,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -6890,13 +7230,13 @@
       "formatted_id": "26.8228",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 50,
-      "fetched_at": "2026-12-11T01:33:12.578676+00:00"
+      "curia_rank": 51,
+      "fetched_at": "2026-12-12T01:30:25.037735+00:00"
     }
   },
   {
     "id": 20268227,
-    "updated": "2026-12-09T11:08:58Z",
+    "updated": "2026-12-11T15:11:56Z",
     "additionalIndexing": "52;48;55;15;2846",
     "affairType": {
       "abbreviation": "Fra.",
@@ -6941,7 +7281,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -7009,13 +7356,13 @@
       "formatted_id": "26.8227",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 51,
-      "fetched_at": "2026-12-11T01:33:13.093642+00:00"
+      "curia_rank": 52,
+      "fetched_at": "2026-12-12T01:30:25.545267+00:00"
     }
   },
   {
     "id": 20268226,
-    "updated": "2026-12-09T13:38:36Z",
+    "updated": "2026-12-11T15:11:35Z",
     "additionalIndexing": "34;04",
     "affairType": {
       "abbreviation": "Fra.",
@@ -7060,7 +7407,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EFD",
+            "id": 7,
+            "name": "Finanzdepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -7128,13 +7482,13 @@
       "formatted_id": "26.8226",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 52,
-      "fetched_at": "2026-12-11T01:33:13.642015+00:00"
+      "curia_rank": 53,
+      "fetched_at": "2026-12-12T01:30:26.088271+00:00"
     }
   },
   {
     "id": 20268225,
-    "updated": "2026-12-09T11:07:25Z",
+    "updated": "2026-12-11T15:11:05Z",
     "additionalIndexing": "52",
     "affairType": {
       "abbreviation": "Fra.",
@@ -7179,7 +7533,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -7247,13 +7608,13 @@
       "formatted_id": "26.8225",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 53,
-      "fetched_at": "2026-12-11T01:33:14.184007+00:00"
+      "curia_rank": 54,
+      "fetched_at": "2026-12-12T01:30:26.691588+00:00"
     }
   },
   {
     "id": 20268224,
-    "updated": "2026-12-09T13:31:33Z",
+    "updated": "2026-12-11T15:10:39Z",
     "additionalIndexing": "34;421;04",
     "affairType": {
       "abbreviation": "Fra.",
@@ -7298,7 +7659,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -7366,13 +7734,13 @@
       "formatted_id": "26.8224",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 54,
-      "fetched_at": "2026-12-11T01:33:14.841914+00:00"
+      "curia_rank": 55,
+      "fetched_at": "2026-12-12T01:30:27.352574+00:00"
     }
   },
   {
     "id": 20268223,
-    "updated": "2026-12-09T11:04:34Z",
+    "updated": "2026-12-11T15:10:13Z",
     "additionalIndexing": "15;1231",
     "affairType": {
       "abbreviation": "Fra.",
@@ -7417,7 +7785,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "WBF",
+            "id": 8,
+            "name": "Departement für Wirtschaft, Bildung und Forschung",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -7485,13 +7860,13 @@
       "formatted_id": "26.8223",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 55,
-      "fetched_at": "2026-12-11T01:33:15.434190+00:00"
+      "curia_rank": 56,
+      "fetched_at": "2026-12-12T01:30:27.963890+00:00"
     }
   },
   {
     "id": 20268222,
-    "updated": "2026-12-09T11:05:00Z",
+    "updated": "2026-12-11T15:09:46Z",
     "additionalIndexing": "1231;09;15",
     "affairType": {
       "abbreviation": "Fra.",
@@ -7536,7 +7911,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "WBF",
+            "id": 8,
+            "name": "Departement für Wirtschaft, Bildung und Forschung",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -7604,13 +7986,13 @@
       "formatted_id": "26.8222",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 56,
-      "fetched_at": "2026-12-11T01:33:16.008401+00:00"
+      "curia_rank": 57,
+      "fetched_at": "2026-12-12T01:30:28.472252+00:00"
     }
   },
   {
     "id": 20268221,
-    "updated": "2026-12-09T11:00:48Z",
+    "updated": "2026-12-11T15:09:25Z",
     "additionalIndexing": "48;52",
     "affairType": {
       "abbreviation": "Fra.",
@@ -7655,7 +8037,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -7723,13 +8112,13 @@
       "formatted_id": "26.8221",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 57,
-      "fetched_at": "2026-12-11T01:33:16.523824+00:00"
+      "curia_rank": 58,
+      "fetched_at": "2026-12-12T01:30:28.998237+00:00"
     }
   },
   {
     "id": 20268220,
-    "updated": "2026-12-10T17:32:02Z",
+    "updated": "2026-12-11T15:08:54Z",
     "additionalIndexing": "2831;04;36",
     "affairType": {
       "abbreviation": "Fra.",
@@ -7774,7 +8163,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "BK",
+            "id": 10,
+            "name": "Bundeskanzlei",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -7842,13 +8238,13 @@
       "formatted_id": "26.8220",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 58,
-      "fetched_at": "2026-12-11T01:33:17.161874+00:00"
+      "curia_rank": 59,
+      "fetched_at": "2026-12-12T01:30:29.552770+00:00"
     }
   },
   {
     "id": 20268219,
-    "updated": "2026-12-09T10:59:28Z",
+    "updated": "2026-12-11T15:08:28Z",
     "additionalIndexing": "52;2846",
     "affairType": {
       "abbreviation": "Fra.",
@@ -7893,7 +8289,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -7961,13 +8364,13 @@
       "formatted_id": "26.8219",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 59,
-      "fetched_at": "2026-12-11T01:33:17.714928+00:00"
+      "curia_rank": 60,
+      "fetched_at": "2026-12-12T01:30:30.188819+00:00"
     }
   },
   {
     "id": 20268218,
-    "updated": "2026-12-10T10:25:00Z",
+    "updated": "2026-12-11T15:07:57Z",
     "additionalIndexing": "36;04",
     "affairType": {
       "abbreviation": "Fra.",
@@ -8012,7 +8415,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "WBF",
+            "id": 8,
+            "name": "Departement für Wirtschaft, Bildung und Forschung",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -8080,13 +8490,13 @@
       "formatted_id": "26.8218",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 60,
-      "fetched_at": "2026-12-11T01:33:18.350615+00:00"
+      "curia_rank": 61,
+      "fetched_at": "2026-12-12T01:30:30.704899+00:00"
     }
   },
   {
     "id": 20268217,
-    "updated": "2026-12-10T10:48:31Z",
+    "updated": "2026-12-11T15:07:31Z",
     "additionalIndexing": "24;08;52",
     "affairType": {
       "abbreviation": "Fra.",
@@ -8131,7 +8541,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -8199,13 +8616,13 @@
       "formatted_id": "26.8217",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 61,
-      "fetched_at": "2026-12-11T01:33:18.840530+00:00"
+      "curia_rank": 62,
+      "fetched_at": "2026-12-12T01:30:31.240271+00:00"
     }
   },
   {
     "id": 20268216,
-    "updated": "2026-12-10T17:32:18Z",
+    "updated": "2026-12-11T15:06:09Z",
     "additionalIndexing": "10;2811;48;1231",
     "affairType": {
       "abbreviation": "Fra.",
@@ -8250,7 +8667,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -8318,13 +8742,13 @@
       "formatted_id": "26.8216",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 62,
-      "fetched_at": "2026-12-11T01:33:19.432867+00:00"
+      "curia_rank": 63,
+      "fetched_at": "2026-12-12T01:30:31.803375+00:00"
     }
   },
   {
     "id": 20268215,
-    "updated": "2026-12-09T15:48:21Z",
+    "updated": "2026-12-11T15:04:58Z",
     "additionalIndexing": "08;1231",
     "affairType": {
       "abbreviation": "Fra.",
@@ -8369,7 +8793,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -8437,13 +8868,13 @@
       "formatted_id": "26.8215",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 63,
-      "fetched_at": "2026-12-11T01:33:20.198976+00:00"
+      "curia_rank": 64,
+      "fetched_at": "2026-12-12T01:30:32.311256+00:00"
     }
   },
   {
     "id": 20268214,
-    "updated": "2026-12-10T17:32:33Z",
+    "updated": "2026-12-11T15:02:08Z",
     "additionalIndexing": "34;09;04",
     "affairType": {
       "abbreviation": "Fra.",
@@ -8488,7 +8919,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "VBS",
+            "id": 6,
+            "name": "Departement für Verteidigung, Bevölkerungsschutz und Sport",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -8556,13 +8994,13 @@
       "formatted_id": "26.8214",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 64,
-      "fetched_at": "2026-12-11T01:33:20.789508+00:00"
+      "curia_rank": 65,
+      "fetched_at": "2026-12-12T01:30:32.852878+00:00"
     }
   },
   {
     "id": 20268213,
-    "updated": "2026-12-10T17:35:00Z",
+    "updated": "2026-12-11T15:01:37Z",
     "additionalIndexing": "28;2836",
     "affairType": {
       "abbreviation": "Fra.",
@@ -8607,7 +9045,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -8675,13 +9120,13 @@
       "formatted_id": "26.8213",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 65,
-      "fetched_at": "2026-12-11T01:33:21.349248+00:00"
+      "curia_rank": 66,
+      "fetched_at": "2026-12-12T01:30:33.369279+00:00"
     }
   },
   {
     "id": 20268212,
-    "updated": "2026-12-10T17:35:16Z",
+    "updated": "2026-12-11T15:01:11Z",
     "additionalIndexing": "08;09",
     "affairType": {
       "abbreviation": "Fra.",
@@ -8726,7 +9171,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796684400000+0100)/",
@@ -8794,8 +9246,8 @@
       "formatted_id": "26.8212",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 66,
-      "fetched_at": "2026-12-11T01:33:21.934987+00:00"
+      "curia_rank": 67,
+      "fetched_at": "2026-12-12T01:30:33.952539+00:00"
     }
   },
   {
@@ -8906,8 +9358,8 @@
       "formatted_id": "26.4782",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 67,
-      "fetched_at": "2026-12-11T01:33:22.445254+00:00"
+      "curia_rank": 68,
+      "fetched_at": "2026-12-12T01:30:34.543088+00:00"
     }
   },
   {
@@ -9152,8 +9604,8 @@
       "formatted_id": "26.4781",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 68,
-      "fetched_at": "2026-12-11T01:33:22.995461+00:00"
+      "curia_rank": 69,
+      "fetched_at": "2026-12-12T01:30:35.166560+00:00"
     }
   },
   {
@@ -9271,8 +9723,8 @@
       "formatted_id": "26.4780",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 69,
-      "fetched_at": "2026-12-11T01:33:23.506754+00:00"
+      "curia_rank": 70,
+      "fetched_at": "2026-12-12T01:30:35.702365+00:00"
     }
   },
   {
@@ -9390,8 +9842,8 @@
       "formatted_id": "26.4779",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 70,
-      "fetched_at": "2026-12-11T01:33:24.056993+00:00"
+      "curia_rank": 71,
+      "fetched_at": "2026-12-12T01:30:36.235532+00:00"
     }
   },
   {
@@ -9509,8 +9961,8 @@
       "formatted_id": "26.4778",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 71,
-      "fetched_at": "2026-12-11T01:33:24.592687+00:00"
+      "curia_rank": 72,
+      "fetched_at": "2026-12-12T01:30:36.858608+00:00"
     }
   },
   {
@@ -9628,8 +10080,8 @@
       "formatted_id": "26.1070",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 72,
-      "fetched_at": "2026-12-11T01:33:25.334069+00:00"
+      "curia_rank": 73,
+      "fetched_at": "2026-12-12T01:30:37.367735+00:00"
     }
   },
   {
@@ -9747,8 +10199,8 @@
       "formatted_id": "26.1069",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 73,
-      "fetched_at": "2026-12-11T01:33:25.826710+00:00"
+      "curia_rank": 74,
+      "fetched_at": "2026-12-12T01:30:37.905693+00:00"
     }
   },
   {
@@ -9866,13 +10318,13 @@
       "formatted_id": "26.1068",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 74,
-      "fetched_at": "2026-12-11T01:33:26.389651+00:00"
+      "curia_rank": 75,
+      "fetched_at": "2026-12-12T01:30:38.527026+00:00"
     }
   },
   {
     "id": 20268211,
-    "updated": "2026-12-09T09:48:35Z",
+    "updated": "2026-12-11T15:00:40Z",
     "additionalIndexing": "10",
     "affairType": {
       "abbreviation": "Fra.",
@@ -9917,7 +10369,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -9985,13 +10444,13 @@
       "formatted_id": "26.8211",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 75,
-      "fetched_at": "2026-12-11T01:33:26.951228+00:00"
+      "curia_rank": 76,
+      "fetched_at": "2026-12-12T01:30:39.243254+00:00"
     }
   },
   {
     "id": 20268210,
-    "updated": "2026-12-09T15:48:52Z",
+    "updated": "2026-12-11T15:00:10Z",
     "additionalIndexing": "28;15",
     "affairType": {
       "abbreviation": "Fra.",
@@ -10036,7 +10495,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -10104,13 +10570,13 @@
       "formatted_id": "26.8210",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 76,
-      "fetched_at": "2026-12-11T01:33:27.619910+00:00"
+      "curia_rank": 77,
+      "fetched_at": "2026-12-12T01:30:39.771237+00:00"
     }
   },
   {
     "id": 20268209,
-    "updated": "2026-12-09T09:48:56Z",
+    "updated": "2026-12-11T14:59:28Z",
     "additionalIndexing": "2811;04",
     "affairType": {
       "abbreviation": "Fra.",
@@ -10155,7 +10621,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EJPD",
+            "id": 5,
+            "name": "Justiz- und Polizeidepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -10223,13 +10696,13 @@
       "formatted_id": "26.8209",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 77,
-      "fetched_at": "2026-12-11T01:33:28.166841+00:00"
+      "curia_rank": 78,
+      "fetched_at": "2026-12-12T01:30:40.290721+00:00"
     }
   },
   {
     "id": 20268208,
-    "updated": "2026-12-09T09:49:31Z",
+    "updated": "2026-12-11T14:58:46Z",
     "additionalIndexing": "04;10",
     "affairType": {
       "abbreviation": "Fra.",
@@ -10274,7 +10747,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -10342,13 +10822,13 @@
       "formatted_id": "26.8208",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 78,
-      "fetched_at": "2026-12-11T01:33:28.697704+00:00"
+      "curia_rank": 79,
+      "fetched_at": "2026-12-12T01:30:40.844036+00:00"
     }
   },
   {
     "id": 20268207,
-    "updated": "2026-12-09T09:51:18Z",
+    "updated": "2026-12-11T14:58:15Z",
     "additionalIndexing": "66;52",
     "affairType": {
       "abbreviation": "Fra.",
@@ -10393,7 +10873,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -10461,13 +10948,13 @@
       "formatted_id": "26.8207",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 79,
-      "fetched_at": "2026-12-11T01:33:29.274974+00:00"
+      "curia_rank": 80,
+      "fetched_at": "2026-12-12T01:30:41.352556+00:00"
     }
   },
   {
     "id": 20268206,
-    "updated": "2026-12-09T09:51:44Z",
+    "updated": "2026-12-11T14:57:39Z",
     "additionalIndexing": "66;52",
     "affairType": {
       "abbreviation": "Fra.",
@@ -10512,7 +10999,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -10580,13 +11074,13 @@
       "formatted_id": "26.8206",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 80,
-      "fetched_at": "2026-12-11T01:33:29.786238+00:00"
+      "curia_rank": 81,
+      "fetched_at": "2026-12-12T01:30:41.859831+00:00"
     }
   },
   {
     "id": 20268205,
-    "updated": "2026-12-09T09:51:59Z",
+    "updated": "2026-12-11T14:57:03Z",
     "additionalIndexing": "66;52",
     "affairType": {
       "abbreviation": "Fra.",
@@ -10631,7 +11125,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -10699,13 +11200,13 @@
       "formatted_id": "26.8205",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 81,
-      "fetched_at": "2026-12-11T01:33:30.318260+00:00"
+      "curia_rank": 82,
+      "fetched_at": "2026-12-12T01:30:42.394301+00:00"
     }
   },
   {
     "id": 20268204,
-    "updated": "2026-12-09T09:53:51Z",
+    "updated": "2026-12-11T14:56:33Z",
     "additionalIndexing": "2831;08",
     "affairType": {
       "abbreviation": "Fra.",
@@ -10750,7 +11251,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -10818,13 +11326,13 @@
       "formatted_id": "26.8204",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 82,
-      "fetched_at": "2026-12-11T01:33:30.893011+00:00"
+      "curia_rank": 83,
+      "fetched_at": "2026-12-12T01:30:42.985931+00:00"
     }
   },
   {
     "id": 20268203,
-    "updated": "2026-12-09T08:09:30Z",
+    "updated": "2026-12-11T14:56:07Z",
     "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Fra.",
@@ -10869,7 +11377,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -10937,13 +11452,13 @@
       "formatted_id": "26.8203",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 83,
-      "fetched_at": "2026-12-11T01:33:31.461444+00:00"
+      "curia_rank": 84,
+      "fetched_at": "2026-12-12T01:30:43.503937+00:00"
     }
   },
   {
     "id": 20268202,
-    "updated": "2026-12-09T08:10:26Z",
+    "updated": "2026-12-11T14:55:36Z",
     "additionalIndexing": "28;34",
     "affairType": {
       "abbreviation": "Fra.",
@@ -10988,7 +11503,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -11056,13 +11578,13 @@
       "formatted_id": "26.8202",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 84,
-      "fetched_at": "2026-12-11T01:33:32.016206+00:00"
+      "curia_rank": 85,
+      "fetched_at": "2026-12-12T01:30:44.046147+00:00"
     }
   },
   {
     "id": 20268201,
-    "updated": "2026-12-10T17:35:41Z",
+    "updated": "2026-12-11T14:55:10Z",
     "additionalIndexing": "10;08",
     "affairType": {
       "abbreviation": "Fra.",
@@ -11101,7 +11623,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -11163,13 +11692,13 @@
       "formatted_id": "26.8201",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 85,
-      "fetched_at": "2026-12-11T01:33:32.562695+00:00"
+      "curia_rank": 86,
+      "fetched_at": "2026-12-12T01:30:44.565181+00:00"
     }
   },
   {
     "id": 20268200,
-    "updated": "2026-12-09T08:10:47Z",
+    "updated": "2026-12-11T14:54:45Z",
     "additionalIndexing": "421;04",
     "affairType": {
       "abbreviation": "Fra.",
@@ -11214,7 +11743,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "BK",
+            "id": 10,
+            "name": "Bundeskanzlei",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -11282,13 +11818,13 @@
       "formatted_id": "26.8200",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 86,
-      "fetched_at": "2026-12-11T01:33:33.338991+00:00"
+      "curia_rank": 87,
+      "fetched_at": "2026-12-12T01:30:45.184689+00:00"
     }
   },
   {
     "id": 20268199,
-    "updated": "2026-12-09T08:11:02Z",
+    "updated": "2026-12-11T14:54:09Z",
     "additionalIndexing": "28;2846",
     "affairType": {
       "abbreviation": "Fra.",
@@ -11333,7 +11869,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -11401,13 +11944,13 @@
       "formatted_id": "26.8199",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 87,
-      "fetched_at": "2026-12-11T01:33:33.877086+00:00"
+      "curia_rank": 88,
+      "fetched_at": "2026-12-12T01:30:45.705828+00:00"
     }
   },
   {
     "id": 20268198,
-    "updated": "2026-12-09T08:11:23Z",
+    "updated": "2026-12-11T14:53:48Z",
     "additionalIndexing": "09;04",
     "affairType": {
       "abbreviation": "Fra.",
@@ -11452,7 +11995,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "VBS",
+            "id": 6,
+            "name": "Departement für Verteidigung, Bevölkerungsschutz und Sport",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -11520,13 +12070,13 @@
       "formatted_id": "26.8198",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 88,
-      "fetched_at": "2026-12-11T01:33:34.377939+00:00"
+      "curia_rank": 89,
+      "fetched_at": "2026-12-12T01:30:46.244940+00:00"
     }
   },
   {
     "id": 20268197,
-    "updated": "2026-12-09T08:24:22Z",
+    "updated": "2026-12-11T14:53:22Z",
     "additionalIndexing": "04;09;15",
     "affairType": {
       "abbreviation": "Fra.",
@@ -11571,7 +12121,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "VBS",
+            "id": 6,
+            "name": "Departement für Verteidigung, Bevölkerungsschutz und Sport",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -11639,13 +12196,13 @@
       "formatted_id": "26.8197",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 89,
-      "fetched_at": "2026-12-11T01:33:34.973748+00:00"
+      "curia_rank": 90,
+      "fetched_at": "2026-12-12T01:30:46.781411+00:00"
     }
   },
   {
     "id": 20268196,
-    "updated": "2026-12-09T08:24:44Z",
+    "updated": "2026-12-11T14:52:52Z",
     "additionalIndexing": "1231",
     "affairType": {
       "abbreviation": "Fra.",
@@ -11690,7 +12247,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "VBS",
+            "id": 6,
+            "name": "Departement für Verteidigung, Bevölkerungsschutz und Sport",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -11758,13 +12322,13 @@
       "formatted_id": "26.8196",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 90,
-      "fetched_at": "2026-12-11T01:33:35.517558+00:00"
+      "curia_rank": 91,
+      "fetched_at": "2026-12-12T01:30:47.329637+00:00"
     }
   },
   {
     "id": 20268195,
-    "updated": "2026-12-09T08:25:17Z",
+    "updated": "2026-12-11T14:52:32Z",
     "additionalIndexing": "09;04;08",
     "affairType": {
       "abbreviation": "Fra.",
@@ -11809,7 +12373,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -11877,13 +12448,13 @@
       "formatted_id": "26.8195",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 91,
-      "fetched_at": "2026-12-11T01:33:36.032855+00:00"
+      "curia_rank": 92,
+      "fetched_at": "2026-12-12T01:30:47.906798+00:00"
     }
   },
   {
     "id": 20268194,
-    "updated": "2026-12-09T08:26:44Z",
+    "updated": "2026-12-11T14:51:45Z",
     "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Fra.",
@@ -11928,7 +12499,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -11996,13 +12574,13 @@
       "formatted_id": "26.8194",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 92,
-      "fetched_at": "2026-12-11T01:33:36.546483+00:00"
+      "curia_rank": 93,
+      "fetched_at": "2026-12-12T01:30:48.454274+00:00"
     }
   },
   {
     "id": 20268193,
-    "updated": "2026-12-09T08:26:54Z",
+    "updated": "2026-12-11T14:51:14Z",
     "additionalIndexing": "2836;2446;2841",
     "affairType": {
       "abbreviation": "Fra.",
@@ -12047,7 +12625,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EFD",
+            "id": 7,
+            "name": "Finanzdepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796598000000+0100)/",
@@ -12115,8 +12700,8 @@
       "formatted_id": "26.8193",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 93,
-      "fetched_at": "2026-12-11T01:33:37.183347+00:00"
+      "curia_rank": 94,
+      "fetched_at": "2026-12-12T01:30:48.960983+00:00"
     }
   },
   {
@@ -12227,8 +12812,8 @@
       "formatted_id": "26.4777",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 94,
-      "fetched_at": "2026-12-11T01:33:37.743239+00:00"
+      "curia_rank": 95,
+      "fetched_at": "2026-12-12T01:30:49.463347+00:00"
     }
   },
   {
@@ -12409,8 +12994,8 @@
       "formatted_id": "26.4776",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 95,
-      "fetched_at": "2026-12-11T01:33:38.317276+00:00"
+      "curia_rank": 96,
+      "fetched_at": "2026-12-12T01:30:49.995978+00:00"
     }
   },
   {
@@ -12535,8 +13120,8 @@
       "formatted_id": "26.4775",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 96,
-      "fetched_at": "2026-12-11T01:33:38.895462+00:00"
+      "curia_rank": 97,
+      "fetched_at": "2026-12-12T01:30:50.576229+00:00"
     }
   },
   {
@@ -12647,8 +13232,8 @@
       "formatted_id": "26.4774",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 97,
-      "fetched_at": "2026-12-11T01:33:39.475197+00:00"
+      "curia_rank": 98,
+      "fetched_at": "2026-12-12T01:30:51.132179+00:00"
     }
   },
   {
@@ -12766,8 +13351,8 @@
       "formatted_id": "26.4773",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 98,
-      "fetched_at": "2026-12-11T01:33:40.031033+00:00"
+      "curia_rank": 99,
+      "fetched_at": "2026-12-12T01:30:51.672519+00:00"
     }
   },
   {
@@ -12885,8 +13470,8 @@
       "formatted_id": "26.4772",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 99,
-      "fetched_at": "2026-12-11T01:33:40.615567+00:00"
+      "curia_rank": 100,
+      "fetched_at": "2026-12-12T01:30:52.229526+00:00"
     }
   },
   {
@@ -13049,8 +13634,8 @@
       "formatted_id": "26.4771",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 100,
-      "fetched_at": "2026-12-11T01:33:41.219417+00:00"
+      "curia_rank": 101,
+      "fetched_at": "2026-12-12T01:30:52.750601+00:00"
     }
   },
   {
@@ -13253,8 +13838,8 @@
       "formatted_id": "26.4770",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 101,
-      "fetched_at": "2026-12-11T01:33:41.770700+00:00"
+      "curia_rank": 102,
+      "fetched_at": "2026-12-12T01:30:53.324567+00:00"
     }
   },
   {
@@ -13379,8 +13964,8 @@
       "formatted_id": "26.4769",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 102,
-      "fetched_at": "2026-12-11T01:33:42.394773+00:00"
+      "curia_rank": 103,
+      "fetched_at": "2026-12-12T01:30:53.853432+00:00"
     }
   },
   {
@@ -13491,8 +14076,8 @@
       "formatted_id": "26.4768",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 103,
-      "fetched_at": "2026-12-11T01:33:42.921848+00:00"
+      "curia_rank": 104,
+      "fetched_at": "2026-12-12T01:30:54.357527+00:00"
     }
   },
   {
@@ -13610,8 +14195,8 @@
       "formatted_id": "26.4767",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 104,
-      "fetched_at": "2026-12-11T01:33:43.518901+00:00"
+      "curia_rank": 105,
+      "fetched_at": "2026-12-12T01:30:54.868342+00:00"
     }
   },
   {
@@ -13722,8 +14307,8 @@
       "formatted_id": "26.1067",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 105,
-      "fetched_at": "2026-12-11T01:33:44.028036+00:00"
+      "curia_rank": 106,
+      "fetched_at": "2026-12-12T01:30:55.375486+00:00"
     }
   },
   {
@@ -13864,8 +14449,8 @@
       "formatted_id": "26.092",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 106,
-      "fetched_at": "2026-12-11T01:33:44.711483+00:00"
+      "curia_rank": 107,
+      "fetched_at": "2026-12-12T01:30:56.030368+00:00"
     }
   },
   {
@@ -14006,8 +14591,8 @@
       "formatted_id": "26.091",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 107,
-      "fetched_at": "2026-12-11T01:33:45.853477+00:00"
+      "curia_rank": 108,
+      "fetched_at": "2026-12-12T01:30:56.668720+00:00"
     }
   },
   {
@@ -14148,8 +14733,8 @@
       "formatted_id": "26.087",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 108,
-      "fetched_at": "2026-12-11T01:33:46.414592+00:00"
+      "curia_rank": 109,
+      "fetched_at": "2026-12-12T01:30:57.188821+00:00"
     }
   },
   {
@@ -14376,8 +14961,8 @@
       "formatted_id": "26.086",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 109,
-      "fetched_at": "2026-12-11T01:33:46.981331+00:00"
+      "curia_rank": 110,
+      "fetched_at": "2026-12-12T01:30:57.871053+00:00"
     }
   },
   {
@@ -14518,13 +15103,13 @@
       "formatted_id": "26.084",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 110,
-      "fetched_at": "2026-12-11T01:33:47.639014+00:00"
+      "curia_rank": 111,
+      "fetched_at": "2026-12-12T01:30:58.438746+00:00"
     }
   },
   {
     "id": 20268192,
-    "updated": "2026-12-10T08:09:11Z",
+    "updated": "2026-12-11T14:50:17Z",
     "additionalIndexing": "24;52",
     "affairType": {
       "abbreviation": "Fra.",
@@ -14569,7 +15154,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -14637,13 +15229,13 @@
       "formatted_id": "26.8192",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 111,
-      "fetched_at": "2026-12-11T01:33:48.236885+00:00"
+      "curia_rank": 112,
+      "fetched_at": "2026-12-12T01:30:58.981857+00:00"
     }
   },
   {
     "id": 20268191,
-    "updated": "2026-12-10T15:02:38Z",
+    "updated": "2026-12-11T14:48:25Z",
     "additionalIndexing": "15;52",
     "affairType": {
       "abbreviation": "Fra.",
@@ -14688,7 +15280,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "WBF",
+            "id": 8,
+            "name": "Departement für Wirtschaft, Bildung und Forschung",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -14756,13 +15355,13 @@
       "formatted_id": "26.8191",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 112,
-      "fetched_at": "2026-12-11T01:33:48.850019+00:00"
+      "curia_rank": 113,
+      "fetched_at": "2026-12-12T01:30:59.591105+00:00"
     }
   },
   {
     "id": 20268190,
-    "updated": "2026-12-10T12:08:16Z",
+    "updated": "2026-12-11T14:46:38Z",
     "additionalIndexing": "34;66;15",
     "affairType": {
       "abbreviation": "Fra.",
@@ -14807,7 +15406,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -14875,13 +15481,13 @@
       "formatted_id": "26.8190",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 113,
-      "fetched_at": "2026-12-11T01:33:49.466410+00:00"
+      "curia_rank": 114,
+      "fetched_at": "2026-12-12T01:31:00.328157+00:00"
     }
   },
   {
     "id": 20268189,
-    "updated": "2026-12-10T11:46:12Z",
+    "updated": "2026-12-11T14:45:06Z",
     "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Fra.",
@@ -14926,7 +15532,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -14994,13 +15607,13 @@
       "formatted_id": "26.8189",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 114,
-      "fetched_at": "2026-12-11T01:33:50.066394+00:00"
+      "curia_rank": 115,
+      "fetched_at": "2026-12-12T01:31:00.880837+00:00"
     }
   },
   {
     "id": 20268188,
-    "updated": "2026-12-09T16:42:08Z",
+    "updated": "2026-12-11T14:42:53Z",
     "additionalIndexing": "2841;28;34;15",
     "affairType": {
       "abbreviation": "Fra.",
@@ -15045,7 +15658,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -15113,13 +15733,13 @@
       "formatted_id": "26.8188",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 115,
-      "fetched_at": "2026-12-11T01:33:50.595676+00:00"
+      "curia_rank": 116,
+      "fetched_at": "2026-12-12T01:31:01.491873+00:00"
     }
   },
   {
     "id": 20268187,
-    "updated": "2026-12-09T16:41:53Z",
+    "updated": "2026-12-11T14:42:22Z",
     "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Fra.",
@@ -15164,7 +15784,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -15232,13 +15859,13 @@
       "formatted_id": "26.8187",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 116,
-      "fetched_at": "2026-12-11T01:33:51.251941+00:00"
+      "curia_rank": 117,
+      "fetched_at": "2026-12-12T01:31:02.113425+00:00"
     }
   },
   {
     "id": 20268186,
-    "updated": "2026-12-10T12:07:40Z",
+    "updated": "2026-12-11T14:41:51Z",
     "additionalIndexing": "15;08",
     "affairType": {
       "abbreviation": "Fra.",
@@ -15283,7 +15910,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -15351,13 +15985,13 @@
       "formatted_id": "26.8186",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 117,
-      "fetched_at": "2026-12-11T01:33:51.824095+00:00"
+      "curia_rank": 118,
+      "fetched_at": "2026-12-12T01:31:02.858911+00:00"
     }
   },
   {
     "id": 20268185,
-    "updated": "2026-12-10T15:27:33Z",
+    "updated": "2026-12-11T14:41:15Z",
     "additionalIndexing": "15;09",
     "affairType": {
       "abbreviation": "Fra.",
@@ -15402,7 +16036,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "UVEK",
+            "id": 9,
+            "name": "Departement für Umwelt, Verkehr, Energie und Kommunikation",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -15470,13 +16111,13 @@
       "formatted_id": "26.8185",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 118,
-      "fetched_at": "2026-12-11T01:33:52.391612+00:00"
+      "curia_rank": 119,
+      "fetched_at": "2026-12-12T01:31:03.403824+00:00"
     }
   },
   {
     "id": 20268184,
-    "updated": "2026-12-10T17:36:02Z",
+    "updated": "2026-12-11T14:40:40Z",
     "additionalIndexing": "09;48;15",
     "affairType": {
       "abbreviation": "Fra.",
@@ -15521,7 +16162,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "VBS",
+            "id": 6,
+            "name": "Departement für Verteidigung, Bevölkerungsschutz und Sport",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -15589,13 +16237,13 @@
       "formatted_id": "26.8184",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 119,
-      "fetched_at": "2026-12-11T01:33:52.985449+00:00"
+      "curia_rank": 120,
+      "fetched_at": "2026-12-12T01:31:03.925382+00:00"
     }
   },
   {
     "id": 20268183,
-    "updated": "2026-12-10T08:16:10Z",
+    "updated": "2026-12-11T14:39:54Z",
     "additionalIndexing": "24;04;34",
     "affairType": {
       "abbreviation": "Fra.",
@@ -15640,7 +16288,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EFD",
+            "id": 7,
+            "name": "Finanzdepartement",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -15708,13 +16363,13 @@
       "formatted_id": "26.8183",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 120,
-      "fetched_at": "2026-12-11T01:33:53.585891+00:00"
+      "curia_rank": 121,
+      "fetched_at": "2026-12-12T01:31:04.439561+00:00"
     }
   },
   {
     "id": 20268182,
-    "updated": "2026-12-10T17:36:42Z",
+    "updated": "2026-12-11T14:38:57Z",
     "additionalIndexing": "48",
     "affairType": {
       "abbreviation": "Fra.",
@@ -15759,7 +16414,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "WBF",
+            "id": 8,
+            "name": "Departement für Wirtschaft, Bildung und Forschung",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -15827,13 +16489,13 @@
       "formatted_id": "26.8182",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 121,
-      "fetched_at": "2026-12-11T01:33:54.198583+00:00"
+      "curia_rank": 122,
+      "fetched_at": "2026-12-12T01:31:04.973158+00:00"
     }
   },
   {
     "id": 20268181,
-    "updated": "2026-12-10T17:36:58Z",
+    "updated": "2026-12-11T14:32:50Z",
     "additionalIndexing": "28;2841;15",
     "affairType": {
       "abbreviation": "Fra.",
@@ -15878,7 +16540,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDI",
+            "id": 4,
+            "name": "Departement des Innern",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1796252400000+0100)/",
@@ -15946,8 +16615,8 @@
       "formatted_id": "26.8181",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 122,
-      "fetched_at": "2026-12-11T01:33:54.781579+00:00"
+      "curia_rank": 123,
+      "fetched_at": "2026-12-12T01:31:05.486351+00:00"
     }
   },
   {
@@ -16088,8 +16757,8 @@
       "formatted_id": "26.4766",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 123,
-      "fetched_at": "2026-12-11T01:33:55.432098+00:00"
+      "curia_rank": 124,
+      "fetched_at": "2026-12-12T01:31:06.019539+00:00"
     }
   },
   {
@@ -16200,8 +16869,8 @@
       "formatted_id": "26.4765",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 124,
-      "fetched_at": "2026-12-11T01:33:56.001156+00:00"
+      "curia_rank": 125,
+      "fetched_at": "2026-12-12T01:31:06.554614+00:00"
     }
   },
   {
@@ -16404,8 +17073,8 @@
       "formatted_id": "26.4764",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 125,
-      "fetched_at": "2026-12-11T01:33:56.593689+00:00"
+      "curia_rank": 126,
+      "fetched_at": "2026-12-12T01:31:07.093113+00:00"
     }
   },
   {
@@ -16608,8 +17277,8 @@
       "formatted_id": "26.4763",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 126,
-      "fetched_at": "2026-12-11T01:33:57.236976+00:00"
+      "curia_rank": 127,
+      "fetched_at": "2026-12-12T01:31:07.698897+00:00"
     }
   },
   {
@@ -16723,8 +17392,8 @@
       "formatted_id": "26.4762",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 127,
-      "fetched_at": "2026-12-11T01:33:57.810032+00:00"
+      "curia_rank": 128,
+      "fetched_at": "2026-12-12T01:31:08.339981+00:00"
     }
   },
   {
@@ -16837,8 +17506,8 @@
       "formatted_id": "26.4761",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 128,
-      "fetched_at": "2026-12-11T01:33:58.366903+00:00"
+      "curia_rank": 129,
+      "fetched_at": "2026-12-12T01:31:08.851684+00:00"
     }
   },
   {
@@ -16963,8 +17632,8 @@
       "formatted_id": "26.4760",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 129,
-      "fetched_at": "2026-12-11T01:33:58.937536+00:00"
+      "curia_rank": 130,
+      "fetched_at": "2026-12-12T01:31:09.358635+00:00"
     }
   },
   {
@@ -17195,8 +17864,8 @@
       "formatted_id": "26.4759",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 130,
-      "fetched_at": "2026-12-11T01:33:59.517161+00:00"
+      "curia_rank": 131,
+      "fetched_at": "2026-12-12T01:31:09.882871+00:00"
     }
   },
   {
@@ -17321,8 +17990,8 @@
       "formatted_id": "26.4758",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 131,
-      "fetched_at": "2026-12-11T01:34:00.112752+00:00"
+      "curia_rank": 132,
+      "fetched_at": "2026-12-12T01:31:10.427314+00:00"
     }
   },
   {
@@ -17507,8 +18176,8 @@
       "formatted_id": "26.4757",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 132,
-      "fetched_at": "2026-12-11T01:34:00.807731+00:00"
+      "curia_rank": 133,
+      "fetched_at": "2026-12-12T01:31:10.989582+00:00"
     }
   },
   {
@@ -17613,8 +18282,8 @@
       "formatted_id": "26.4756",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 133,
-      "fetched_at": "2026-12-11T01:34:01.362848+00:00"
+      "curia_rank": 134,
+      "fetched_at": "2026-12-12T01:31:11.543263+00:00"
     }
   },
   {
@@ -17731,8 +18400,8 @@
       "formatted_id": "26.4755",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 134,
-      "fetched_at": "2026-12-11T01:34:01.942706+00:00"
+      "curia_rank": 135,
+      "fetched_at": "2026-12-12T01:31:12.066038+00:00"
     }
   },
   {
@@ -17843,8 +18512,8 @@
       "formatted_id": "26.4754",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 135,
-      "fetched_at": "2026-12-11T01:34:02.509798+00:00"
+      "curia_rank": 136,
+      "fetched_at": "2026-12-12T01:31:12.589059+00:00"
     }
   },
   {
@@ -17992,8 +18661,8 @@
       "formatted_id": "26.4753",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 136,
-      "fetched_at": "2026-12-11T01:34:03.830674+00:00"
+      "curia_rank": 137,
+      "fetched_at": "2026-12-12T01:31:13.229487+00:00"
     }
   },
   {
@@ -18118,8 +18787,8 @@
       "formatted_id": "26.4752",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 137,
-      "fetched_at": "2026-12-11T01:34:04.419050+00:00"
+      "curia_rank": 138,
+      "fetched_at": "2026-12-12T01:31:13.749310+00:00"
     }
   },
   {
@@ -18241,8 +18910,8 @@
       "formatted_id": "26.2095",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 138,
-      "fetched_at": "2026-12-11T01:34:05.212345+00:00"
+      "curia_rank": 139,
+      "fetched_at": "2026-12-12T01:31:14.277443+00:00"
     }
   },
   {
@@ -18397,8 +19066,8 @@
       "formatted_id": "26.8180",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 139,
-      "fetched_at": "2026-12-11T01:34:05.762409+00:00"
+      "curia_rank": 140,
+      "fetched_at": "2026-12-12T01:31:14.845271+00:00"
     }
   },
   {
@@ -18553,8 +19222,8 @@
       "formatted_id": "26.8179",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 140,
-      "fetched_at": "2026-12-11T01:34:06.299820+00:00"
+      "curia_rank": 141,
+      "fetched_at": "2026-12-12T01:31:15.362034+00:00"
     }
   },
   {
@@ -18709,8 +19378,8 @@
       "formatted_id": "26.8178",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 141,
-      "fetched_at": "2026-12-11T01:34:06.845999+00:00"
+      "curia_rank": 142,
+      "fetched_at": "2026-12-12T01:31:15.887394+00:00"
     }
   },
   {
@@ -18865,8 +19534,8 @@
       "formatted_id": "26.8177",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 142,
-      "fetched_at": "2026-12-11T01:34:07.390594+00:00"
+      "curia_rank": 143,
+      "fetched_at": "2026-12-12T01:31:16.493680+00:00"
     }
   },
   {
@@ -19051,8 +19720,8 @@
       "formatted_id": "26.8176",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 143,
-      "fetched_at": "2026-12-11T01:34:07.968222+00:00"
+      "curia_rank": 144,
+      "fetched_at": "2026-12-12T01:31:17.047070+00:00"
     }
   },
   {
@@ -19207,8 +19876,8 @@
       "formatted_id": "26.8175",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 144,
-      "fetched_at": "2026-12-11T01:34:08.512578+00:00"
+      "curia_rank": 145,
+      "fetched_at": "2026-12-12T01:31:17.569149+00:00"
     }
   },
   {
@@ -19354,8 +20023,8 @@
       "formatted_id": "26.8174",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 145,
-      "fetched_at": "2026-12-11T01:34:09.174198+00:00"
+      "curia_rank": 146,
+      "fetched_at": "2026-12-12T01:31:18.099532+00:00"
     }
   },
   {
@@ -19510,8 +20179,8 @@
       "formatted_id": "26.8173",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 146,
-      "fetched_at": "2026-12-11T01:34:09.674458+00:00"
+      "curia_rank": 147,
+      "fetched_at": "2026-12-12T01:31:18.696500+00:00"
     }
   },
   {
@@ -19654,8 +20323,8 @@
       "formatted_id": "26.8172",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 147,
-      "fetched_at": "2026-12-11T01:34:10.182982+00:00"
+      "curia_rank": 148,
+      "fetched_at": "2026-12-12T01:31:19.234805+00:00"
     }
   },
   {
@@ -19801,8 +20470,8 @@
       "formatted_id": "26.8171",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 148,
-      "fetched_at": "2026-12-11T01:34:10.725590+00:00"
+      "curia_rank": 149,
+      "fetched_at": "2026-12-12T01:31:19.777243+00:00"
     }
   },
   {
@@ -19936,8 +20605,8 @@
       "formatted_id": "26.8170",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 149,
-      "fetched_at": "2026-12-11T01:34:11.238759+00:00"
+      "curia_rank": 150,
+      "fetched_at": "2026-12-12T01:31:20.293856+00:00"
     }
   },
   {
@@ -20083,8 +20752,8 @@
       "formatted_id": "26.8169",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 150,
-      "fetched_at": "2026-12-11T01:34:11.837523+00:00"
+      "curia_rank": 151,
+      "fetched_at": "2026-12-12T01:31:20.869695+00:00"
     }
   },
   {
@@ -20239,8 +20908,8 @@
       "formatted_id": "26.8168",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 151,
-      "fetched_at": "2026-12-11T01:34:12.364160+00:00"
+      "curia_rank": 152,
+      "fetched_at": "2026-12-12T01:31:21.386040+00:00"
     }
   },
   {
@@ -20386,8 +21055,8 @@
       "formatted_id": "26.8167",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 152,
-      "fetched_at": "2026-12-11T01:34:12.909103+00:00"
+      "curia_rank": 153,
+      "fetched_at": "2026-12-12T01:31:21.898916+00:00"
     }
   },
   {
@@ -20542,8 +21211,8 @@
       "formatted_id": "26.8166",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 153,
-      "fetched_at": "2026-12-11T01:34:13.456344+00:00"
+      "curia_rank": 154,
+      "fetched_at": "2026-12-12T01:31:22.412342+00:00"
     }
   },
   {
@@ -20689,8 +21358,8 @@
       "formatted_id": "26.8165",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 154,
-      "fetched_at": "2026-12-11T01:34:14.004911+00:00"
+      "curia_rank": 155,
+      "fetched_at": "2026-12-12T01:31:22.921392+00:00"
     }
   },
   {
@@ -20824,8 +21493,8 @@
       "formatted_id": "26.8164",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 155,
-      "fetched_at": "2026-12-11T01:34:14.501910+00:00"
+      "curia_rank": 156,
+      "fetched_at": "2026-12-12T01:31:23.485100+00:00"
     }
   },
   {
@@ -20980,8 +21649,8 @@
       "formatted_id": "26.8163",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 156,
-      "fetched_at": "2026-12-11T01:34:15.011378+00:00"
+      "curia_rank": 157,
+      "fetched_at": "2026-12-12T01:31:24.051918+00:00"
     }
   },
   {
@@ -21127,8 +21796,8 @@
       "formatted_id": "26.8162",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 157,
-      "fetched_at": "2026-12-11T01:34:15.563726+00:00"
+      "curia_rank": 158,
+      "fetched_at": "2026-12-12T01:31:24.627018+00:00"
     }
   },
   {
@@ -21283,8 +21952,8 @@
       "formatted_id": "26.8161",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 158,
-      "fetched_at": "2026-12-11T01:34:16.098299+00:00"
+      "curia_rank": 159,
+      "fetched_at": "2026-12-12T01:31:25.269227+00:00"
     }
   },
   {
@@ -21439,8 +22108,8 @@
       "formatted_id": "26.8160",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 159,
-      "fetched_at": "2026-12-11T01:34:16.589873+00:00"
+      "curia_rank": 160,
+      "fetched_at": "2026-12-12T01:31:25.818310+00:00"
     }
   },
   {
@@ -21595,8 +22264,8 @@
       "formatted_id": "26.8159",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 160,
-      "fetched_at": "2026-12-11T01:34:17.153376+00:00"
+      "curia_rank": 161,
+      "fetched_at": "2026-12-12T01:31:26.386241+00:00"
     }
   },
   {
@@ -21751,8 +22420,8 @@
       "formatted_id": "26.8158",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 161,
-      "fetched_at": "2026-12-11T01:34:17.662154+00:00"
+      "curia_rank": 162,
+      "fetched_at": "2026-12-12T01:31:26.951814+00:00"
     }
   },
   {
@@ -21898,8 +22567,8 @@
       "formatted_id": "26.8157",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 162,
-      "fetched_at": "2026-12-11T01:34:18.164377+00:00"
+      "curia_rank": 163,
+      "fetched_at": "2026-12-12T01:31:27.473755+00:00"
     }
   },
   {
@@ -22054,8 +22723,8 @@
       "formatted_id": "26.8156",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 163,
-      "fetched_at": "2026-12-11T01:34:18.761943+00:00"
+      "curia_rank": 164,
+      "fetched_at": "2026-12-12T01:31:27.988722+00:00"
     }
   },
   {
@@ -22210,8 +22879,8 @@
       "formatted_id": "26.8155",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 164,
-      "fetched_at": "2026-12-11T01:34:19.279441+00:00"
+      "curia_rank": 165,
+      "fetched_at": "2026-12-12T01:31:28.519587+00:00"
     }
   },
   {
@@ -22366,8 +23035,8 @@
       "formatted_id": "26.8154",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 165,
-      "fetched_at": "2026-12-11T01:34:19.825583+00:00"
+      "curia_rank": 166,
+      "fetched_at": "2026-12-12T01:31:29.035848+00:00"
     }
   },
   {
@@ -22522,8 +23191,8 @@
       "formatted_id": "26.8153",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 166,
-      "fetched_at": "2026-12-11T01:34:20.381871+00:00"
+      "curia_rank": 167,
+      "fetched_at": "2026-12-12T01:31:29.703003+00:00"
     }
   },
   {
@@ -22678,8 +23347,8 @@
       "formatted_id": "26.8152",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 167,
-      "fetched_at": "2026-12-11T01:34:20.909612+00:00"
+      "curia_rank": 168,
+      "fetched_at": "2026-12-12T01:31:30.219365+00:00"
     }
   },
   {
@@ -22834,8 +23503,8 @@
       "formatted_id": "26.8151",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 168,
-      "fetched_at": "2026-12-11T01:34:21.433220+00:00"
+      "curia_rank": 169,
+      "fetched_at": "2026-12-12T01:31:30.765917+00:00"
     }
   },
   {
@@ -22990,8 +23659,8 @@
       "formatted_id": "26.8150",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 169,
-      "fetched_at": "2026-12-11T01:34:21.974671+00:00"
+      "curia_rank": 170,
+      "fetched_at": "2026-12-12T01:31:31.493241+00:00"
     }
   },
   {
@@ -23137,8 +23806,8 @@
       "formatted_id": "26.8149",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 170,
-      "fetched_at": "2026-12-11T01:34:22.500005+00:00"
+      "curia_rank": 171,
+      "fetched_at": "2026-12-12T01:31:32.007603+00:00"
     }
   },
   {
@@ -23293,8 +23962,8 @@
       "formatted_id": "26.8148",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 171,
-      "fetched_at": "2026-12-11T01:34:23.027479+00:00"
+      "curia_rank": 172,
+      "fetched_at": "2026-12-12T01:31:32.526583+00:00"
     }
   },
   {
@@ -23449,8 +24118,8 @@
       "formatted_id": "26.8147",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 172,
-      "fetched_at": "2026-12-11T01:34:23.580697+00:00"
+      "curia_rank": 173,
+      "fetched_at": "2026-12-12T01:31:33.045805+00:00"
     }
   },
   {
@@ -23605,8 +24274,8 @@
       "formatted_id": "26.8146",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 173,
-      "fetched_at": "2026-12-11T01:34:24.075475+00:00"
+      "curia_rank": 174,
+      "fetched_at": "2026-12-12T01:31:33.559453+00:00"
     }
   },
   {
@@ -23761,8 +24430,8 @@
       "formatted_id": "26.8145",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 174,
-      "fetched_at": "2026-12-11T01:34:24.614982+00:00"
+      "curia_rank": 175,
+      "fetched_at": "2026-12-12T01:31:34.219291+00:00"
     }
   },
   {
@@ -23910,8 +24579,8 @@
       "formatted_id": "26.8144",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 175,
-      "fetched_at": "2026-12-11T01:34:25.201014+00:00"
+      "curia_rank": 176,
+      "fetched_at": "2026-12-12T01:31:34.740186+00:00"
     }
   },
   {
@@ -24066,8 +24735,8 @@
       "formatted_id": "26.8143",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 176,
-      "fetched_at": "2026-12-11T01:34:25.811002+00:00"
+      "curia_rank": 177,
+      "fetched_at": "2026-12-12T01:31:35.286061+00:00"
     }
   },
   {
@@ -24222,8 +24891,8 @@
       "formatted_id": "26.8142",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 177,
-      "fetched_at": "2026-12-11T01:34:26.372007+00:00"
+      "curia_rank": 178,
+      "fetched_at": "2026-12-12T01:31:35.868597+00:00"
     }
   },
   {
@@ -24378,8 +25047,8 @@
       "formatted_id": "26.8141",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 178,
-      "fetched_at": "2026-12-11T01:34:26.881472+00:00"
+      "curia_rank": 179,
+      "fetched_at": "2026-12-12T01:31:36.431581+00:00"
     }
   },
   {
@@ -24534,8 +25203,8 @@
       "formatted_id": "26.8140",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 179,
-      "fetched_at": "2026-12-11T01:34:27.390790+00:00"
+      "curia_rank": 180,
+      "fetched_at": "2026-12-12T01:31:37.049107+00:00"
     }
   },
   {
@@ -24690,8 +25359,8 @@
       "formatted_id": "26.8139",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 180,
-      "fetched_at": "2026-12-11T01:34:27.950788+00:00"
+      "curia_rank": 181,
+      "fetched_at": "2026-12-12T01:31:37.566843+00:00"
     }
   },
   {
@@ -24846,8 +25515,8 @@
       "formatted_id": "26.8138",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 181,
-      "fetched_at": "2026-12-11T01:34:28.468634+00:00"
+      "curia_rank": 182,
+      "fetched_at": "2026-12-12T01:31:38.094143+00:00"
     }
   },
   {
@@ -24993,8 +25662,8 @@
       "formatted_id": "26.8137",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 182,
-      "fetched_at": "2026-12-11T01:34:29.051471+00:00"
+      "curia_rank": 183,
+      "fetched_at": "2026-12-12T01:31:38.821621+00:00"
     }
   },
   {
@@ -25149,8 +25818,8 @@
       "formatted_id": "26.8136",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 183,
-      "fetched_at": "2026-12-11T01:34:29.568599+00:00"
+      "curia_rank": 184,
+      "fetched_at": "2026-12-12T01:31:39.373439+00:00"
     }
   },
   {
@@ -25305,8 +25974,8 @@
       "formatted_id": "26.8135",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 184,
-      "fetched_at": "2026-12-11T01:34:30.208856+00:00"
+      "curia_rank": 185,
+      "fetched_at": "2026-12-12T01:31:39.910528+00:00"
     }
   },
   {
@@ -25461,8 +26130,8 @@
       "formatted_id": "26.8134",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 185,
-      "fetched_at": "2026-12-11T01:34:30.754471+00:00"
+      "curia_rank": 186,
+      "fetched_at": "2026-12-12T01:31:40.454564+00:00"
     }
   },
   {
@@ -25617,8 +26286,8 @@
       "formatted_id": "26.8133",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 186,
-      "fetched_at": "2026-12-11T01:34:31.297045+00:00"
+      "curia_rank": 187,
+      "fetched_at": "2026-12-12T01:31:41.118135+00:00"
     }
   },
   {
@@ -25773,8 +26442,8 @@
       "formatted_id": "26.8132",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 187,
-      "fetched_at": "2026-12-11T01:34:31.784596+00:00"
+      "curia_rank": 188,
+      "fetched_at": "2026-12-12T01:31:41.662456+00:00"
     }
   },
   {
@@ -25929,8 +26598,8 @@
       "formatted_id": "26.8131",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 188,
-      "fetched_at": "2026-12-11T01:34:32.364127+00:00"
+      "curia_rank": 189,
+      "fetched_at": "2026-12-12T01:31:42.183417+00:00"
     }
   },
   {
@@ -26085,8 +26754,8 @@
       "formatted_id": "26.8130",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 189,
-      "fetched_at": "2026-12-11T01:34:32.939933+00:00"
+      "curia_rank": 190,
+      "fetched_at": "2026-12-12T01:31:42.756721+00:00"
     }
   },
   {
@@ -26241,8 +26910,8 @@
       "formatted_id": "26.8129",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 190,
-      "fetched_at": "2026-12-11T01:34:33.496513+00:00"
+      "curia_rank": 191,
+      "fetched_at": "2026-12-12T01:31:43.284073+00:00"
     }
   },
   {
@@ -26397,8 +27066,8 @@
       "formatted_id": "26.8128",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 191,
-      "fetched_at": "2026-12-11T01:34:34.008218+00:00"
+      "curia_rank": 192,
+      "fetched_at": "2026-12-12T01:31:43.880941+00:00"
     }
   },
   {
@@ -26553,8 +27222,8 @@
       "formatted_id": "26.8127",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 192,
-      "fetched_at": "2026-12-11T01:34:34.543018+00:00"
+      "curia_rank": 193,
+      "fetched_at": "2026-12-12T01:31:44.421744+00:00"
     }
   },
   {
@@ -26709,8 +27378,8 @@
       "formatted_id": "26.8126",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 193,
-      "fetched_at": "2026-12-11T01:34:35.045179+00:00"
+      "curia_rank": 194,
+      "fetched_at": "2026-12-12T01:31:44.964052+00:00"
     }
   },
   {
@@ -26865,8 +27534,8 @@
       "formatted_id": "26.8125",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 194,
-      "fetched_at": "2026-12-11T01:34:35.575001+00:00"
+      "curia_rank": 195,
+      "fetched_at": "2026-12-12T01:31:45.522020+00:00"
     }
   },
   {
@@ -27021,8 +27690,8 @@
       "formatted_id": "26.8124",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 195,
-      "fetched_at": "2026-12-11T01:34:36.089074+00:00"
+      "curia_rank": 196,
+      "fetched_at": "2026-12-12T01:31:46.055167+00:00"
     }
   },
   {
@@ -27177,8 +27846,8 @@
       "formatted_id": "26.8123",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 196,
-      "fetched_at": "2026-12-11T01:34:36.598693+00:00"
+      "curia_rank": 197,
+      "fetched_at": "2026-12-12T01:31:46.572170+00:00"
     }
   },
   {
@@ -27333,8 +28002,8 @@
       "formatted_id": "26.8122",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 197,
-      "fetched_at": "2026-12-11T01:34:37.144058+00:00"
+      "curia_rank": 198,
+      "fetched_at": "2026-12-12T01:31:47.168042+00:00"
     }
   },
   {
@@ -27489,8 +28158,8 @@
       "formatted_id": "26.8121",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 198,
-      "fetched_at": "2026-12-11T01:34:37.753889+00:00"
+      "curia_rank": 199,
+      "fetched_at": "2026-12-12T01:31:47.862801+00:00"
     }
   },
   {
@@ -27645,8 +28314,8 @@
       "formatted_id": "26.8120",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 199,
-      "fetched_at": "2026-12-11T01:34:38.342074+00:00"
+      "curia_rank": 200,
+      "fetched_at": "2026-12-12T01:31:48.381535+00:00"
     }
   },
   {
@@ -27801,8 +28470,8 @@
       "formatted_id": "26.8119",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 200,
-      "fetched_at": "2026-12-11T01:34:38.876383+00:00"
+      "curia_rank": 201,
+      "fetched_at": "2026-12-12T01:31:48.903702+00:00"
     }
   },
   {
@@ -27948,8 +28617,8 @@
       "formatted_id": "26.8118",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 201,
-      "fetched_at": "2026-12-11T01:34:39.490565+00:00"
+      "curia_rank": 202,
+      "fetched_at": "2026-12-12T01:31:49.424665+00:00"
     }
   },
   {
@@ -28095,8 +28764,8 @@
       "formatted_id": "26.8117",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 202,
-      "fetched_at": "2026-12-11T01:34:40.007475+00:00"
+      "curia_rank": 203,
+      "fetched_at": "2026-12-12T01:31:50.158977+00:00"
     }
   },
   {
@@ -28239,8 +28908,8 @@
       "formatted_id": "26.8116",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 203,
-      "fetched_at": "2026-12-11T01:34:40.548014+00:00"
+      "curia_rank": 204,
+      "fetched_at": "2026-12-12T01:31:50.716272+00:00"
     }
   },
   {
@@ -28395,8 +29064,8 @@
       "formatted_id": "26.8115",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 204,
-      "fetched_at": "2026-12-11T01:34:41.114830+00:00"
+      "curia_rank": 205,
+      "fetched_at": "2026-12-12T01:31:51.370489+00:00"
     }
   },
   {
@@ -28551,8 +29220,8 @@
       "formatted_id": "26.8114",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 205,
-      "fetched_at": "2026-12-11T01:34:41.632696+00:00"
+      "curia_rank": 206,
+      "fetched_at": "2026-12-12T01:31:51.886974+00:00"
     }
   },
   {
@@ -28698,8 +29367,8 @@
       "formatted_id": "26.8113",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 206,
-      "fetched_at": "2026-12-11T01:34:42.187110+00:00"
+      "curia_rank": 207,
+      "fetched_at": "2026-12-12T01:31:52.454551+00:00"
     }
   },
   {
@@ -28845,8 +29514,8 @@
       "formatted_id": "26.8112",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 207,
-      "fetched_at": "2026-12-11T01:34:42.691022+00:00"
+      "curia_rank": 208,
+      "fetched_at": "2026-12-12T01:31:52.988237+00:00"
     }
   },
   {
@@ -28992,8 +29661,8 @@
       "formatted_id": "26.8111",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 208,
-      "fetched_at": "2026-12-11T01:34:43.229877+00:00"
+      "curia_rank": 209,
+      "fetched_at": "2026-12-12T01:31:53.572525+00:00"
     }
   },
   {
@@ -29148,8 +29817,8 @@
       "formatted_id": "26.8110",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 209,
-      "fetched_at": "2026-12-11T01:34:43.764703+00:00"
+      "curia_rank": 210,
+      "fetched_at": "2026-12-12T01:31:54.119198+00:00"
     }
   },
   {
@@ -29295,8 +29964,8 @@
       "formatted_id": "26.8109",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 210,
-      "fetched_at": "2026-12-11T01:34:44.300930+00:00"
+      "curia_rank": 211,
+      "fetched_at": "2026-12-12T01:31:54.671643+00:00"
     }
   },
   {
@@ -29442,8 +30111,8 @@
       "formatted_id": "26.8108",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 211,
-      "fetched_at": "2026-12-11T01:34:44.887289+00:00"
+      "curia_rank": 212,
+      "fetched_at": "2026-12-12T01:31:55.218008+00:00"
     }
   },
   {
@@ -29598,8 +30267,8 @@
       "formatted_id": "26.8107",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 212,
-      "fetched_at": "2026-12-11T01:34:45.470676+00:00"
+      "curia_rank": 213,
+      "fetched_at": "2026-12-12T01:31:55.791104+00:00"
     }
   },
   {
@@ -29754,8 +30423,8 @@
       "formatted_id": "26.8106",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 213,
-      "fetched_at": "2026-12-11T01:34:46.537846+00:00"
+      "curia_rank": 214,
+      "fetched_at": "2026-12-12T01:31:56.337279+00:00"
     }
   },
   {
@@ -29910,8 +30579,8 @@
       "formatted_id": "26.8105",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 214,
-      "fetched_at": "2026-12-11T01:34:47.072153+00:00"
+      "curia_rank": 215,
+      "fetched_at": "2026-12-12T01:31:56.871693+00:00"
     }
   },
   {
@@ -30066,8 +30735,8 @@
       "formatted_id": "26.8104",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 215,
-      "fetched_at": "2026-12-11T01:34:47.648180+00:00"
+      "curia_rank": 216,
+      "fetched_at": "2026-12-12T01:31:57.389800+00:00"
     }
   },
   {
@@ -30222,8 +30891,8 @@
       "formatted_id": "26.8103",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 216,
-      "fetched_at": "2026-12-11T01:34:48.290622+00:00"
+      "curia_rank": 217,
+      "fetched_at": "2026-12-12T01:31:57.947883+00:00"
     }
   },
   {
@@ -30348,8 +31017,8 @@
       "formatted_id": "26.4751",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 217,
-      "fetched_at": "2026-12-11T01:34:48.902137+00:00"
+      "curia_rank": 218,
+      "fetched_at": "2026-12-12T01:31:58.547800+00:00"
     }
   },
   {
@@ -30460,8 +31129,8 @@
       "formatted_id": "26.4750",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 218,
-      "fetched_at": "2026-12-11T01:34:49.617974+00:00"
+      "curia_rank": 219,
+      "fetched_at": "2026-12-12T01:31:59.076734+00:00"
     }
   },
   {
@@ -30586,8 +31255,8 @@
       "formatted_id": "26.4749",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 219,
-      "fetched_at": "2026-12-11T01:34:50.152652+00:00"
+      "curia_rank": 220,
+      "fetched_at": "2026-12-12T01:31:59.723887+00:00"
     }
   },
   {
@@ -30698,8 +31367,8 @@
       "formatted_id": "26.4748",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 220,
-      "fetched_at": "2026-12-11T01:34:50.798309+00:00"
+      "curia_rank": 221,
+      "fetched_at": "2026-12-12T01:32:00.266663+00:00"
     }
   },
   {
@@ -30810,8 +31479,8 @@
       "formatted_id": "26.4747",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 221,
-      "fetched_at": "2026-12-11T01:34:51.307408+00:00"
+      "curia_rank": 222,
+      "fetched_at": "2026-12-12T01:32:00.879982+00:00"
     }
   },
   {
@@ -30922,8 +31591,8 @@
       "formatted_id": "26.4746",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 222,
-      "fetched_at": "2026-12-11T01:34:52.126299+00:00"
+      "curia_rank": 223,
+      "fetched_at": "2026-12-12T01:32:01.437376+00:00"
     }
   },
   {
@@ -31022,8 +31691,8 @@
       "formatted_id": "26.4745",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 223,
-      "fetched_at": "2026-12-11T01:34:52.760828+00:00"
+      "curia_rank": 224,
+      "fetched_at": "2026-12-12T01:32:01.960326+00:00"
     }
   },
   {
@@ -31134,8 +31803,8 @@
       "formatted_id": "26.4744",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 224,
-      "fetched_at": "2026-12-11T01:34:53.339297+00:00"
+      "curia_rank": 225,
+      "fetched_at": "2026-12-12T01:32:02.545861+00:00"
     }
   },
   {
@@ -31246,8 +31915,8 @@
       "formatted_id": "26.4743",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 225,
-      "fetched_at": "2026-12-11T01:34:53.839430+00:00"
+      "curia_rank": 226,
+      "fetched_at": "2026-12-12T01:32:03.098812+00:00"
     }
   },
   {
@@ -31368,8 +32037,8 @@
       "formatted_id": "26.4742",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 226,
-      "fetched_at": "2026-12-11T01:34:54.420272+00:00"
+      "curia_rank": 227,
+      "fetched_at": "2026-12-12T01:32:03.611942+00:00"
     }
   },
   {
@@ -31500,8 +32169,8 @@
       "formatted_id": "26.4741",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 227,
-      "fetched_at": "2026-12-11T01:34:55.013006+00:00"
+      "curia_rank": 228,
+      "fetched_at": "2026-12-12T01:32:04.154118+00:00"
     }
   },
   {
@@ -31635,8 +32304,8 @@
       "formatted_id": "26.1066",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 228,
-      "fetched_at": "2026-12-11T01:34:55.558569+00:00"
+      "curia_rank": 229,
+      "fetched_at": "2026-12-12T01:32:04.682750+00:00"
     }
   },
   {
@@ -31782,8 +32451,8 @@
       "formatted_id": "26.8102",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 229,
-      "fetched_at": "2026-12-11T01:34:56.092515+00:00"
+      "curia_rank": 230,
+      "fetched_at": "2026-12-12T01:32:05.260474+00:00"
     }
   },
   {
@@ -31938,8 +32607,8 @@
       "formatted_id": "26.8101",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 230,
-      "fetched_at": "2026-12-11T01:34:56.722056+00:00"
+      "curia_rank": 231,
+      "fetched_at": "2026-12-12T01:32:05.804586+00:00"
     }
   },
   {
@@ -32094,8 +32763,8 @@
       "formatted_id": "26.8100",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 231,
-      "fetched_at": "2026-12-11T01:34:57.307645+00:00"
+      "curia_rank": 232,
+      "fetched_at": "2026-12-12T01:32:06.438734+00:00"
     }
   },
   {
@@ -32250,8 +32919,8 @@
       "formatted_id": "26.8099",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 232,
-      "fetched_at": "2026-12-11T01:34:57.958988+00:00"
+      "curia_rank": 233,
+      "fetched_at": "2026-12-12T01:32:06.988122+00:00"
     }
   },
   {
@@ -32397,8 +33066,8 @@
       "formatted_id": "26.8098",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 233,
-      "fetched_at": "2026-12-11T01:34:58.477185+00:00"
+      "curia_rank": 234,
+      "fetched_at": "2026-12-12T01:32:07.500677+00:00"
     }
   },
   {
@@ -32544,8 +33213,8 @@
       "formatted_id": "26.8097",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 234,
-      "fetched_at": "2026-12-11T01:34:59.023426+00:00"
+      "curia_rank": 235,
+      "fetched_at": "2026-12-12T01:32:08.092709+00:00"
     }
   },
   {
@@ -32700,8 +33369,8 @@
       "formatted_id": "26.8096",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 235,
-      "fetched_at": "2026-12-11T01:34:59.551229+00:00"
+      "curia_rank": 236,
+      "fetched_at": "2026-12-12T01:32:08.614014+00:00"
     }
   },
   {
@@ -32856,8 +33525,8 @@
       "formatted_id": "26.8095",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 236,
-      "fetched_at": "2026-12-11T01:35:00.111060+00:00"
+      "curia_rank": 237,
+      "fetched_at": "2026-12-12T01:32:09.205489+00:00"
     }
   },
   {
@@ -33003,8 +33672,8 @@
       "formatted_id": "26.8094",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 237,
-      "fetched_at": "2026-12-11T01:35:00.702442+00:00"
+      "curia_rank": 238,
+      "fetched_at": "2026-12-12T01:32:09.734370+00:00"
     }
   },
   {
@@ -33159,8 +33828,8 @@
       "formatted_id": "26.8093",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 238,
-      "fetched_at": "2026-12-11T01:35:01.425921+00:00"
+      "curia_rank": 239,
+      "fetched_at": "2026-12-12T01:32:10.329042+00:00"
     }
   },
   {
@@ -33315,8 +33984,8 @@
       "formatted_id": "26.8092",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 239,
-      "fetched_at": "2026-12-11T01:35:01.985944+00:00"
+      "curia_rank": 240,
+      "fetched_at": "2026-12-12T01:32:10.856831+00:00"
     }
   },
   {
@@ -33462,8 +34131,8 @@
       "formatted_id": "26.8091",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 240,
-      "fetched_at": "2026-12-11T01:35:02.552116+00:00"
+      "curia_rank": 241,
+      "fetched_at": "2026-12-12T01:32:11.383347+00:00"
     }
   },
   {
@@ -33618,8 +34287,8 @@
       "formatted_id": "26.8090",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 241,
-      "fetched_at": "2026-12-11T01:35:03.053515+00:00"
+      "curia_rank": 242,
+      "fetched_at": "2026-12-12T01:32:12.066543+00:00"
     }
   },
   {
@@ -33765,8 +34434,8 @@
       "formatted_id": "26.8089",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 242,
-      "fetched_at": "2026-12-11T01:35:03.605404+00:00"
+      "curia_rank": 243,
+      "fetched_at": "2026-12-12T01:32:12.610720+00:00"
     }
   },
   {
@@ -33921,8 +34590,8 @@
       "formatted_id": "26.8088",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 243,
-      "fetched_at": "2026-12-11T01:35:04.115361+00:00"
+      "curia_rank": 244,
+      "fetched_at": "2026-12-12T01:32:13.258520+00:00"
     }
   },
   {
@@ -34068,8 +34737,8 @@
       "formatted_id": "26.8087",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 244,
-      "fetched_at": "2026-12-11T01:35:04.718243+00:00"
+      "curia_rank": 245,
+      "fetched_at": "2026-12-12T01:32:13.770111+00:00"
     }
   },
   {
@@ -34224,8 +34893,8 @@
       "formatted_id": "26.8086",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 245,
-      "fetched_at": "2026-12-11T01:35:05.490465+00:00"
+      "curia_rank": 246,
+      "fetched_at": "2026-12-12T01:32:14.360384+00:00"
     }
   },
   {
@@ -34380,8 +35049,8 @@
       "formatted_id": "26.8085",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 246,
-      "fetched_at": "2026-12-11T01:35:06.039696+00:00"
+      "curia_rank": 247,
+      "fetched_at": "2026-12-12T01:32:14.907549+00:00"
     }
   },
   {
@@ -34536,8 +35205,8 @@
       "formatted_id": "26.8084",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 247,
-      "fetched_at": "2026-12-11T01:35:06.574283+00:00"
+      "curia_rank": 248,
+      "fetched_at": "2026-12-12T01:32:15.520660+00:00"
     }
   },
   {
@@ -34692,8 +35361,8 @@
       "formatted_id": "26.8083",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 248,
-      "fetched_at": "2026-12-11T01:35:07.080938+00:00"
+      "curia_rank": 249,
+      "fetched_at": "2026-12-12T01:32:16.086774+00:00"
     }
   },
   {
@@ -34848,8 +35517,8 @@
       "formatted_id": "26.8082",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 249,
-      "fetched_at": "2026-12-11T01:35:07.580437+00:00"
+      "curia_rank": 250,
+      "fetched_at": "2026-12-12T01:32:16.699944+00:00"
     }
   },
   {
@@ -35004,8 +35673,8 @@
       "formatted_id": "26.8081",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 250,
-      "fetched_at": "2026-12-11T01:35:08.160358+00:00"
+      "curia_rank": 251,
+      "fetched_at": "2026-12-12T01:32:17.218638+00:00"
     }
   },
   {
@@ -35151,8 +35820,8 @@
       "formatted_id": "26.8080",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 251,
-      "fetched_at": "2026-12-11T01:35:08.727642+00:00"
+      "curia_rank": 252,
+      "fetched_at": "2026-12-12T01:32:17.909917+00:00"
     }
   },
   {
@@ -35292,8 +35961,8 @@
       "formatted_id": "26.8079",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 252,
-      "fetched_at": "2026-12-11T01:35:09.273613+00:00"
+      "curia_rank": 253,
+      "fetched_at": "2026-12-12T01:32:18.447429+00:00"
     }
   },
   {
@@ -35448,8 +36117,8 @@
       "formatted_id": "26.8078",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 253,
-      "fetched_at": "2026-12-11T01:35:09.785845+00:00"
+      "curia_rank": 254,
+      "fetched_at": "2026-12-12T01:32:18.983193+00:00"
     }
   },
   {
@@ -35604,8 +36273,8 @@
       "formatted_id": "26.8077",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 254,
-      "fetched_at": "2026-12-11T01:35:10.306883+00:00"
+      "curia_rank": 255,
+      "fetched_at": "2026-12-12T01:32:19.541970+00:00"
     }
   },
   {
@@ -35760,8 +36429,8 @@
       "formatted_id": "26.8076",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 255,
-      "fetched_at": "2026-12-11T01:35:10.860201+00:00"
+      "curia_rank": 256,
+      "fetched_at": "2026-12-12T01:32:20.186716+00:00"
     }
   },
   {
@@ -35916,8 +36585,8 @@
       "formatted_id": "26.8075",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 256,
-      "fetched_at": "2026-12-11T01:35:11.449911+00:00"
+      "curia_rank": 257,
+      "fetched_at": "2026-12-12T01:32:20.733613+00:00"
     }
   },
   {
@@ -36063,8 +36732,8 @@
       "formatted_id": "26.8074",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 257,
-      "fetched_at": "2026-12-11T01:35:11.996423+00:00"
+      "curia_rank": 258,
+      "fetched_at": "2026-12-12T01:32:21.261318+00:00"
     }
   },
   {
@@ -36219,8 +36888,8 @@
       "formatted_id": "26.8073",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 258,
-      "fetched_at": "2026-12-11T01:35:12.527912+00:00"
+      "curia_rank": 259,
+      "fetched_at": "2026-12-12T01:32:21.803768+00:00"
     }
   },
   {
@@ -36359,8 +37028,8 @@
       "formatted_id": "26.8072",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 259,
-      "fetched_at": "2026-12-11T01:35:13.092030+00:00"
+      "curia_rank": 260,
+      "fetched_at": "2026-12-12T01:32:22.328472+00:00"
     }
   },
   {
@@ -36515,8 +37184,8 @@
       "formatted_id": "26.8071",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 260,
-      "fetched_at": "2026-12-11T01:35:13.656632+00:00"
+      "curia_rank": 261,
+      "fetched_at": "2026-12-12T01:32:22.853151+00:00"
     }
   },
   {
@@ -36641,8 +37310,8 @@
       "formatted_id": "26.4740",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 261,
-      "fetched_at": "2026-12-11T01:35:14.186732+00:00"
+      "curia_rank": 262,
+      "fetched_at": "2026-12-12T01:32:23.445561+00:00"
     }
   },
   {
@@ -36753,8 +37422,8 @@
       "formatted_id": "26.4739",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 262,
-      "fetched_at": "2026-12-11T01:35:14.686907+00:00"
+      "curia_rank": 263,
+      "fetched_at": "2026-12-12T01:32:23.970797+00:00"
     }
   },
   {
@@ -36865,8 +37534,8 @@
       "formatted_id": "26.4738",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 263,
-      "fetched_at": "2026-12-11T01:35:15.199683+00:00"
+      "curia_rank": 264,
+      "fetched_at": "2026-12-12T01:32:24.551716+00:00"
     }
   },
   {
@@ -37015,8 +37684,8 @@
       "formatted_id": "26.4737",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 264,
-      "fetched_at": "2026-12-11T01:35:15.728631+00:00"
+      "curia_rank": 265,
+      "fetched_at": "2026-12-12T01:32:25.074191+00:00"
     }
   },
   {
@@ -37141,8 +37810,8 @@
       "formatted_id": "26.4736",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 265,
-      "fetched_at": "2026-12-11T01:35:16.264986+00:00"
+      "curia_rank": 266,
+      "fetched_at": "2026-12-12T01:32:25.618864+00:00"
     }
   },
   {
@@ -37267,8 +37936,8 @@
       "formatted_id": "26.4735",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 266,
-      "fetched_at": "2026-12-11T01:35:16.841077+00:00"
+      "curia_rank": 267,
+      "fetched_at": "2026-12-12T01:32:26.158523+00:00"
     }
   },
   {
@@ -37396,8 +38065,8 @@
       "formatted_id": "26.4734",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 267,
-      "fetched_at": "2026-12-11T01:35:17.328117+00:00"
+      "curia_rank": 268,
+      "fetched_at": "2026-12-12T01:32:26.800526+00:00"
     }
   },
   {
@@ -37508,8 +38177,8 @@
       "formatted_id": "26.1065",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 268,
-      "fetched_at": "2026-12-11T01:35:17.849370+00:00"
+      "curia_rank": 269,
+      "fetched_at": "2026-12-12T01:32:27.336038+00:00"
     }
   },
   {
@@ -37620,8 +38289,8 @@
       "formatted_id": "26.1064",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 269,
-      "fetched_at": "2026-12-11T01:35:18.335712+00:00"
+      "curia_rank": 270,
+      "fetched_at": "2026-12-12T01:32:28.014184+00:00"
     }
   },
   {
@@ -37739,8 +38408,8 @@
       "formatted_id": "26.1063",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 270,
-      "fetched_at": "2026-12-11T01:35:18.876733+00:00"
+      "curia_rank": 271,
+      "fetched_at": "2026-12-12T01:32:28.612028+00:00"
     }
   },
   {
@@ -37858,8 +38527,8 @@
       "formatted_id": "26.1062",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 271,
-      "fetched_at": "2026-12-11T01:35:19.387038+00:00"
+      "curia_rank": 272,
+      "fetched_at": "2026-12-12T01:32:29.134322+00:00"
     }
   },
   {
@@ -37970,8 +38639,8 @@
       "formatted_id": "26.1061",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 272,
-      "fetched_at": "2026-12-11T01:35:19.941586+00:00"
+      "curia_rank": 273,
+      "fetched_at": "2026-12-12T01:32:29.654906+00:00"
     }
   },
   {
@@ -38043,8 +38712,8 @@
       "formatted_id": "26.9023",
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
-      "curia_rank": 273,
-      "fetched_at": "2026-12-11T01:35:20.451804+00:00"
+      "curia_rank": 274,
+      "fetched_at": "2026-12-12T01:32:30.241568+00:00"
     }
   },
   {
@@ -38190,8 +38859,8 @@
       "formatted_id": "26.8070",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 274,
-      "fetched_at": "2026-12-11T01:35:20.951162+00:00"
+      "curia_rank": 275,
+      "fetched_at": "2026-12-12T01:32:30.818558+00:00"
     }
   },
   {
@@ -38346,8 +39015,8 @@
       "formatted_id": "26.8069",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 275,
-      "fetched_at": "2026-12-11T01:35:21.449595+00:00"
+      "curia_rank": 276,
+      "fetched_at": "2026-12-12T01:32:31.335347+00:00"
     }
   },
   {
@@ -38502,8 +39171,8 @@
       "formatted_id": "26.8068",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 276,
-      "fetched_at": "2026-12-11T01:35:22.019019+00:00"
+      "curia_rank": 277,
+      "fetched_at": "2026-12-12T01:32:31.992965+00:00"
     }
   },
   {
@@ -38649,8 +39318,8 @@
       "formatted_id": "26.8067",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 277,
-      "fetched_at": "2026-12-11T01:35:22.554514+00:00"
+      "curia_rank": 278,
+      "fetched_at": "2026-12-12T01:32:32.510557+00:00"
     }
   },
   {
@@ -38796,8 +39465,8 @@
       "formatted_id": "26.8066",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 278,
-      "fetched_at": "2026-12-11T01:35:23.082993+00:00"
+      "curia_rank": 279,
+      "fetched_at": "2026-12-12T01:32:33.148941+00:00"
     }
   },
   {
@@ -38952,8 +39621,8 @@
       "formatted_id": "26.8065",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 279,
-      "fetched_at": "2026-12-11T01:35:23.582246+00:00"
+      "curia_rank": 280,
+      "fetched_at": "2026-12-12T01:32:33.673927+00:00"
     }
   },
   {
@@ -39108,8 +39777,8 @@
       "formatted_id": "26.8064",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 280,
-      "fetched_at": "2026-12-11T01:35:24.139216+00:00"
+      "curia_rank": 281,
+      "fetched_at": "2026-12-12T01:32:34.288096+00:00"
     }
   },
   {
@@ -39264,8 +39933,8 @@
       "formatted_id": "26.8063",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 281,
-      "fetched_at": "2026-12-11T01:35:24.667101+00:00"
+      "curia_rank": 282,
+      "fetched_at": "2026-12-12T01:32:34.822736+00:00"
     }
   },
   {
@@ -39420,8 +40089,8 @@
       "formatted_id": "26.8062",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 282,
-      "fetched_at": "2026-12-11T01:35:25.166223+00:00"
+      "curia_rank": 283,
+      "fetched_at": "2026-12-12T01:32:35.403139+00:00"
     }
   },
   {
@@ -39576,8 +40245,8 @@
       "formatted_id": "26.8061",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 283,
-      "fetched_at": "2026-12-11T01:35:26.004000+00:00"
+      "curia_rank": 284,
+      "fetched_at": "2026-12-12T01:32:35.943749+00:00"
     }
   },
   {
@@ -39732,8 +40401,8 @@
       "formatted_id": "26.8060",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 284,
-      "fetched_at": "2026-12-11T01:35:26.510304+00:00"
+      "curia_rank": 285,
+      "fetched_at": "2026-12-12T01:32:36.482005+00:00"
     }
   },
   {
@@ -39888,8 +40557,8 @@
       "formatted_id": "26.8059",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 285,
-      "fetched_at": "2026-12-11T01:35:27.087042+00:00"
+      "curia_rank": 286,
+      "fetched_at": "2026-12-12T01:32:37.075510+00:00"
     }
   },
   {
@@ -40044,8 +40713,8 @@
       "formatted_id": "26.8058",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 286,
-      "fetched_at": "2026-12-11T01:35:27.583710+00:00"
+      "curia_rank": 287,
+      "fetched_at": "2026-12-12T01:32:37.617265+00:00"
     }
   },
   {
@@ -40200,8 +40869,8 @@
       "formatted_id": "26.8057",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 287,
-      "fetched_at": "2026-12-11T01:35:28.393819+00:00"
+      "curia_rank": 288,
+      "fetched_at": "2026-12-12T01:32:38.300779+00:00"
     }
   },
   {
@@ -40356,8 +41025,8 @@
       "formatted_id": "26.8056",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 288,
-      "fetched_at": "2026-12-11T01:35:29.174202+00:00"
+      "curia_rank": 289,
+      "fetched_at": "2026-12-12T01:32:38.845126+00:00"
     }
   },
   {
@@ -40512,8 +41181,8 @@
       "formatted_id": "26.8055",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 289,
-      "fetched_at": "2026-12-11T01:35:29.750642+00:00"
+      "curia_rank": 290,
+      "fetched_at": "2026-12-12T01:32:39.528696+00:00"
     }
   },
   {
@@ -40668,8 +41337,8 @@
       "formatted_id": "26.8054",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 290,
-      "fetched_at": "2026-12-11T01:35:30.336446+00:00"
+      "curia_rank": 291,
+      "fetched_at": "2026-12-12T01:32:40.107826+00:00"
     }
   },
   {
@@ -40824,8 +41493,8 @@
       "formatted_id": "26.8053",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 291,
-      "fetched_at": "2026-12-11T01:35:30.847030+00:00"
+      "curia_rank": 292,
+      "fetched_at": "2026-12-12T01:32:40.686043+00:00"
     }
   },
   {
@@ -40980,8 +41649,8 @@
       "formatted_id": "26.8052",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 292,
-      "fetched_at": "2026-12-11T01:35:31.412091+00:00"
+      "curia_rank": 293,
+      "fetched_at": "2026-12-12T01:32:41.230279+00:00"
     }
   },
   {
@@ -41136,8 +41805,8 @@
       "formatted_id": "26.8051",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 293,
-      "fetched_at": "2026-12-11T01:35:31.944252+00:00"
+      "curia_rank": 294,
+      "fetched_at": "2026-12-12T01:32:41.912136+00:00"
     }
   },
   {
@@ -41292,8 +41961,8 @@
       "formatted_id": "26.8050",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 294,
-      "fetched_at": "2026-12-11T01:35:32.508168+00:00"
+      "curia_rank": 295,
+      "fetched_at": "2026-12-12T01:32:42.469157+00:00"
     }
   },
   {
@@ -41448,8 +42117,8 @@
       "formatted_id": "26.8049",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 295,
-      "fetched_at": "2026-12-11T01:35:33.041734+00:00"
+      "curia_rank": 296,
+      "fetched_at": "2026-12-12T01:32:43.037796+00:00"
     }
   },
   {
@@ -41604,8 +42273,8 @@
       "formatted_id": "26.8048",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 296,
-      "fetched_at": "2026-12-11T01:35:33.604527+00:00"
+      "curia_rank": 297,
+      "fetched_at": "2026-12-12T01:32:43.679736+00:00"
     }
   },
   {
@@ -41760,8 +42429,8 @@
       "formatted_id": "26.8047",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 297,
-      "fetched_at": "2026-12-11T01:35:34.097679+00:00"
+      "curia_rank": 298,
+      "fetched_at": "2026-12-12T01:32:44.196967+00:00"
     }
   },
   {
@@ -41916,8 +42585,8 @@
       "formatted_id": "26.8046",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 298,
-      "fetched_at": "2026-12-11T01:35:34.598595+00:00"
+      "curia_rank": 299,
+      "fetched_at": "2026-12-12T01:32:44.760553+00:00"
     }
   },
   {
@@ -42072,8 +42741,8 @@
       "formatted_id": "26.8045",
       "type_id": "14",
       "type_name": "Fragestunde",
-      "curia_rank": 299,
-      "fetched_at": "2026-12-11T01:35:35.151719+00:00"
+      "curia_rank": 300,
+      "fetched_at": "2026-12-12T01:32:45.322046+00:00"
     }
   },
   {
@@ -42186,8 +42855,8 @@
       "formatted_id": "26.4733",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 300,
-      "fetched_at": "2026-12-11T01:35:35.687701+00:00"
+      "curia_rank": 301,
+      "fetched_at": "2026-12-12T01:32:45.881066+00:00"
     }
   },
   {
@@ -42312,8 +42981,8 @@
       "formatted_id": "26.4732",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 301,
-      "fetched_at": "2026-12-11T01:35:36.339441+00:00"
+      "curia_rank": 302,
+      "fetched_at": "2026-12-12T01:32:46.414577+00:00"
     }
   },
   {
@@ -42438,8 +43107,8 @@
       "formatted_id": "26.4731",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 302,
-      "fetched_at": "2026-12-11T01:35:36.856777+00:00"
+      "curia_rank": 303,
+      "fetched_at": "2026-12-12T01:32:46.958660+00:00"
     }
   },
   {
@@ -42564,8 +43233,8 @@
       "formatted_id": "26.4730",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 303,
-      "fetched_at": "2026-12-11T01:35:37.430733+00:00"
+      "curia_rank": 304,
+      "fetched_at": "2026-12-12T01:32:47.566184+00:00"
     }
   },
   {
@@ -42683,8 +43352,8 @@
       "formatted_id": "26.4729",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 304,
-      "fetched_at": "2026-12-11T01:35:37.947630+00:00"
+      "curia_rank": 305,
+      "fetched_at": "2026-12-12T01:32:48.144878+00:00"
     }
   },
   {
@@ -42802,8 +43471,8 @@
       "formatted_id": "26.4728",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 305,
-      "fetched_at": "2026-12-11T01:35:38.499753+00:00"
+      "curia_rank": 306,
+      "fetched_at": "2026-12-12T01:32:48.778073+00:00"
     }
   },
   {
@@ -42925,8 +43594,8 @@
       "formatted_id": "26.2098",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 306,
-      "fetched_at": "2026-12-11T01:35:39.055985+00:00"
+      "curia_rank": 307,
+      "fetched_at": "2026-12-12T01:32:49.304194+00:00"
     }
   },
   {
@@ -43037,8 +43706,8 @@
       "formatted_id": "26.1060",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 307,
-      "fetched_at": "2026-12-11T01:35:39.678120+00:00"
+      "curia_rank": 308,
+      "fetched_at": "2026-12-12T01:32:49.828761+00:00"
     }
   },
   {
@@ -43149,8 +43818,8 @@
       "formatted_id": "26.1059",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 308,
-      "fetched_at": "2026-12-11T01:35:40.220247+00:00"
+      "curia_rank": 309,
+      "fetched_at": "2026-12-12T01:32:50.427539+00:00"
     }
   },
   {
@@ -43272,8 +43941,8 @@
       "formatted_id": "26.2087",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 309,
-      "fetched_at": "2026-12-11T01:35:40.716061+00:00"
+      "curia_rank": 310,
+      "fetched_at": "2026-12-12T01:32:50.968244+00:00"
     }
   },
   {
@@ -43395,8 +44064,8 @@
       "formatted_id": "26.2090",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 310,
-      "fetched_at": "2026-12-11T01:35:41.474303+00:00"
+      "curia_rank": 311,
+      "fetched_at": "2026-12-12T01:32:51.554552+00:00"
     }
   },
   {
@@ -43518,8 +44187,8 @@
       "formatted_id": "26.2089",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 311,
-      "fetched_at": "2026-12-11T01:35:41.999736+00:00"
+      "curia_rank": 312,
+      "fetched_at": "2026-12-12T01:32:52.122381+00:00"
     }
   },
   {
@@ -43641,8 +44310,118 @@
       "formatted_id": "26.2091",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 312,
-      "fetched_at": "2026-12-11T01:35:42.537989+00:00"
+      "curia_rank": 313,
+      "fetched_at": "2026-12-12T01:32:52.721792+00:00"
+    }
+  },
+  {
+    "id": 20260318,
+    "updated": "2026-12-11T15:56:24Z",
+    "affairType": {
+      "abbreviation": "Kt. Iv.",
+      "id": 3,
+      "name": "Standesinitiative"
+    },
+    "author": {
+      "canton": {
+        "abbreviation": "FR",
+        "id": 10,
+        "name": "Freiburg"
+      },
+      "type": "author"
+    },
+    "deposit": {
+      "date": "2026-11-26T00:00:00Z",
+      "legislativePeriod": 52,
+      "session": "5216"
+    },
+    "descriptors": [],
+    "drafts": [
+      {
+        "consultation": {
+          "resolutions": []
+        },
+        "federalCouncilProposal": {},
+        "index": 0,
+        "links": [],
+        "preConsultations": [],
+        "references": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "Parl",
+            "id": 1,
+            "name": "Parlament",
+            "leading": true
+          }
+        ],
+        "states": [
+          {
+            "date": "/Date(1795647600000+0100)/",
+            "id": 202,
+            "name": "Eingereicht"
+          }
+        ],
+        "texts": []
+      }
+    ],
+    "language": "de",
+    "priorityCouncils": [
+      {
+        "abbreviation": "SR",
+        "id": 2,
+        "name": "Ständerat",
+        "type": "S",
+        "priority": 1
+      }
+    ],
+    "relatedAffairs": [],
+    "roles": [
+      {
+        "canton": {
+          "abbreviation": "FR",
+          "id": 10,
+          "name": "Freiburg"
+        },
+        "type": "author"
+      }
+    ],
+    "shortId": "26.318",
+    "state": {
+      "id": 202,
+      "name": "Eingereicht",
+      "doneKey": "0",
+      "newKey": 0
+    },
+    "texts": [
+      {
+        "type": {
+          "id": 6,
+          "name": "Begründung"
+        },
+        "value": "<p>Das Schweizer Parlament beschloss 2021, Meldepflicht für den Handel mit Pflanzenschutzmitteln und für deren Nutzung sowie für den Handel von Nährstoffen einzuführen und änderte das LwG dementsprechend. Auslöser für diesen Beschluss waren die Volksinitiativen «Für sauberes Trinkwasser und gesunde Nahrung» (Trinkwasserinitiative) und «Für eine Schweiz ohne synthetische Pestizide» (Pestizidinitiative), die in der Folge vom Volk abgelehnt wurden. Im Abstimmungsbüchlein zur Volksabstimmung vom 13.&nbsp;Juni&nbsp;2021 wurde diese Meldepflicht als proaktive risikosenkende Massnahme bezeichnet und als Argument für die Ablehnung der Initiativen angeführt.</p><p>Zur Umsetzung der gesetzlichen Meldepflicht entwickelte das Bundesamt für Landwirtschaft (BLW) in Zusammenarbeit mit den künftigen Nutzerinnen und Nutzern die Webapplikation digiFLUX.</p><p>Das BLW gab am 6.&nbsp;Mai&nbsp;2024 bekannt, dass die Meldepflicht in einer ersten Phase auf vereinfachte Weise erfüllt werden kann. Die Einführung der Handel mit Pflanzenschutzmitteln wurden um ein Jahr verschoben und soll 2026, gleichzeitig mit jener für den Nährstoffhandel, in Kraft treten. Die Einführung der Meldepflicht für die berufsmässige Nutzung von Pflanzenschutzmitteln wurde ebenfalls um ein Jahr verschoben und tritt 2027 in Kraft. Im Rahmen der vereinfachten Meldepflicht ist nur der jährliche Verbrauch an Pflanzenschutzmitteln pro Betrieb zu melden.</p><p>In der Zwischenzeit hat sich auch die Bundespolitik dieses Themas angenommen. Der Ständerat nahm am 3.&nbsp;März&nbsp;2025 im Rahmen der Beratung der Motion&nbsp;Kolly&nbsp;24.3078 «Aufhebung der Pflicht zur Verwendung von digiFLUX für Landwirtschaftsbetriebe» einstimmig einen Antrag der Kommission für Wirtschaft und Abgaben (WAK) zur Änderung der Motion an. In ihrer abgeänderten Fassung lautet die Motion: «Mit dieser Motion verlange ich, dass die Pflicht für Landwirtschaftsbetriebe, die digitale Plattform digiFLUX zu verwenden, unter strikter Einhaltung des Datenschutzes und vereinfacht auf Betriebsebene erfüllt werden kann. Weiter ist die Mitteilungspflicht für Nebenprodukte aus der Lebensmittelherstellung, die als Futtermittel eingesetzt werden, praxistauglich umzusetzen.» Die zuständige Kommission des Nationalrates beantragte ihrem Rat einstimmig, die Motion ebenfalls in dieser abgeänderten Fassung anzunehmen, was die grosse Kammer an ihrer Sitzung vom 4.&nbsp;Juni&nbsp;2025 auch tat.</p>"
+      },
+      {
+        "type": {
+          "id": 5,
+          "name": "Eingereichter Text"
+        },
+        "value": "<p>Gestützt auf Artikel&nbsp;160 Absatz&nbsp;1 der Bundesverfassung vom 18.&nbsp;April&nbsp;1999 reicht der Grosse Rat des Kantons Freiburg bei der Bundesversammlung folgende Standesinitiative ein:</p><p>Die Bundesversammlung wird aufgefordert, das Bundesgesetz vom 29.&nbsp;April&nbsp;1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG; SR&nbsp;910.1) folgendermassen zu ändern:</p><p>Art.&nbsp;164<i>a</i> Mitteilungspflicht für Nährstofflieferungen</p><p>Aufheben</p>"
+      },
+      {
+        "type": {
+          "id": 1,
+          "name": "Titel des Geschäftes"
+        },
+        "value": "Vereinfachung der Meldepflicht für Nährstoffe und Pflanzenschutzmittel (digiFLUX)"
+      }
+    ],
+    "title": "Vereinfachung der Meldepflicht für Nährstoffe und Pflanzenschutzmittel (digiFLUX)",
+    "_site": {
+      "formatted_id": "26.318",
+      "type_id": "3",
+      "type_name": "Standesinitiative",
+      "curia_rank": 314,
+      "fetched_at": "2026-12-12T01:32:53.303759+00:00"
     }
   },
   {
@@ -43764,8 +44543,8 @@
       "formatted_id": "26.2096",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 313,
-      "fetched_at": "2026-12-11T01:35:43.169289+00:00"
+      "curia_rank": 315,
+      "fetched_at": "2026-12-12T01:32:53.861159+00:00"
     }
   },
   {
@@ -43887,8 +44666,8 @@
       "formatted_id": "26.2094",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 314,
-      "fetched_at": "2026-12-11T01:35:43.701974+00:00"
+      "curia_rank": 316,
+      "fetched_at": "2026-12-12T01:32:54.662241+00:00"
     }
   },
   {
@@ -44010,8 +44789,8 @@
       "formatted_id": "26.2088",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 315,
-      "fetched_at": "2026-12-11T01:35:44.249116+00:00"
+      "curia_rank": 317,
+      "fetched_at": "2026-12-12T01:32:55.359357+00:00"
     }
   },
   {
@@ -44102,8 +44881,8 @@
       "formatted_id": "26.098",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 316,
-      "fetched_at": "2026-12-11T01:35:45.129840+00:00"
+      "curia_rank": 318,
+      "fetched_at": "2026-12-12T01:32:55.901258+00:00"
     }
   },
   {
@@ -44251,8 +45030,8 @@
       "formatted_id": "26.096",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 317,
-      "fetched_at": "2026-12-11T01:35:45.792290+00:00"
+      "curia_rank": 319,
+      "fetched_at": "2026-12-12T01:32:56.417226+00:00"
     }
   },
   {
@@ -44398,8 +45177,8 @@
       "formatted_id": "26.094",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 318,
-      "fetched_at": "2026-12-11T01:35:46.410918+00:00"
+      "curia_rank": 320,
+      "fetched_at": "2026-12-12T01:32:57.009054+00:00"
     }
   },
   {
@@ -44540,8 +45319,8 @@
       "formatted_id": "26.093",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 319,
-      "fetched_at": "2026-12-11T01:35:47.008306+00:00"
+      "curia_rank": 321,
+      "fetched_at": "2026-12-12T01:32:57.601657+00:00"
     }
   },
   {
@@ -44687,8 +45466,8 @@
       "formatted_id": "26.090",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 320,
-      "fetched_at": "2026-12-11T01:35:47.516546+00:00"
+      "curia_rank": 322,
+      "fetched_at": "2026-12-12T01:32:58.208174+00:00"
     }
   },
   {
@@ -44834,8 +45613,8 @@
       "formatted_id": "26.089",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 321,
-      "fetched_at": "2026-12-11T01:35:48.058217+00:00"
+      "curia_rank": 323,
+      "fetched_at": "2026-12-12T01:32:58.857691+00:00"
     }
   },
   {
@@ -44981,8 +45760,8 @@
       "formatted_id": "26.085",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 322,
-      "fetched_at": "2026-12-11T01:35:48.587274+00:00"
+      "curia_rank": 324,
+      "fetched_at": "2026-12-12T01:32:59.445471+00:00"
     }
   },
   {
@@ -45247,8 +46026,8 @@
       "formatted_id": "26.4727",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 323,
-      "fetched_at": "2026-12-11T01:35:49.106329+00:00"
+      "curia_rank": 325,
+      "fetched_at": "2026-12-12T01:33:00.085989+00:00"
     }
   },
   {
@@ -45370,8 +46149,8 @@
       "formatted_id": "26.2085",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 324,
-      "fetched_at": "2026-12-11T01:35:49.802582+00:00"
+      "curia_rank": 326,
+      "fetched_at": "2026-12-12T01:33:00.638908+00:00"
     }
   },
   {
@@ -45469,8 +46248,8 @@
       "formatted_id": "26.226",
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
-      "curia_rank": 325,
-      "fetched_at": "2026-12-11T01:35:50.362984+00:00"
+      "curia_rank": 327,
+      "fetched_at": "2026-12-12T01:33:01.261100+00:00"
     }
   },
   {
@@ -45677,8 +46456,8 @@
       "formatted_id": "26.4726",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 326,
-      "fetched_at": "2026-12-11T01:35:50.987089+00:00"
+      "curia_rank": 328,
+      "fetched_at": "2026-12-12T01:33:01.869504+00:00"
     }
   },
   {
@@ -45800,8 +46579,8 @@
       "formatted_id": "26.2070",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 327,
-      "fetched_at": "2026-12-11T01:35:51.552535+00:00"
+      "curia_rank": 329,
+      "fetched_at": "2026-12-12T01:33:02.418880+00:00"
     }
   },
   {
@@ -46054,8 +46833,8 @@
       "formatted_id": "26.4725",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 328,
-      "fetched_at": "2026-12-11T01:35:52.139738+00:00"
+      "curia_rank": 330,
+      "fetched_at": "2026-12-12T01:33:02.960283+00:00"
     }
   },
   {
@@ -46327,8 +47106,8 @@
       "formatted_id": "26.4724",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 329,
-      "fetched_at": "2026-12-11T01:35:52.787104+00:00"
+      "curia_rank": 331,
+      "fetched_at": "2026-12-12T01:33:03.600304+00:00"
     }
   },
   {
@@ -46600,8 +47379,8 @@
       "formatted_id": "26.4723",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 330,
-      "fetched_at": "2026-12-11T01:35:53.363277+00:00"
+      "curia_rank": 332,
+      "fetched_at": "2026-12-12T01:33:04.150710+00:00"
     }
   },
   {
@@ -46723,8 +47502,8 @@
       "formatted_id": "26.2092",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 331,
-      "fetched_at": "2026-12-11T01:35:53.890293+00:00"
+      "curia_rank": 333,
+      "fetched_at": "2026-12-12T01:33:04.686898+00:00"
     }
   },
   {
@@ -46940,8 +47719,8 @@
       "formatted_id": "26.477",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 332,
-      "fetched_at": "2026-12-11T01:35:54.476216+00:00"
+      "curia_rank": 334,
+      "fetched_at": "2026-12-12T01:33:05.229436+00:00"
     }
   },
   {
@@ -47211,8 +47990,8 @@
       "formatted_id": "26.4722",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 333,
-      "fetched_at": "2026-12-11T01:35:55.014587+00:00"
+      "curia_rank": 335,
+      "fetched_at": "2026-12-12T01:33:05.755010+00:00"
     }
   },
   {
@@ -47484,8 +48263,8 @@
       "formatted_id": "26.4721",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 334,
-      "fetched_at": "2026-12-11T01:35:55.584287+00:00"
+      "curia_rank": 336,
+      "fetched_at": "2026-12-12T01:33:06.345502+00:00"
     }
   },
   {
@@ -47607,8 +48386,8 @@
       "formatted_id": "26.2084",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 335,
-      "fetched_at": "2026-12-11T01:35:56.081196+00:00"
+      "curia_rank": 337,
+      "fetched_at": "2026-12-12T01:33:06.910820+00:00"
     }
   },
   {
@@ -47730,8 +48509,8 @@
       "formatted_id": "26.2083",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 336,
-      "fetched_at": "2026-12-11T01:35:56.683662+00:00"
+      "curia_rank": 338,
+      "fetched_at": "2026-12-12T01:33:07.455756+00:00"
     }
   },
   {
@@ -47853,8 +48632,8 @@
       "formatted_id": "26.2082",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 337,
-      "fetched_at": "2026-12-11T01:35:57.322188+00:00"
+      "curia_rank": 339,
+      "fetched_at": "2026-12-12T01:33:07.993675+00:00"
     }
   },
   {
@@ -47976,8 +48755,8 @@
       "formatted_id": "26.2081",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 338,
-      "fetched_at": "2026-12-11T01:35:57.844253+00:00"
+      "curia_rank": 340,
+      "fetched_at": "2026-12-12T01:33:08.529448+00:00"
     }
   },
   {
@@ -48099,8 +48878,8 @@
       "formatted_id": "26.2080",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 339,
-      "fetched_at": "2026-12-11T01:35:58.382251+00:00"
+      "curia_rank": 341,
+      "fetched_at": "2026-12-12T01:33:09.091696+00:00"
     }
   },
   {
@@ -48222,8 +49001,8 @@
       "formatted_id": "26.2079",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 340,
-      "fetched_at": "2026-12-11T01:35:58.948163+00:00"
+      "curia_rank": 342,
+      "fetched_at": "2026-12-12T01:33:09.606928+00:00"
     }
   },
   {
@@ -48345,8 +49124,8 @@
       "formatted_id": "26.2078",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 341,
-      "fetched_at": "2026-12-11T01:35:59.511408+00:00"
+      "curia_rank": 343,
+      "fetched_at": "2026-12-12T01:33:10.166060+00:00"
     }
   },
   {
@@ -48468,8 +49247,8 @@
       "formatted_id": "26.2077",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 342,
-      "fetched_at": "2026-12-11T01:36:00.063549+00:00"
+      "curia_rank": 344,
+      "fetched_at": "2026-12-12T01:33:10.712524+00:00"
     }
   },
   {
@@ -48591,8 +49370,8 @@
       "formatted_id": "26.2076",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 343,
-      "fetched_at": "2026-12-11T01:36:00.565031+00:00"
+      "curia_rank": 345,
+      "fetched_at": "2026-12-12T01:33:11.304624+00:00"
     }
   },
   {
@@ -48714,8 +49493,8 @@
       "formatted_id": "26.2075",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 344,
-      "fetched_at": "2026-12-11T01:36:01.085820+00:00"
+      "curia_rank": 346,
+      "fetched_at": "2026-12-12T01:33:11.833718+00:00"
     }
   },
   {
@@ -48837,8 +49616,8 @@
       "formatted_id": "26.2074",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 345,
-      "fetched_at": "2026-12-11T01:36:01.616844+00:00"
+      "curia_rank": 347,
+      "fetched_at": "2026-12-12T01:33:12.490900+00:00"
     }
   },
   {
@@ -48960,8 +49739,8 @@
       "formatted_id": "26.2073",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 346,
-      "fetched_at": "2026-12-11T01:36:02.156768+00:00"
+      "curia_rank": 348,
+      "fetched_at": "2026-12-12T01:33:13.180847+00:00"
     }
   },
   {
@@ -49083,8 +49862,8 @@
       "formatted_id": "26.2072",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 347,
-      "fetched_at": "2026-12-11T01:36:02.702522+00:00"
+      "curia_rank": 349,
+      "fetched_at": "2026-12-12T01:33:13.812770+00:00"
     }
   },
   {
@@ -49206,8 +49985,8 @@
       "formatted_id": "26.2071",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 348,
-      "fetched_at": "2026-12-11T01:36:03.204127+00:00"
+      "curia_rank": 350,
+      "fetched_at": "2026-12-12T01:33:14.366804+00:00"
     }
   },
   {
@@ -49636,8 +50415,8 @@
       "formatted_id": "26.095",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 349,
-      "fetched_at": "2026-12-11T01:36:03.781619+00:00"
+      "curia_rank": 351,
+      "fetched_at": "2026-12-12T01:33:15.007835+00:00"
     }
   },
   {
@@ -49910,8 +50689,8 @@
       "formatted_id": "26.088",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 350,
-      "fetched_at": "2026-12-11T01:36:04.469150+00:00"
+      "curia_rank": 352,
+      "fetched_at": "2026-12-12T01:33:15.673277+00:00"
     }
   },
   {
@@ -50099,8 +50878,8 @@
       "formatted_id": "26.065",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 351,
-      "fetched_at": "2026-12-11T01:36:05.004893+00:00"
+      "curia_rank": 353,
+      "fetched_at": "2026-12-12T01:33:16.328224+00:00"
     }
   },
   {
@@ -50372,8 +51151,8 @@
       "formatted_id": "26.4720",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 352,
-      "fetched_at": "2026-12-11T01:36:05.619828+00:00"
+      "curia_rank": 354,
+      "fetched_at": "2026-12-12T01:33:16.852396+00:00"
     }
   },
   {
@@ -50599,8 +51378,8 @@
       "formatted_id": "26.4719",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 353,
-      "fetched_at": "2026-12-11T01:36:06.164380+00:00"
+      "curia_rank": 355,
+      "fetched_at": "2026-12-12T01:33:17.612766+00:00"
     }
   },
   {
@@ -50853,8 +51632,8 @@
       "formatted_id": "26.4718",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 354,
-      "fetched_at": "2026-12-11T01:36:06.699307+00:00"
+      "curia_rank": 356,
+      "fetched_at": "2026-12-12T01:33:18.244890+00:00"
     }
   },
   {
@@ -50976,8 +51755,8 @@
       "formatted_id": "26.2097",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 355,
-      "fetched_at": "2026-12-11T01:36:07.215478+00:00"
+      "curia_rank": 357,
+      "fetched_at": "2026-12-12T01:33:18.899249+00:00"
     }
   },
   {
@@ -51099,8 +51878,8 @@
       "formatted_id": "26.2063",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 356,
-      "fetched_at": "2026-12-11T01:36:07.706330+00:00"
+      "curia_rank": 358,
+      "fetched_at": "2026-12-12T01:33:19.440891+00:00"
     }
   },
   {
@@ -51191,8 +51970,8 @@
       "formatted_id": "26.225",
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
-      "curia_rank": 357,
-      "fetched_at": "2026-12-11T01:36:08.222570+00:00"
+      "curia_rank": 359,
+      "fetched_at": "2026-12-12T01:33:19.983416+00:00"
     }
   },
   {
@@ -51290,8 +52069,8 @@
       "formatted_id": "26.224",
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
-      "curia_rank": 358,
-      "fetched_at": "2026-12-11T01:36:08.767109+00:00"
+      "curia_rank": 360,
+      "fetched_at": "2026-12-12T01:33:20.533033+00:00"
     }
   },
   {
@@ -51413,8 +52192,8 @@
       "formatted_id": "26.2093",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 359,
-      "fetched_at": "2026-12-11T01:36:09.262232+00:00"
+      "curia_rank": 361,
+      "fetched_at": "2026-12-12T01:33:21.139645+00:00"
     }
   },
   {
@@ -51665,8 +52444,8 @@
       "formatted_id": "26.083",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 360,
-      "fetched_at": "2026-12-11T01:36:09.840882+00:00"
+      "curia_rank": 362,
+      "fetched_at": "2026-12-12T01:33:21.696131+00:00"
     }
   },
   {
@@ -51914,8 +52693,8 @@
       "formatted_id": "26.082",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 361,
-      "fetched_at": "2026-12-11T01:36:10.408390+00:00"
+      "curia_rank": 363,
+      "fetched_at": "2026-12-12T01:33:22.330020+00:00"
     }
   },
   {
@@ -52037,8 +52816,8 @@
       "formatted_id": "26.2069",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 362,
-      "fetched_at": "2026-12-11T01:36:10.941761+00:00"
+      "curia_rank": 364,
+      "fetched_at": "2026-12-12T01:33:22.864625+00:00"
     }
   },
   {
@@ -52160,8 +52939,8 @@
       "formatted_id": "26.2068",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 363,
-      "fetched_at": "2026-12-11T01:36:11.446319+00:00"
+      "curia_rank": 365,
+      "fetched_at": "2026-12-12T01:33:23.440825+00:00"
     }
   },
   {
@@ -52283,8 +53062,8 @@
       "formatted_id": "26.2064",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 364,
-      "fetched_at": "2026-12-11T01:36:11.955121+00:00"
+      "curia_rank": 366,
+      "fetched_at": "2026-12-12T01:33:24.014425+00:00"
     }
   },
   {
@@ -52382,8 +53161,8 @@
       "formatted_id": "26.223",
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
-      "curia_rank": 365,
-      "fetched_at": "2026-12-11T01:36:12.505086+00:00"
+      "curia_rank": 367,
+      "fetched_at": "2026-12-12T01:33:24.548406+00:00"
     }
   },
   {
@@ -52505,8 +53284,8 @@
       "formatted_id": "26.2066",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 366,
-      "fetched_at": "2026-12-11T01:36:13.034378+00:00"
+      "curia_rank": 368,
+      "fetched_at": "2026-12-12T01:33:25.189839+00:00"
     }
   },
   {
@@ -52853,8 +53632,8 @@
       "formatted_id": "26.081",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 367,
-      "fetched_at": "2026-12-11T01:36:13.562690+00:00"
+      "curia_rank": 369,
+      "fetched_at": "2026-12-12T01:33:25.833086+00:00"
     }
   },
   {
@@ -53147,8 +53926,8 @@
       "formatted_id": "26.080",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 368,
-      "fetched_at": "2026-12-11T01:36:14.137986+00:00"
+      "curia_rank": 370,
+      "fetched_at": "2026-12-12T01:33:26.433139+00:00"
     }
   },
   {
@@ -53420,8 +54199,8 @@
       "formatted_id": "26.4717",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 369,
-      "fetched_at": "2026-12-11T01:36:14.705656+00:00"
+      "curia_rank": 371,
+      "fetched_at": "2026-12-12T01:33:27.002701+00:00"
     }
   },
   {
@@ -53693,8 +54472,8 @@
       "formatted_id": "26.4716",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 370,
-      "fetched_at": "2026-12-11T01:36:15.303220+00:00"
+      "curia_rank": 372,
+      "fetched_at": "2026-12-12T01:33:27.555578+00:00"
     }
   },
   {
@@ -53816,8 +54595,8 @@
       "formatted_id": "26.2086",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 371,
-      "fetched_at": "2026-12-11T01:36:15.794870+00:00"
+      "curia_rank": 373,
+      "fetched_at": "2026-12-12T01:33:28.210662+00:00"
     }
   },
   {
@@ -54028,8 +54807,8 @@
       "formatted_id": "26.476",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 372,
-      "fetched_at": "2026-12-11T01:36:16.327508+00:00"
+      "curia_rank": 374,
+      "fetched_at": "2026-12-12T01:33:28.756574+00:00"
     }
   },
   {
@@ -54282,8 +55061,8 @@
       "formatted_id": "26.4715",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 373,
-      "fetched_at": "2026-12-11T01:36:16.888683+00:00"
+      "curia_rank": 375,
+      "fetched_at": "2026-12-12T01:33:29.292681+00:00"
     }
   },
   {
@@ -54506,8 +55285,8 @@
       "formatted_id": "26.4712",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 374,
-      "fetched_at": "2026-12-11T01:36:17.471211+00:00"
+      "curia_rank": 376,
+      "fetched_at": "2026-12-12T01:33:29.949325+00:00"
     }
   },
   {
@@ -54660,8 +55439,8 @@
       "formatted_id": "26.317",
       "type_id": "3",
       "type_name": "Standesinitiative",
-      "curia_rank": 375,
-      "fetched_at": "2026-12-11T01:36:17.994364+00:00"
+      "curia_rank": 377,
+      "fetched_at": "2026-12-12T01:33:30.505063+00:00"
     }
   },
   {
@@ -54814,8 +55593,8 @@
       "formatted_id": "26.316",
       "type_id": "3",
       "type_name": "Standesinitiative",
-      "curia_rank": 376,
-      "fetched_at": "2026-12-11T01:36:18.502079+00:00"
+      "curia_rank": 378,
+      "fetched_at": "2026-12-12T01:33:31.025114+00:00"
     }
   },
   {
@@ -55043,8 +55822,8 @@
       "formatted_id": "26.4714",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 377,
-      "fetched_at": "2026-12-11T01:36:19.054168+00:00"
+      "curia_rank": 379,
+      "fetched_at": "2026-12-12T01:33:31.569195+00:00"
     }
   },
   {
@@ -55265,8 +56044,8 @@
       "formatted_id": "26.4713",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 378,
-      "fetched_at": "2026-12-11T01:36:19.636345+00:00"
+      "curia_rank": 380,
+      "fetched_at": "2026-12-12T01:33:32.096995+00:00"
     }
   },
   {
@@ -55559,8 +56338,8 @@
       "formatted_id": "26.4711",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 379,
-      "fetched_at": "2026-12-11T01:36:20.146300+00:00"
+      "curia_rank": 381,
+      "fetched_at": "2026-12-12T01:33:32.722229+00:00"
     }
   },
   {
@@ -55955,8 +56734,8 @@
       "formatted_id": "26.079",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 380,
-      "fetched_at": "2026-12-11T01:36:20.690457+00:00"
+      "curia_rank": 382,
+      "fetched_at": "2026-12-12T01:33:33.299537+00:00"
     }
   },
   {
@@ -56115,8 +56894,8 @@
       "formatted_id": "26.078",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 381,
-      "fetched_at": "2026-12-11T01:36:21.248040+00:00"
+      "curia_rank": 383,
+      "fetched_at": "2026-12-12T01:33:33.873822+00:00"
     }
   },
   {
@@ -56369,8 +57148,8 @@
       "formatted_id": "26.077",
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
-      "curia_rank": 382,
-      "fetched_at": "2026-12-11T01:36:21.821047+00:00"
+      "curia_rank": 384,
+      "fetched_at": "2026-12-12T01:33:34.412701+00:00"
     }
   },
   {
@@ -56622,8 +57401,8 @@
       "formatted_id": "26.4710",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 383,
-      "fetched_at": "2026-12-11T01:36:22.343975+00:00"
+      "curia_rank": 385,
+      "fetched_at": "2026-12-12T01:33:34.945990+00:00"
     }
   },
   {
@@ -56911,8 +57690,8 @@
       "formatted_id": "26.4709",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 384,
-      "fetched_at": "2026-12-11T01:36:22.882942+00:00"
+      "curia_rank": 386,
+      "fetched_at": "2026-12-12T01:33:35.613875+00:00"
     }
   },
   {
@@ -57034,8 +57813,8 @@
       "formatted_id": "26.2067",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 385,
-      "fetched_at": "2026-12-11T01:36:23.504582+00:00"
+      "curia_rank": 387,
+      "fetched_at": "2026-12-12T01:33:36.150333+00:00"
     }
   },
   {
@@ -57323,8 +58102,8 @@
       "formatted_id": "26.4708",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 386,
-      "fetched_at": "2026-12-11T01:36:24.058685+00:00"
+      "curia_rank": 388,
+      "fetched_at": "2026-12-12T01:33:36.772049+00:00"
     }
   },
   {
@@ -57612,8 +58391,8 @@
       "formatted_id": "26.4707",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 387,
-      "fetched_at": "2026-12-11T01:36:24.578856+00:00"
+      "curia_rank": 389,
+      "fetched_at": "2026-12-12T01:33:37.323539+00:00"
     }
   },
   {
@@ -57730,8 +58509,8 @@
       "formatted_id": "26.2062",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 388,
-      "fetched_at": "2026-12-11T01:36:25.065698+00:00"
+      "curia_rank": 390,
+      "fetched_at": "2026-12-12T01:33:37.836509+00:00"
     }
   },
   {
@@ -57853,8 +58632,8 @@
       "formatted_id": "26.2055",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 389,
-      "fetched_at": "2026-12-11T01:36:25.614568+00:00"
+      "curia_rank": 391,
+      "fetched_at": "2026-12-12T01:33:38.449660+00:00"
     }
   },
   {
@@ -58096,8 +58875,8 @@
       "formatted_id": "26.4706",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 390,
-      "fetched_at": "2026-12-11T01:36:26.287570+00:00"
+      "curia_rank": 392,
+      "fetched_at": "2026-12-12T01:33:39.359550+00:00"
     }
   },
   {
@@ -58219,8 +58998,8 @@
       "formatted_id": "26.2060",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 391,
-      "fetched_at": "2026-12-11T01:36:26.833793+00:00"
+      "curia_rank": 393,
+      "fetched_at": "2026-12-12T01:33:39.933681+00:00"
     }
   },
   {
@@ -58446,8 +59225,8 @@
       "formatted_id": "26.4704",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 392,
-      "fetched_at": "2026-12-11T01:36:27.544772+00:00"
+      "curia_rank": 394,
+      "fetched_at": "2026-12-12T01:33:40.453963+00:00"
     }
   },
   {
@@ -58632,8 +59411,8 @@
       "formatted_id": "26.475",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 393,
-      "fetched_at": "2026-12-11T01:36:28.149833+00:00"
+      "curia_rank": 395,
+      "fetched_at": "2026-12-12T01:33:41.040069+00:00"
     }
   },
   {
@@ -58918,8 +59697,8 @@
       "formatted_id": "26.474",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 394,
-      "fetched_at": "2026-12-11T01:36:28.715918+00:00"
+      "curia_rank": 396,
+      "fetched_at": "2026-12-12T01:33:41.593901+00:00"
     }
   },
   {
@@ -59091,8 +59870,8 @@
       "formatted_id": "26.4705",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 395,
-      "fetched_at": "2026-12-11T01:36:29.340396+00:00"
+      "curia_rank": 397,
+      "fetched_at": "2026-12-12T01:33:42.127888+00:00"
     }
   },
   {
@@ -59214,8 +59993,8 @@
       "formatted_id": "26.2056",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 396,
-      "fetched_at": "2026-12-11T01:36:29.910566+00:00"
+      "curia_rank": 398,
+      "fetched_at": "2026-12-12T01:33:42.666670+00:00"
     }
   },
   {
@@ -59503,8 +60282,8 @@
       "formatted_id": "26.4703",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 397,
-      "fetched_at": "2026-12-11T01:36:30.490215+00:00"
+      "curia_rank": 399,
+      "fetched_at": "2026-12-12T01:33:43.272875+00:00"
     }
   },
   {
@@ -59626,8 +60405,8 @@
       "formatted_id": "26.2053",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 398,
-      "fetched_at": "2026-12-11T01:36:31.048308+00:00"
+      "curia_rank": 400,
+      "fetched_at": "2026-12-12T01:33:43.840340+00:00"
     }
   },
   {
