@@ -87,7 +87,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 1,
-      "fetched_at": "2026-12-12T01:29:56.149979+00:00"
+      "fetched_at": "2026-12-13T00:03:40.073644+00:00"
     }
   },
   {
@@ -213,7 +213,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 2,
-      "fetched_at": "2026-12-12T01:29:57.248604+00:00"
+      "fetched_at": "2026-12-13T00:03:40.811499+00:00"
     }
   },
   {
@@ -395,7 +395,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 3,
-      "fetched_at": "2026-12-12T01:29:57.780361+00:00"
+      "fetched_at": "2026-12-13T00:03:41.793808+00:00"
     }
   },
   {
@@ -495,7 +495,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 4,
-      "fetched_at": "2026-12-12T01:29:58.618243+00:00"
+      "fetched_at": "2026-12-13T00:03:42.452584+00:00"
     }
   },
   {
@@ -1607,7 +1607,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 5,
-      "fetched_at": "2026-12-12T01:29:59.234613+00:00"
+      "fetched_at": "2026-12-13T00:03:43.614915+00:00"
     }
   },
   {
@@ -1803,7 +1803,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 6,
-      "fetched_at": "2026-12-12T01:29:59.789652+00:00"
+      "fetched_at": "2026-12-13T00:03:44.297186+00:00"
     }
   },
   {
@@ -1909,7 +1909,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 7,
-      "fetched_at": "2026-12-12T01:30:00.331939+00:00"
+      "fetched_at": "2026-12-13T00:03:44.978153+00:00"
     }
   },
   {
@@ -2028,7 +2028,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 8,
-      "fetched_at": "2026-12-12T01:30:00.882076+00:00"
+      "fetched_at": "2026-12-13T00:03:45.524655+00:00"
     }
   },
   {
@@ -2147,7 +2147,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 9,
-      "fetched_at": "2026-12-12T01:30:01.405629+00:00"
+      "fetched_at": "2026-12-13T00:03:46.188761+00:00"
     }
   },
   {
@@ -2266,7 +2266,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 10,
-      "fetched_at": "2026-12-12T01:30:01.987047+00:00"
+      "fetched_at": "2026-12-13T00:03:46.690320+00:00"
     }
   },
   {
@@ -2385,7 +2385,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 11,
-      "fetched_at": "2026-12-12T01:30:02.505584+00:00"
+      "fetched_at": "2026-12-13T00:03:47.414583+00:00"
     }
   },
   {
@@ -2504,7 +2504,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 12,
-      "fetched_at": "2026-12-12T01:30:03.038014+00:00"
+      "fetched_at": "2026-12-13T00:03:48.166100+00:00"
     }
   },
   {
@@ -2623,7 +2623,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 13,
-      "fetched_at": "2026-12-12T01:30:03.562045+00:00"
+      "fetched_at": "2026-12-13T00:03:48.797463+00:00"
     }
   },
   {
@@ -2722,7 +2722,7 @@
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
       "curia_rank": 14,
-      "fetched_at": "2026-12-12T01:30:04.189338+00:00"
+      "fetched_at": "2026-12-13T00:03:49.369491+00:00"
     }
   },
   {
@@ -2821,7 +2821,7 @@
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
       "curia_rank": 15,
-      "fetched_at": "2026-12-12T01:30:04.739883+00:00"
+      "fetched_at": "2026-12-13T00:03:50.004649+00:00"
     }
   },
   {
@@ -2947,7 +2947,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 17,
-      "fetched_at": "2026-12-12T01:30:05.984673+00:00"
+      "fetched_at": "2026-12-13T00:03:51.049852+00:00"
     }
   },
   {
@@ -3073,7 +3073,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 18,
-      "fetched_at": "2026-12-12T01:30:06.490525+00:00"
+      "fetched_at": "2026-12-13T00:03:51.854221+00:00"
     }
   },
   {
@@ -3199,7 +3199,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 19,
-      "fetched_at": "2026-12-12T01:30:07.020630+00:00"
+      "fetched_at": "2026-12-13T00:03:52.479702+00:00"
     }
   },
   {
@@ -3325,7 +3325,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 20,
-      "fetched_at": "2026-12-12T01:30:07.547738+00:00"
+      "fetched_at": "2026-12-13T00:03:53.034074+00:00"
     }
   },
   {
@@ -3451,7 +3451,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 21,
-      "fetched_at": "2026-12-12T01:30:08.181500+00:00"
+      "fetched_at": "2026-12-13T00:03:53.574286+00:00"
     }
   },
   {
@@ -3577,7 +3577,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 22,
-      "fetched_at": "2026-12-12T01:30:08.697608+00:00"
+      "fetched_at": "2026-12-13T00:03:54.175158+00:00"
     }
   },
   {
@@ -3703,7 +3703,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 23,
-      "fetched_at": "2026-12-12T01:30:09.224910+00:00"
+      "fetched_at": "2026-12-13T00:03:54.794459+00:00"
     }
   },
   {
@@ -3829,7 +3829,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 24,
-      "fetched_at": "2026-12-12T01:30:09.922080+00:00"
+      "fetched_at": "2026-12-13T00:03:55.433723+00:00"
     }
   },
   {
@@ -3955,7 +3955,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 25,
-      "fetched_at": "2026-12-12T01:30:10.502871+00:00"
+      "fetched_at": "2026-12-13T00:03:56.001697+00:00"
     }
   },
   {
@@ -4081,7 +4081,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 26,
-      "fetched_at": "2026-12-12T01:30:11.141894+00:00"
+      "fetched_at": "2026-12-13T00:03:56.614742+00:00"
     }
   },
   {
@@ -4207,7 +4207,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 27,
-      "fetched_at": "2026-12-12T01:30:11.701367+00:00"
+      "fetched_at": "2026-12-13T00:03:57.307647+00:00"
     }
   },
   {
@@ -4333,7 +4333,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 28,
-      "fetched_at": "2026-12-12T01:30:12.253239+00:00"
+      "fetched_at": "2026-12-13T00:03:57.991568+00:00"
     }
   },
   {
@@ -4459,7 +4459,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 29,
-      "fetched_at": "2026-12-12T01:30:12.756726+00:00"
+      "fetched_at": "2026-12-13T00:03:58.632173+00:00"
     }
   },
   {
@@ -4585,7 +4585,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 30,
-      "fetched_at": "2026-12-12T01:30:13.260332+00:00"
+      "fetched_at": "2026-12-13T00:03:59.238416+00:00"
     }
   },
   {
@@ -4711,7 +4711,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 31,
-      "fetched_at": "2026-12-12T01:30:13.766263+00:00"
+      "fetched_at": "2026-12-13T00:04:00.287271+00:00"
     }
   },
   {
@@ -4837,7 +4837,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 32,
-      "fetched_at": "2026-12-12T01:30:14.448679+00:00"
+      "fetched_at": "2026-12-13T00:04:01.096708+00:00"
     }
   },
   {
@@ -4963,7 +4963,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 33,
-      "fetched_at": "2026-12-12T01:30:15.013831+00:00"
+      "fetched_at": "2026-12-13T00:04:01.750915+00:00"
     }
   },
   {
@@ -5089,7 +5089,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 34,
-      "fetched_at": "2026-12-12T01:30:15.653162+00:00"
+      "fetched_at": "2026-12-13T00:04:02.431836+00:00"
     }
   },
   {
@@ -5215,7 +5215,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 35,
-      "fetched_at": "2026-12-12T01:30:16.328757+00:00"
+      "fetched_at": "2026-12-13T00:04:03.100160+00:00"
     }
   },
   {
@@ -5341,7 +5341,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 36,
-      "fetched_at": "2026-12-12T01:30:16.837845+00:00"
+      "fetched_at": "2026-12-13T00:04:03.691818+00:00"
     }
   },
   {
@@ -5467,7 +5467,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 37,
-      "fetched_at": "2026-12-12T01:30:17.509329+00:00"
+      "fetched_at": "2026-12-13T00:04:04.528010+00:00"
     }
   },
   {
@@ -5593,7 +5593,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 38,
-      "fetched_at": "2026-12-12T01:30:18.018131+00:00"
+      "fetched_at": "2026-12-13T00:04:05.167374+00:00"
     }
   },
   {
@@ -5719,7 +5719,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 39,
-      "fetched_at": "2026-12-12T01:30:18.562069+00:00"
+      "fetched_at": "2026-12-13T00:04:05.830879+00:00"
     }
   },
   {
@@ -5845,7 +5845,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 40,
-      "fetched_at": "2026-12-12T01:30:19.115523+00:00"
+      "fetched_at": "2026-12-13T00:04:06.415292+00:00"
     }
   },
   {
@@ -5971,7 +5971,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 41,
-      "fetched_at": "2026-12-12T01:30:19.673037+00:00"
+      "fetched_at": "2026-12-13T00:04:06.964460+00:00"
     }
   },
   {
@@ -6097,7 +6097,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 42,
-      "fetched_at": "2026-12-12T01:30:20.247053+00:00"
+      "fetched_at": "2026-12-13T00:04:07.514044+00:00"
     }
   },
   {
@@ -6223,7 +6223,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 43,
-      "fetched_at": "2026-12-12T01:30:20.758469+00:00"
+      "fetched_at": "2026-12-13T00:04:08.143931+00:00"
     }
   },
   {
@@ -6349,7 +6349,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 44,
-      "fetched_at": "2026-12-12T01:30:21.292610+00:00"
+      "fetched_at": "2026-12-13T00:04:08.675299+00:00"
     }
   },
   {
@@ -6475,7 +6475,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 45,
-      "fetched_at": "2026-12-12T01:30:21.964064+00:00"
+      "fetched_at": "2026-12-13T00:04:09.220660+00:00"
     }
   },
   {
@@ -6601,7 +6601,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 46,
-      "fetched_at": "2026-12-12T01:30:22.473127+00:00"
+      "fetched_at": "2026-12-13T00:04:09.846117+00:00"
     }
   },
   {
@@ -6727,7 +6727,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 47,
-      "fetched_at": "2026-12-12T01:30:22.987496+00:00"
+      "fetched_at": "2026-12-13T00:04:10.401067+00:00"
     }
   },
   {
@@ -6853,7 +6853,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 48,
-      "fetched_at": "2026-12-12T01:30:23.494513+00:00"
+      "fetched_at": "2026-12-13T00:04:10.968949+00:00"
     }
   },
   {
@@ -6979,7 +6979,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 49,
-      "fetched_at": "2026-12-12T01:30:24.003555+00:00"
+      "fetched_at": "2026-12-13T00:04:11.511114+00:00"
     }
   },
   {
@@ -7105,7 +7105,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 50,
-      "fetched_at": "2026-12-12T01:30:24.511306+00:00"
+      "fetched_at": "2026-12-13T00:04:12.130992+00:00"
     }
   },
   {
@@ -7231,7 +7231,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 51,
-      "fetched_at": "2026-12-12T01:30:25.037735+00:00"
+      "fetched_at": "2026-12-13T00:04:12.710412+00:00"
     }
   },
   {
@@ -7357,7 +7357,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 52,
-      "fetched_at": "2026-12-12T01:30:25.545267+00:00"
+      "fetched_at": "2026-12-13T00:04:13.274202+00:00"
     }
   },
   {
@@ -7483,7 +7483,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 53,
-      "fetched_at": "2026-12-12T01:30:26.088271+00:00"
+      "fetched_at": "2026-12-13T00:04:13.857708+00:00"
     }
   },
   {
@@ -7609,7 +7609,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 54,
-      "fetched_at": "2026-12-12T01:30:26.691588+00:00"
+      "fetched_at": "2026-12-13T00:04:14.426769+00:00"
     }
   },
   {
@@ -7735,7 +7735,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 55,
-      "fetched_at": "2026-12-12T01:30:27.352574+00:00"
+      "fetched_at": "2026-12-13T00:04:15.022433+00:00"
     }
   },
   {
@@ -7861,7 +7861,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 56,
-      "fetched_at": "2026-12-12T01:30:27.963890+00:00"
+      "fetched_at": "2026-12-13T00:04:15.641808+00:00"
     }
   },
   {
@@ -7987,7 +7987,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 57,
-      "fetched_at": "2026-12-12T01:30:28.472252+00:00"
+      "fetched_at": "2026-12-13T00:04:16.276718+00:00"
     }
   },
   {
@@ -8113,7 +8113,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 58,
-      "fetched_at": "2026-12-12T01:30:28.998237+00:00"
+      "fetched_at": "2026-12-13T00:04:16.853999+00:00"
     }
   },
   {
@@ -8239,7 +8239,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 59,
-      "fetched_at": "2026-12-12T01:30:29.552770+00:00"
+      "fetched_at": "2026-12-13T00:04:17.424148+00:00"
     }
   },
   {
@@ -8365,7 +8365,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 60,
-      "fetched_at": "2026-12-12T01:30:30.188819+00:00"
+      "fetched_at": "2026-12-13T00:04:18.074416+00:00"
     }
   },
   {
@@ -8491,7 +8491,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 61,
-      "fetched_at": "2026-12-12T01:30:30.704899+00:00"
+      "fetched_at": "2026-12-13T00:04:18.718913+00:00"
     }
   },
   {
@@ -8617,7 +8617,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 62,
-      "fetched_at": "2026-12-12T01:30:31.240271+00:00"
+      "fetched_at": "2026-12-13T00:04:19.734617+00:00"
     }
   },
   {
@@ -8743,7 +8743,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 63,
-      "fetched_at": "2026-12-12T01:30:31.803375+00:00"
+      "fetched_at": "2026-12-13T00:04:20.616185+00:00"
     }
   },
   {
@@ -8869,7 +8869,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 64,
-      "fetched_at": "2026-12-12T01:30:32.311256+00:00"
+      "fetched_at": "2026-12-13T00:04:21.220400+00:00"
     }
   },
   {
@@ -8995,7 +8995,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 65,
-      "fetched_at": "2026-12-12T01:30:32.852878+00:00"
+      "fetched_at": "2026-12-13T00:04:21.787026+00:00"
     }
   },
   {
@@ -9121,7 +9121,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 66,
-      "fetched_at": "2026-12-12T01:30:33.369279+00:00"
+      "fetched_at": "2026-12-13T00:04:22.436897+00:00"
     }
   },
   {
@@ -9247,7 +9247,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 67,
-      "fetched_at": "2026-12-12T01:30:33.952539+00:00"
+      "fetched_at": "2026-12-13T00:04:23.099469+00:00"
     }
   },
   {
@@ -9359,7 +9359,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 68,
-      "fetched_at": "2026-12-12T01:30:34.543088+00:00"
+      "fetched_at": "2026-12-13T00:04:23.654006+00:00"
     }
   },
   {
@@ -9605,7 +9605,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 69,
-      "fetched_at": "2026-12-12T01:30:35.166560+00:00"
+      "fetched_at": "2026-12-13T00:04:24.802108+00:00"
     }
   },
   {
@@ -9724,7 +9724,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 70,
-      "fetched_at": "2026-12-12T01:30:35.702365+00:00"
+      "fetched_at": "2026-12-13T00:04:25.335696+00:00"
     }
   },
   {
@@ -9843,7 +9843,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 71,
-      "fetched_at": "2026-12-12T01:30:36.235532+00:00"
+      "fetched_at": "2026-12-13T00:04:25.970814+00:00"
     }
   },
   {
@@ -9962,7 +9962,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 72,
-      "fetched_at": "2026-12-12T01:30:36.858608+00:00"
+      "fetched_at": "2026-12-13T00:04:26.623861+00:00"
     }
   },
   {
@@ -10081,7 +10081,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 73,
-      "fetched_at": "2026-12-12T01:30:37.367735+00:00"
+      "fetched_at": "2026-12-13T00:04:27.292160+00:00"
     }
   },
   {
@@ -10200,7 +10200,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 74,
-      "fetched_at": "2026-12-12T01:30:37.905693+00:00"
+      "fetched_at": "2026-12-13T00:04:27.933469+00:00"
     }
   },
   {
@@ -10319,7 +10319,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 75,
-      "fetched_at": "2026-12-12T01:30:38.527026+00:00"
+      "fetched_at": "2026-12-13T00:04:28.617883+00:00"
     }
   },
   {
@@ -10445,7 +10445,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 76,
-      "fetched_at": "2026-12-12T01:30:39.243254+00:00"
+      "fetched_at": "2026-12-13T00:04:29.149344+00:00"
     }
   },
   {
@@ -10571,7 +10571,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 77,
-      "fetched_at": "2026-12-12T01:30:39.771237+00:00"
+      "fetched_at": "2026-12-13T00:04:29.699200+00:00"
     }
   },
   {
@@ -10697,7 +10697,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 78,
-      "fetched_at": "2026-12-12T01:30:40.290721+00:00"
+      "fetched_at": "2026-12-13T00:04:30.295300+00:00"
     }
   },
   {
@@ -10823,7 +10823,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 79,
-      "fetched_at": "2026-12-12T01:30:40.844036+00:00"
+      "fetched_at": "2026-12-13T00:04:30.833022+00:00"
     }
   },
   {
@@ -10949,7 +10949,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 80,
-      "fetched_at": "2026-12-12T01:30:41.352556+00:00"
+      "fetched_at": "2026-12-13T00:04:31.470587+00:00"
     }
   },
   {
@@ -11075,7 +11075,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 81,
-      "fetched_at": "2026-12-12T01:30:41.859831+00:00"
+      "fetched_at": "2026-12-13T00:04:32.079652+00:00"
     }
   },
   {
@@ -11201,7 +11201,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 82,
-      "fetched_at": "2026-12-12T01:30:42.394301+00:00"
+      "fetched_at": "2026-12-13T00:04:32.703741+00:00"
     }
   },
   {
@@ -11327,7 +11327,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 83,
-      "fetched_at": "2026-12-12T01:30:42.985931+00:00"
+      "fetched_at": "2026-12-13T00:04:33.334024+00:00"
     }
   },
   {
@@ -11453,7 +11453,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 84,
-      "fetched_at": "2026-12-12T01:30:43.503937+00:00"
+      "fetched_at": "2026-12-13T00:04:34.018734+00:00"
     }
   },
   {
@@ -11579,7 +11579,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 85,
-      "fetched_at": "2026-12-12T01:30:44.046147+00:00"
+      "fetched_at": "2026-12-13T00:04:34.642451+00:00"
     }
   },
   {
@@ -11693,7 +11693,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 86,
-      "fetched_at": "2026-12-12T01:30:44.565181+00:00"
+      "fetched_at": "2026-12-13T00:04:35.225011+00:00"
     }
   },
   {
@@ -11819,7 +11819,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 87,
-      "fetched_at": "2026-12-12T01:30:45.184689+00:00"
+      "fetched_at": "2026-12-13T00:04:35.886364+00:00"
     }
   },
   {
@@ -11945,7 +11945,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 88,
-      "fetched_at": "2026-12-12T01:30:45.705828+00:00"
+      "fetched_at": "2026-12-13T00:04:36.638985+00:00"
     }
   },
   {
@@ -12071,7 +12071,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 89,
-      "fetched_at": "2026-12-12T01:30:46.244940+00:00"
+      "fetched_at": "2026-12-13T00:04:37.423821+00:00"
     }
   },
   {
@@ -12197,7 +12197,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 90,
-      "fetched_at": "2026-12-12T01:30:46.781411+00:00"
+      "fetched_at": "2026-12-13T00:04:38.153239+00:00"
     }
   },
   {
@@ -12323,7 +12323,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 91,
-      "fetched_at": "2026-12-12T01:30:47.329637+00:00"
+      "fetched_at": "2026-12-13T00:04:38.825263+00:00"
     }
   },
   {
@@ -12449,7 +12449,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 92,
-      "fetched_at": "2026-12-12T01:30:47.906798+00:00"
+      "fetched_at": "2026-12-13T00:04:39.540333+00:00"
     }
   },
   {
@@ -12575,7 +12575,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 93,
-      "fetched_at": "2026-12-12T01:30:48.454274+00:00"
+      "fetched_at": "2026-12-13T00:04:40.508101+00:00"
     }
   },
   {
@@ -12701,7 +12701,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 94,
-      "fetched_at": "2026-12-12T01:30:48.960983+00:00"
+      "fetched_at": "2026-12-13T00:04:41.334869+00:00"
     }
   },
   {
@@ -12813,7 +12813,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 95,
-      "fetched_at": "2026-12-12T01:30:49.463347+00:00"
+      "fetched_at": "2026-12-13T00:04:41.965797+00:00"
     }
   },
   {
@@ -12995,7 +12995,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 96,
-      "fetched_at": "2026-12-12T01:30:49.995978+00:00"
+      "fetched_at": "2026-12-13T00:04:42.650990+00:00"
     }
   },
   {
@@ -13121,7 +13121,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 97,
-      "fetched_at": "2026-12-12T01:30:50.576229+00:00"
+      "fetched_at": "2026-12-13T00:04:43.217137+00:00"
     }
   },
   {
@@ -13233,7 +13233,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 98,
-      "fetched_at": "2026-12-12T01:30:51.132179+00:00"
+      "fetched_at": "2026-12-13T00:04:43.836560+00:00"
     }
   },
   {
@@ -13352,7 +13352,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 99,
-      "fetched_at": "2026-12-12T01:30:51.672519+00:00"
+      "fetched_at": "2026-12-13T00:04:44.466431+00:00"
     }
   },
   {
@@ -13471,7 +13471,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 100,
-      "fetched_at": "2026-12-12T01:30:52.229526+00:00"
+      "fetched_at": "2026-12-13T00:04:45.085079+00:00"
     }
   },
   {
@@ -13635,7 +13635,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 101,
-      "fetched_at": "2026-12-12T01:30:52.750601+00:00"
+      "fetched_at": "2026-12-13T00:04:45.814349+00:00"
     }
   },
   {
@@ -13839,7 +13839,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 102,
-      "fetched_at": "2026-12-12T01:30:53.324567+00:00"
+      "fetched_at": "2026-12-13T00:04:46.496271+00:00"
     }
   },
   {
@@ -13965,7 +13965,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 103,
-      "fetched_at": "2026-12-12T01:30:53.853432+00:00"
+      "fetched_at": "2026-12-13T00:04:47.109542+00:00"
     }
   },
   {
@@ -14077,7 +14077,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 104,
-      "fetched_at": "2026-12-12T01:30:54.357527+00:00"
+      "fetched_at": "2026-12-13T00:04:47.810324+00:00"
     }
   },
   {
@@ -14196,7 +14196,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 105,
-      "fetched_at": "2026-12-12T01:30:54.868342+00:00"
+      "fetched_at": "2026-12-13T00:04:48.341373+00:00"
     }
   },
   {
@@ -14308,7 +14308,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 106,
-      "fetched_at": "2026-12-12T01:30:55.375486+00:00"
+      "fetched_at": "2026-12-13T00:04:49.001077+00:00"
     }
   },
   {
@@ -14450,7 +14450,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 107,
-      "fetched_at": "2026-12-12T01:30:56.030368+00:00"
+      "fetched_at": "2026-12-13T00:04:49.707447+00:00"
     }
   },
   {
@@ -14592,7 +14592,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 108,
-      "fetched_at": "2026-12-12T01:30:56.668720+00:00"
+      "fetched_at": "2026-12-13T00:04:50.472608+00:00"
     }
   },
   {
@@ -14734,7 +14734,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 109,
-      "fetched_at": "2026-12-12T01:30:57.188821+00:00"
+      "fetched_at": "2026-12-13T00:04:51.067508+00:00"
     }
   },
   {
@@ -14962,7 +14962,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 110,
-      "fetched_at": "2026-12-12T01:30:57.871053+00:00"
+      "fetched_at": "2026-12-13T00:04:51.717407+00:00"
     }
   },
   {
@@ -15104,7 +15104,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 111,
-      "fetched_at": "2026-12-12T01:30:58.438746+00:00"
+      "fetched_at": "2026-12-13T00:04:52.442581+00:00"
     }
   },
   {
@@ -15230,7 +15230,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 112,
-      "fetched_at": "2026-12-12T01:30:58.981857+00:00"
+      "fetched_at": "2026-12-13T00:04:53.218538+00:00"
     }
   },
   {
@@ -15356,7 +15356,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 113,
-      "fetched_at": "2026-12-12T01:30:59.591105+00:00"
+      "fetched_at": "2026-12-13T00:04:53.808189+00:00"
     }
   },
   {
@@ -15482,7 +15482,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 114,
-      "fetched_at": "2026-12-12T01:31:00.328157+00:00"
+      "fetched_at": "2026-12-13T00:04:54.364447+00:00"
     }
   },
   {
@@ -15608,7 +15608,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 115,
-      "fetched_at": "2026-12-12T01:31:00.880837+00:00"
+      "fetched_at": "2026-12-13T00:04:55.012904+00:00"
     }
   },
   {
@@ -15734,7 +15734,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 116,
-      "fetched_at": "2026-12-12T01:31:01.491873+00:00"
+      "fetched_at": "2026-12-13T00:04:55.643127+00:00"
     }
   },
   {
@@ -15860,7 +15860,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 117,
-      "fetched_at": "2026-12-12T01:31:02.113425+00:00"
+      "fetched_at": "2026-12-13T00:04:56.173286+00:00"
     }
   },
   {
@@ -15986,7 +15986,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 118,
-      "fetched_at": "2026-12-12T01:31:02.858911+00:00"
+      "fetched_at": "2026-12-13T00:04:56.788520+00:00"
     }
   },
   {
@@ -16112,7 +16112,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 119,
-      "fetched_at": "2026-12-12T01:31:03.403824+00:00"
+      "fetched_at": "2026-12-13T00:04:57.324723+00:00"
     }
   },
   {
@@ -16238,7 +16238,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 120,
-      "fetched_at": "2026-12-12T01:31:03.925382+00:00"
+      "fetched_at": "2026-12-13T00:04:58.004027+00:00"
     }
   },
   {
@@ -16364,7 +16364,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 121,
-      "fetched_at": "2026-12-12T01:31:04.439561+00:00"
+      "fetched_at": "2026-12-13T00:04:58.694311+00:00"
     }
   },
   {
@@ -16490,7 +16490,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 122,
-      "fetched_at": "2026-12-12T01:31:04.973158+00:00"
+      "fetched_at": "2026-12-13T00:04:59.256295+00:00"
     }
   },
   {
@@ -16616,7 +16616,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 123,
-      "fetched_at": "2026-12-12T01:31:05.486351+00:00"
+      "fetched_at": "2026-12-13T00:04:59.850892+00:00"
     }
   },
   {
@@ -16758,7 +16758,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 124,
-      "fetched_at": "2026-12-12T01:31:06.019539+00:00"
+      "fetched_at": "2026-12-13T00:05:00.561519+00:00"
     }
   },
   {
@@ -16870,7 +16870,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 125,
-      "fetched_at": "2026-12-12T01:31:06.554614+00:00"
+      "fetched_at": "2026-12-13T00:05:01.389090+00:00"
     }
   },
   {
@@ -17074,7 +17074,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 126,
-      "fetched_at": "2026-12-12T01:31:07.093113+00:00"
+      "fetched_at": "2026-12-13T00:05:02.037611+00:00"
     }
   },
   {
@@ -17278,7 +17278,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 127,
-      "fetched_at": "2026-12-12T01:31:07.698897+00:00"
+      "fetched_at": "2026-12-13T00:05:02.629541+00:00"
     }
   },
   {
@@ -17393,7 +17393,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 128,
-      "fetched_at": "2026-12-12T01:31:08.339981+00:00"
+      "fetched_at": "2026-12-13T00:05:03.229167+00:00"
     }
   },
   {
@@ -17507,7 +17507,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 129,
-      "fetched_at": "2026-12-12T01:31:08.851684+00:00"
+      "fetched_at": "2026-12-13T00:05:03.896515+00:00"
     }
   },
   {
@@ -17633,7 +17633,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 130,
-      "fetched_at": "2026-12-12T01:31:09.358635+00:00"
+      "fetched_at": "2026-12-13T00:05:04.476813+00:00"
     }
   },
   {
@@ -17865,7 +17865,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 131,
-      "fetched_at": "2026-12-12T01:31:09.882871+00:00"
+      "fetched_at": "2026-12-13T00:05:05.242255+00:00"
     }
   },
   {
@@ -17991,7 +17991,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 132,
-      "fetched_at": "2026-12-12T01:31:10.427314+00:00"
+      "fetched_at": "2026-12-13T00:05:05.916033+00:00"
     }
   },
   {
@@ -18177,7 +18177,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 133,
-      "fetched_at": "2026-12-12T01:31:10.989582+00:00"
+      "fetched_at": "2026-12-13T00:05:06.597720+00:00"
     }
   },
   {
@@ -18283,7 +18283,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 134,
-      "fetched_at": "2026-12-12T01:31:11.543263+00:00"
+      "fetched_at": "2026-12-13T00:05:07.211779+00:00"
     }
   },
   {
@@ -18401,7 +18401,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 135,
-      "fetched_at": "2026-12-12T01:31:12.066038+00:00"
+      "fetched_at": "2026-12-13T00:05:07.780924+00:00"
     }
   },
   {
@@ -18513,7 +18513,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 136,
-      "fetched_at": "2026-12-12T01:31:12.589059+00:00"
+      "fetched_at": "2026-12-13T00:05:08.393587+00:00"
     }
   },
   {
@@ -18662,7 +18662,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 137,
-      "fetched_at": "2026-12-12T01:31:13.229487+00:00"
+      "fetched_at": "2026-12-13T00:05:09.080334+00:00"
     }
   },
   {
@@ -18788,7 +18788,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 138,
-      "fetched_at": "2026-12-12T01:31:13.749310+00:00"
+      "fetched_at": "2026-12-13T00:05:09.672446+00:00"
     }
   },
   {
@@ -18911,7 +18911,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 139,
-      "fetched_at": "2026-12-12T01:31:14.277443+00:00"
+      "fetched_at": "2026-12-13T00:05:10.206450+00:00"
     }
   },
   {
@@ -19067,7 +19067,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 140,
-      "fetched_at": "2026-12-12T01:31:14.845271+00:00"
+      "fetched_at": "2026-12-13T00:05:10.710951+00:00"
     }
   },
   {
@@ -19223,7 +19223,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 141,
-      "fetched_at": "2026-12-12T01:31:15.362034+00:00"
+      "fetched_at": "2026-12-13T00:05:11.227358+00:00"
     }
   },
   {
@@ -19379,7 +19379,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 142,
-      "fetched_at": "2026-12-12T01:31:15.887394+00:00"
+      "fetched_at": "2026-12-13T00:05:11.744758+00:00"
     }
   },
   {
@@ -19535,7 +19535,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 143,
-      "fetched_at": "2026-12-12T01:31:16.493680+00:00"
+      "fetched_at": "2026-12-13T00:05:12.322377+00:00"
     }
   },
   {
@@ -19721,7 +19721,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 144,
-      "fetched_at": "2026-12-12T01:31:17.047070+00:00"
+      "fetched_at": "2026-12-13T00:05:12.910305+00:00"
     }
   },
   {
@@ -19877,7 +19877,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 145,
-      "fetched_at": "2026-12-12T01:31:17.569149+00:00"
+      "fetched_at": "2026-12-13T00:05:13.530715+00:00"
     }
   },
   {
@@ -20024,7 +20024,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 146,
-      "fetched_at": "2026-12-12T01:31:18.099532+00:00"
+      "fetched_at": "2026-12-13T00:05:14.135667+00:00"
     }
   },
   {
@@ -20180,7 +20180,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 147,
-      "fetched_at": "2026-12-12T01:31:18.696500+00:00"
+      "fetched_at": "2026-12-13T00:05:14.699587+00:00"
     }
   },
   {
@@ -20324,7 +20324,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 148,
-      "fetched_at": "2026-12-12T01:31:19.234805+00:00"
+      "fetched_at": "2026-12-13T00:05:15.402336+00:00"
     }
   },
   {
@@ -20471,7 +20471,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 149,
-      "fetched_at": "2026-12-12T01:31:19.777243+00:00"
+      "fetched_at": "2026-12-13T00:05:16.279255+00:00"
     }
   },
   {
@@ -20606,7 +20606,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 150,
-      "fetched_at": "2026-12-12T01:31:20.293856+00:00"
+      "fetched_at": "2026-12-13T00:05:16.960384+00:00"
     }
   },
   {
@@ -20753,7 +20753,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 151,
-      "fetched_at": "2026-12-12T01:31:20.869695+00:00"
+      "fetched_at": "2026-12-13T00:05:17.564164+00:00"
     }
   },
   {
@@ -20909,7 +20909,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 152,
-      "fetched_at": "2026-12-12T01:31:21.386040+00:00"
+      "fetched_at": "2026-12-13T00:05:18.182360+00:00"
     }
   },
   {
@@ -21056,7 +21056,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 153,
-      "fetched_at": "2026-12-12T01:31:21.898916+00:00"
+      "fetched_at": "2026-12-13T00:05:18.822934+00:00"
     }
   },
   {
@@ -21212,7 +21212,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 154,
-      "fetched_at": "2026-12-12T01:31:22.412342+00:00"
+      "fetched_at": "2026-12-13T00:05:19.647062+00:00"
     }
   },
   {
@@ -21359,7 +21359,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 155,
-      "fetched_at": "2026-12-12T01:31:22.921392+00:00"
+      "fetched_at": "2026-12-13T00:05:20.233442+00:00"
     }
   },
   {
@@ -21494,7 +21494,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 156,
-      "fetched_at": "2026-12-12T01:31:23.485100+00:00"
+      "fetched_at": "2026-12-13T00:05:20.951680+00:00"
     }
   },
   {
@@ -21650,7 +21650,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 157,
-      "fetched_at": "2026-12-12T01:31:24.051918+00:00"
+      "fetched_at": "2026-12-13T00:05:22.097524+00:00"
     }
   },
   {
@@ -21797,7 +21797,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 158,
-      "fetched_at": "2026-12-12T01:31:24.627018+00:00"
+      "fetched_at": "2026-12-13T00:05:22.835344+00:00"
     }
   },
   {
@@ -21953,7 +21953,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 159,
-      "fetched_at": "2026-12-12T01:31:25.269227+00:00"
+      "fetched_at": "2026-12-13T00:05:23.563671+00:00"
     }
   },
   {
@@ -22109,7 +22109,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 160,
-      "fetched_at": "2026-12-12T01:31:25.818310+00:00"
+      "fetched_at": "2026-12-13T00:05:24.338565+00:00"
     }
   },
   {
@@ -22265,7 +22265,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 161,
-      "fetched_at": "2026-12-12T01:31:26.386241+00:00"
+      "fetched_at": "2026-12-13T00:05:24.920049+00:00"
     }
   },
   {
@@ -22421,7 +22421,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 162,
-      "fetched_at": "2026-12-12T01:31:26.951814+00:00"
+      "fetched_at": "2026-12-13T00:05:25.466809+00:00"
     }
   },
   {
@@ -22568,7 +22568,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 163,
-      "fetched_at": "2026-12-12T01:31:27.473755+00:00"
+      "fetched_at": "2026-12-13T00:05:26.056544+00:00"
     }
   },
   {
@@ -22724,7 +22724,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 164,
-      "fetched_at": "2026-12-12T01:31:27.988722+00:00"
+      "fetched_at": "2026-12-13T00:05:26.573765+00:00"
     }
   },
   {
@@ -22880,7 +22880,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 165,
-      "fetched_at": "2026-12-12T01:31:28.519587+00:00"
+      "fetched_at": "2026-12-13T00:05:27.117983+00:00"
     }
   },
   {
@@ -23036,7 +23036,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 166,
-      "fetched_at": "2026-12-12T01:31:29.035848+00:00"
+      "fetched_at": "2026-12-13T00:05:27.691207+00:00"
     }
   },
   {
@@ -23192,7 +23192,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 167,
-      "fetched_at": "2026-12-12T01:31:29.703003+00:00"
+      "fetched_at": "2026-12-13T00:05:28.278599+00:00"
     }
   },
   {
@@ -23348,7 +23348,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 168,
-      "fetched_at": "2026-12-12T01:31:30.219365+00:00"
+      "fetched_at": "2026-12-13T00:05:28.840072+00:00"
     }
   },
   {
@@ -23504,7 +23504,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 169,
-      "fetched_at": "2026-12-12T01:31:30.765917+00:00"
+      "fetched_at": "2026-12-13T00:05:29.397550+00:00"
     }
   },
   {
@@ -23660,7 +23660,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 170,
-      "fetched_at": "2026-12-12T01:31:31.493241+00:00"
+      "fetched_at": "2026-12-13T00:05:29.998030+00:00"
     }
   },
   {
@@ -23807,7 +23807,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 171,
-      "fetched_at": "2026-12-12T01:31:32.007603+00:00"
+      "fetched_at": "2026-12-13T00:05:30.572034+00:00"
     }
   },
   {
@@ -23963,7 +23963,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 172,
-      "fetched_at": "2026-12-12T01:31:32.526583+00:00"
+      "fetched_at": "2026-12-13T00:05:31.195538+00:00"
     }
   },
   {
@@ -24119,7 +24119,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 173,
-      "fetched_at": "2026-12-12T01:31:33.045805+00:00"
+      "fetched_at": "2026-12-13T00:05:31.783692+00:00"
     }
   },
   {
@@ -24275,7 +24275,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 174,
-      "fetched_at": "2026-12-12T01:31:33.559453+00:00"
+      "fetched_at": "2026-12-13T00:05:32.458402+00:00"
     }
   },
   {
@@ -24431,7 +24431,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 175,
-      "fetched_at": "2026-12-12T01:31:34.219291+00:00"
+      "fetched_at": "2026-12-13T00:05:33.042537+00:00"
     }
   },
   {
@@ -24580,7 +24580,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 176,
-      "fetched_at": "2026-12-12T01:31:34.740186+00:00"
+      "fetched_at": "2026-12-13T00:05:33.625912+00:00"
     }
   },
   {
@@ -24736,7 +24736,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 177,
-      "fetched_at": "2026-12-12T01:31:35.286061+00:00"
+      "fetched_at": "2026-12-13T00:05:34.224859+00:00"
     }
   },
   {
@@ -24892,7 +24892,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 178,
-      "fetched_at": "2026-12-12T01:31:35.868597+00:00"
+      "fetched_at": "2026-12-13T00:05:34.805467+00:00"
     }
   },
   {
@@ -25048,7 +25048,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 179,
-      "fetched_at": "2026-12-12T01:31:36.431581+00:00"
+      "fetched_at": "2026-12-13T00:05:35.384256+00:00"
     }
   },
   {
@@ -25204,7 +25204,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 180,
-      "fetched_at": "2026-12-12T01:31:37.049107+00:00"
+      "fetched_at": "2026-12-13T00:05:36.007467+00:00"
     }
   },
   {
@@ -25360,7 +25360,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 181,
-      "fetched_at": "2026-12-12T01:31:37.566843+00:00"
+      "fetched_at": "2026-12-13T00:05:36.566729+00:00"
     }
   },
   {
@@ -25516,7 +25516,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 182,
-      "fetched_at": "2026-12-12T01:31:38.094143+00:00"
+      "fetched_at": "2026-12-13T00:05:37.223107+00:00"
     }
   },
   {
@@ -25663,7 +25663,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 183,
-      "fetched_at": "2026-12-12T01:31:38.821621+00:00"
+      "fetched_at": "2026-12-13T00:05:37.862134+00:00"
     }
   },
   {
@@ -25819,7 +25819,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 184,
-      "fetched_at": "2026-12-12T01:31:39.373439+00:00"
+      "fetched_at": "2026-12-13T00:05:38.525229+00:00"
     }
   },
   {
@@ -25975,7 +25975,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 185,
-      "fetched_at": "2026-12-12T01:31:39.910528+00:00"
+      "fetched_at": "2026-12-13T00:05:39.070619+00:00"
     }
   },
   {
@@ -26131,7 +26131,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 186,
-      "fetched_at": "2026-12-12T01:31:40.454564+00:00"
+      "fetched_at": "2026-12-13T00:05:39.690752+00:00"
     }
   },
   {
@@ -26287,7 +26287,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 187,
-      "fetched_at": "2026-12-12T01:31:41.118135+00:00"
+      "fetched_at": "2026-12-13T00:05:40.321979+00:00"
     }
   },
   {
@@ -26443,7 +26443,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 188,
-      "fetched_at": "2026-12-12T01:31:41.662456+00:00"
+      "fetched_at": "2026-12-13T00:05:40.955000+00:00"
     }
   },
   {
@@ -26599,7 +26599,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 189,
-      "fetched_at": "2026-12-12T01:31:42.183417+00:00"
+      "fetched_at": "2026-12-13T00:05:41.828728+00:00"
     }
   },
   {
@@ -26755,7 +26755,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 190,
-      "fetched_at": "2026-12-12T01:31:42.756721+00:00"
+      "fetched_at": "2026-12-13T00:05:42.439128+00:00"
     }
   },
   {
@@ -26911,7 +26911,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 191,
-      "fetched_at": "2026-12-12T01:31:43.284073+00:00"
+      "fetched_at": "2026-12-13T00:05:43.227453+00:00"
     }
   },
   {
@@ -27067,7 +27067,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 192,
-      "fetched_at": "2026-12-12T01:31:43.880941+00:00"
+      "fetched_at": "2026-12-13T00:05:43.928362+00:00"
     }
   },
   {
@@ -27223,7 +27223,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 193,
-      "fetched_at": "2026-12-12T01:31:44.421744+00:00"
+      "fetched_at": "2026-12-13T00:05:44.528678+00:00"
     }
   },
   {
@@ -27379,7 +27379,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 194,
-      "fetched_at": "2026-12-12T01:31:44.964052+00:00"
+      "fetched_at": "2026-12-13T00:05:45.185899+00:00"
     }
   },
   {
@@ -27535,7 +27535,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 195,
-      "fetched_at": "2026-12-12T01:31:45.522020+00:00"
+      "fetched_at": "2026-12-13T00:05:45.800047+00:00"
     }
   },
   {
@@ -27691,7 +27691,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 196,
-      "fetched_at": "2026-12-12T01:31:46.055167+00:00"
+      "fetched_at": "2026-12-13T00:05:46.434623+00:00"
     }
   },
   {
@@ -27847,7 +27847,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 197,
-      "fetched_at": "2026-12-12T01:31:46.572170+00:00"
+      "fetched_at": "2026-12-13T00:05:47.035299+00:00"
     }
   },
   {
@@ -28003,7 +28003,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 198,
-      "fetched_at": "2026-12-12T01:31:47.168042+00:00"
+      "fetched_at": "2026-12-13T00:05:47.635834+00:00"
     }
   },
   {
@@ -28159,7 +28159,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 199,
-      "fetched_at": "2026-12-12T01:31:47.862801+00:00"
+      "fetched_at": "2026-12-13T00:05:48.235763+00:00"
     }
   },
   {
@@ -28315,7 +28315,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 200,
-      "fetched_at": "2026-12-12T01:31:48.381535+00:00"
+      "fetched_at": "2026-12-13T00:05:48.856066+00:00"
     }
   },
   {
@@ -28471,7 +28471,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 201,
-      "fetched_at": "2026-12-12T01:31:48.903702+00:00"
+      "fetched_at": "2026-12-13T00:05:49.612998+00:00"
     }
   },
   {
@@ -28618,7 +28618,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 202,
-      "fetched_at": "2026-12-12T01:31:49.424665+00:00"
+      "fetched_at": "2026-12-13T00:05:50.295687+00:00"
     }
   },
   {
@@ -28765,7 +28765,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 203,
-      "fetched_at": "2026-12-12T01:31:50.158977+00:00"
+      "fetched_at": "2026-12-13T00:05:50.912614+00:00"
     }
   },
   {
@@ -28909,7 +28909,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 204,
-      "fetched_at": "2026-12-12T01:31:50.716272+00:00"
+      "fetched_at": "2026-12-13T00:05:51.736089+00:00"
     }
   },
   {
@@ -29065,7 +29065,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 205,
-      "fetched_at": "2026-12-12T01:31:51.370489+00:00"
+      "fetched_at": "2026-12-13T00:05:52.751814+00:00"
     }
   },
   {
@@ -29221,7 +29221,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 206,
-      "fetched_at": "2026-12-12T01:31:51.886974+00:00"
+      "fetched_at": "2026-12-13T00:05:53.328503+00:00"
     }
   },
   {
@@ -29368,7 +29368,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 207,
-      "fetched_at": "2026-12-12T01:31:52.454551+00:00"
+      "fetched_at": "2026-12-13T00:05:53.828915+00:00"
     }
   },
   {
@@ -29515,7 +29515,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 208,
-      "fetched_at": "2026-12-12T01:31:52.988237+00:00"
+      "fetched_at": "2026-12-13T00:05:54.447546+00:00"
     }
   },
   {
@@ -29662,7 +29662,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 209,
-      "fetched_at": "2026-12-12T01:31:53.572525+00:00"
+      "fetched_at": "2026-12-13T00:05:55.363095+00:00"
     }
   },
   {
@@ -29818,7 +29818,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 210,
-      "fetched_at": "2026-12-12T01:31:54.119198+00:00"
+      "fetched_at": "2026-12-13T00:05:56.032864+00:00"
     }
   },
   {
@@ -29965,7 +29965,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 211,
-      "fetched_at": "2026-12-12T01:31:54.671643+00:00"
+      "fetched_at": "2026-12-13T00:05:56.655271+00:00"
     }
   },
   {
@@ -30112,7 +30112,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 212,
-      "fetched_at": "2026-12-12T01:31:55.218008+00:00"
+      "fetched_at": "2026-12-13T00:05:57.283356+00:00"
     }
   },
   {
@@ -30268,7 +30268,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 213,
-      "fetched_at": "2026-12-12T01:31:55.791104+00:00"
+      "fetched_at": "2026-12-13T00:05:57.991661+00:00"
     }
   },
   {
@@ -30424,7 +30424,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 214,
-      "fetched_at": "2026-12-12T01:31:56.337279+00:00"
+      "fetched_at": "2026-12-13T00:05:58.664668+00:00"
     }
   },
   {
@@ -30580,7 +30580,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 215,
-      "fetched_at": "2026-12-12T01:31:56.871693+00:00"
+      "fetched_at": "2026-12-13T00:05:59.338435+00:00"
     }
   },
   {
@@ -30736,7 +30736,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 216,
-      "fetched_at": "2026-12-12T01:31:57.389800+00:00"
+      "fetched_at": "2026-12-13T00:05:59.858938+00:00"
     }
   },
   {
@@ -30892,7 +30892,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 217,
-      "fetched_at": "2026-12-12T01:31:57.947883+00:00"
+      "fetched_at": "2026-12-13T00:06:00.451072+00:00"
     }
   },
   {
@@ -31018,7 +31018,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 218,
-      "fetched_at": "2026-12-12T01:31:58.547800+00:00"
+      "fetched_at": "2026-12-13T00:06:01.162879+00:00"
     }
   },
   {
@@ -31130,7 +31130,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 219,
-      "fetched_at": "2026-12-12T01:31:59.076734+00:00"
+      "fetched_at": "2026-12-13T00:06:01.946939+00:00"
     }
   },
   {
@@ -31256,7 +31256,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 220,
-      "fetched_at": "2026-12-12T01:31:59.723887+00:00"
+      "fetched_at": "2026-12-13T00:06:02.733521+00:00"
     }
   },
   {
@@ -31368,7 +31368,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 221,
-      "fetched_at": "2026-12-12T01:32:00.266663+00:00"
+      "fetched_at": "2026-12-13T00:06:03.534500+00:00"
     }
   },
   {
@@ -31480,7 +31480,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 222,
-      "fetched_at": "2026-12-12T01:32:00.879982+00:00"
+      "fetched_at": "2026-12-13T00:06:04.234272+00:00"
     }
   },
   {
@@ -31592,7 +31592,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 223,
-      "fetched_at": "2026-12-12T01:32:01.437376+00:00"
+      "fetched_at": "2026-12-13T00:06:04.773179+00:00"
     }
   },
   {
@@ -31692,7 +31692,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 224,
-      "fetched_at": "2026-12-12T01:32:01.960326+00:00"
+      "fetched_at": "2026-12-13T00:06:05.405447+00:00"
     }
   },
   {
@@ -31804,7 +31804,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 225,
-      "fetched_at": "2026-12-12T01:32:02.545861+00:00"
+      "fetched_at": "2026-12-13T00:06:06.046628+00:00"
     }
   },
   {
@@ -31916,7 +31916,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 226,
-      "fetched_at": "2026-12-12T01:32:03.098812+00:00"
+      "fetched_at": "2026-12-13T00:06:06.735010+00:00"
     }
   },
   {
@@ -32038,7 +32038,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 227,
-      "fetched_at": "2026-12-12T01:32:03.611942+00:00"
+      "fetched_at": "2026-12-13T00:06:07.299182+00:00"
     }
   },
   {
@@ -32170,7 +32170,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 228,
-      "fetched_at": "2026-12-12T01:32:04.154118+00:00"
+      "fetched_at": "2026-12-13T00:06:08.009225+00:00"
     }
   },
   {
@@ -32305,7 +32305,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 229,
-      "fetched_at": "2026-12-12T01:32:04.682750+00:00"
+      "fetched_at": "2026-12-13T00:06:08.653387+00:00"
     }
   },
   {
@@ -32452,7 +32452,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 230,
-      "fetched_at": "2026-12-12T01:32:05.260474+00:00"
+      "fetched_at": "2026-12-13T00:06:09.262714+00:00"
     }
   },
   {
@@ -32608,7 +32608,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 231,
-      "fetched_at": "2026-12-12T01:32:05.804586+00:00"
+      "fetched_at": "2026-12-13T00:06:10.075904+00:00"
     }
   },
   {
@@ -32764,7 +32764,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 232,
-      "fetched_at": "2026-12-12T01:32:06.438734+00:00"
+      "fetched_at": "2026-12-13T00:06:10.723900+00:00"
     }
   },
   {
@@ -32920,7 +32920,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 233,
-      "fetched_at": "2026-12-12T01:32:06.988122+00:00"
+      "fetched_at": "2026-12-13T00:06:11.291886+00:00"
     }
   },
   {
@@ -33067,7 +33067,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 234,
-      "fetched_at": "2026-12-12T01:32:07.500677+00:00"
+      "fetched_at": "2026-12-13T00:06:11.901911+00:00"
     }
   },
   {
@@ -33214,7 +33214,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 235,
-      "fetched_at": "2026-12-12T01:32:08.092709+00:00"
+      "fetched_at": "2026-12-13T00:06:12.692063+00:00"
     }
   },
   {
@@ -33370,7 +33370,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 236,
-      "fetched_at": "2026-12-12T01:32:08.614014+00:00"
+      "fetched_at": "2026-12-13T00:06:13.274525+00:00"
     }
   },
   {
@@ -33526,7 +33526,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 237,
-      "fetched_at": "2026-12-12T01:32:09.205489+00:00"
+      "fetched_at": "2026-12-13T00:06:13.862566+00:00"
     }
   },
   {
@@ -33673,7 +33673,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 238,
-      "fetched_at": "2026-12-12T01:32:09.734370+00:00"
+      "fetched_at": "2026-12-13T00:06:14.459658+00:00"
     }
   },
   {
@@ -33829,7 +33829,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 239,
-      "fetched_at": "2026-12-12T01:32:10.329042+00:00"
+      "fetched_at": "2026-12-13T00:06:15.032015+00:00"
     }
   },
   {
@@ -33985,7 +33985,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 240,
-      "fetched_at": "2026-12-12T01:32:10.856831+00:00"
+      "fetched_at": "2026-12-13T00:06:15.750113+00:00"
     }
   },
   {
@@ -34132,7 +34132,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 241,
-      "fetched_at": "2026-12-12T01:32:11.383347+00:00"
+      "fetched_at": "2026-12-13T00:06:16.451144+00:00"
     }
   },
   {
@@ -34288,7 +34288,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 242,
-      "fetched_at": "2026-12-12T01:32:12.066543+00:00"
+      "fetched_at": "2026-12-13T00:06:17.269947+00:00"
     }
   },
   {
@@ -34435,7 +34435,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 243,
-      "fetched_at": "2026-12-12T01:32:12.610720+00:00"
+      "fetched_at": "2026-12-13T00:06:17.898335+00:00"
     }
   },
   {
@@ -34591,7 +34591,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 244,
-      "fetched_at": "2026-12-12T01:32:13.258520+00:00"
+      "fetched_at": "2026-12-13T00:06:18.529429+00:00"
     }
   },
   {
@@ -34738,7 +34738,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 245,
-      "fetched_at": "2026-12-12T01:32:13.770111+00:00"
+      "fetched_at": "2026-12-13T00:06:19.193396+00:00"
     }
   },
   {
@@ -34894,7 +34894,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 246,
-      "fetched_at": "2026-12-12T01:32:14.360384+00:00"
+      "fetched_at": "2026-12-13T00:06:19.890536+00:00"
     }
   },
   {
@@ -35050,7 +35050,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 247,
-      "fetched_at": "2026-12-12T01:32:14.907549+00:00"
+      "fetched_at": "2026-12-13T00:06:20.495428+00:00"
     }
   },
   {
@@ -35206,7 +35206,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 248,
-      "fetched_at": "2026-12-12T01:32:15.520660+00:00"
+      "fetched_at": "2026-12-13T00:06:21.130780+00:00"
     }
   },
   {
@@ -35362,7 +35362,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 249,
-      "fetched_at": "2026-12-12T01:32:16.086774+00:00"
+      "fetched_at": "2026-12-13T00:06:21.754167+00:00"
     }
   },
   {
@@ -35518,7 +35518,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 250,
-      "fetched_at": "2026-12-12T01:32:16.699944+00:00"
+      "fetched_at": "2026-12-13T00:06:22.454884+00:00"
     }
   },
   {
@@ -35674,7 +35674,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 251,
-      "fetched_at": "2026-12-12T01:32:17.218638+00:00"
+      "fetched_at": "2026-12-13T00:06:23.151011+00:00"
     }
   },
   {
@@ -35821,7 +35821,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 252,
-      "fetched_at": "2026-12-12T01:32:17.909917+00:00"
+      "fetched_at": "2026-12-13T00:06:23.740600+00:00"
     }
   },
   {
@@ -35962,7 +35962,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 253,
-      "fetched_at": "2026-12-12T01:32:18.447429+00:00"
+      "fetched_at": "2026-12-13T00:06:24.328157+00:00"
     }
   },
   {
@@ -36118,7 +36118,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 254,
-      "fetched_at": "2026-12-12T01:32:18.983193+00:00"
+      "fetched_at": "2026-12-13T00:06:24.890696+00:00"
     }
   },
   {
@@ -36274,7 +36274,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 255,
-      "fetched_at": "2026-12-12T01:32:19.541970+00:00"
+      "fetched_at": "2026-12-13T00:06:25.475731+00:00"
     }
   },
   {
@@ -36430,7 +36430,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 256,
-      "fetched_at": "2026-12-12T01:32:20.186716+00:00"
+      "fetched_at": "2026-12-13T00:06:26.178618+00:00"
     }
   },
   {
@@ -36586,7 +36586,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 257,
-      "fetched_at": "2026-12-12T01:32:20.733613+00:00"
+      "fetched_at": "2026-12-13T00:06:26.890862+00:00"
     }
   },
   {
@@ -36733,7 +36733,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 258,
-      "fetched_at": "2026-12-12T01:32:21.261318+00:00"
+      "fetched_at": "2026-12-13T00:06:27.603294+00:00"
     }
   },
   {
@@ -36889,7 +36889,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 259,
-      "fetched_at": "2026-12-12T01:32:21.803768+00:00"
+      "fetched_at": "2026-12-13T00:06:28.225470+00:00"
     }
   },
   {
@@ -37029,7 +37029,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 260,
-      "fetched_at": "2026-12-12T01:32:22.328472+00:00"
+      "fetched_at": "2026-12-13T00:06:29.056239+00:00"
     }
   },
   {
@@ -37185,7 +37185,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 261,
-      "fetched_at": "2026-12-12T01:32:22.853151+00:00"
+      "fetched_at": "2026-12-13T00:06:29.673841+00:00"
     }
   },
   {
@@ -37311,7 +37311,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 262,
-      "fetched_at": "2026-12-12T01:32:23.445561+00:00"
+      "fetched_at": "2026-12-13T00:06:30.390789+00:00"
     }
   },
   {
@@ -37423,7 +37423,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 263,
-      "fetched_at": "2026-12-12T01:32:23.970797+00:00"
+      "fetched_at": "2026-12-13T00:06:31.542044+00:00"
     }
   },
   {
@@ -37535,7 +37535,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 264,
-      "fetched_at": "2026-12-12T01:32:24.551716+00:00"
+      "fetched_at": "2026-12-13T00:06:32.418501+00:00"
     }
   },
   {
@@ -37685,7 +37685,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 265,
-      "fetched_at": "2026-12-12T01:32:25.074191+00:00"
+      "fetched_at": "2026-12-13T00:06:33.024209+00:00"
     }
   },
   {
@@ -37811,7 +37811,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 266,
-      "fetched_at": "2026-12-12T01:32:25.618864+00:00"
+      "fetched_at": "2026-12-13T00:06:33.612808+00:00"
     }
   },
   {
@@ -37937,7 +37937,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 267,
-      "fetched_at": "2026-12-12T01:32:26.158523+00:00"
+      "fetched_at": "2026-12-13T00:06:34.172552+00:00"
     }
   },
   {
@@ -38066,7 +38066,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 268,
-      "fetched_at": "2026-12-12T01:32:26.800526+00:00"
+      "fetched_at": "2026-12-13T00:06:34.730534+00:00"
     }
   },
   {
@@ -38178,7 +38178,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 269,
-      "fetched_at": "2026-12-12T01:32:27.336038+00:00"
+      "fetched_at": "2026-12-13T00:06:35.333265+00:00"
     }
   },
   {
@@ -38290,7 +38290,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 270,
-      "fetched_at": "2026-12-12T01:32:28.014184+00:00"
+      "fetched_at": "2026-12-13T00:06:35.978800+00:00"
     }
   },
   {
@@ -38409,7 +38409,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 271,
-      "fetched_at": "2026-12-12T01:32:28.612028+00:00"
+      "fetched_at": "2026-12-13T00:06:36.613727+00:00"
     }
   },
   {
@@ -38528,7 +38528,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 272,
-      "fetched_at": "2026-12-12T01:32:29.134322+00:00"
+      "fetched_at": "2026-12-13T00:06:37.164277+00:00"
     }
   },
   {
@@ -38640,7 +38640,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 273,
-      "fetched_at": "2026-12-12T01:32:29.654906+00:00"
+      "fetched_at": "2026-12-13T00:06:37.752369+00:00"
     }
   },
   {
@@ -38713,7 +38713,7 @@
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
       "curia_rank": 274,
-      "fetched_at": "2026-12-12T01:32:30.241568+00:00"
+      "fetched_at": "2026-12-13T00:06:38.367251+00:00"
     }
   },
   {
@@ -38860,7 +38860,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 275,
-      "fetched_at": "2026-12-12T01:32:30.818558+00:00"
+      "fetched_at": "2026-12-13T00:06:39.052112+00:00"
     }
   },
   {
@@ -39016,7 +39016,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 276,
-      "fetched_at": "2026-12-12T01:32:31.335347+00:00"
+      "fetched_at": "2026-12-13T00:06:39.603081+00:00"
     }
   },
   {
@@ -39172,7 +39172,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 277,
-      "fetched_at": "2026-12-12T01:32:31.992965+00:00"
+      "fetched_at": "2026-12-13T00:06:40.488999+00:00"
     }
   },
   {
@@ -39319,7 +39319,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 278,
-      "fetched_at": "2026-12-12T01:32:32.510557+00:00"
+      "fetched_at": "2026-12-13T00:06:41.175675+00:00"
     }
   },
   {
@@ -39466,7 +39466,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 279,
-      "fetched_at": "2026-12-12T01:32:33.148941+00:00"
+      "fetched_at": "2026-12-13T00:06:41.805920+00:00"
     }
   },
   {
@@ -39622,7 +39622,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 280,
-      "fetched_at": "2026-12-12T01:32:33.673927+00:00"
+      "fetched_at": "2026-12-13T00:06:42.404457+00:00"
     }
   },
   {
@@ -39778,7 +39778,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 281,
-      "fetched_at": "2026-12-12T01:32:34.288096+00:00"
+      "fetched_at": "2026-12-13T00:06:43.033706+00:00"
     }
   },
   {
@@ -39934,7 +39934,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 282,
-      "fetched_at": "2026-12-12T01:32:34.822736+00:00"
+      "fetched_at": "2026-12-13T00:06:44.152819+00:00"
     }
   },
   {
@@ -40090,7 +40090,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 283,
-      "fetched_at": "2026-12-12T01:32:35.403139+00:00"
+      "fetched_at": "2026-12-13T00:06:44.912526+00:00"
     }
   },
   {
@@ -40246,7 +40246,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 284,
-      "fetched_at": "2026-12-12T01:32:35.943749+00:00"
+      "fetched_at": "2026-12-13T00:06:45.705667+00:00"
     }
   },
   {
@@ -40402,7 +40402,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 285,
-      "fetched_at": "2026-12-12T01:32:36.482005+00:00"
+      "fetched_at": "2026-12-13T00:06:46.336011+00:00"
     }
   },
   {
@@ -40558,7 +40558,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 286,
-      "fetched_at": "2026-12-12T01:32:37.075510+00:00"
+      "fetched_at": "2026-12-13T00:06:47.054205+00:00"
     }
   },
   {
@@ -40714,7 +40714,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 287,
-      "fetched_at": "2026-12-12T01:32:37.617265+00:00"
+      "fetched_at": "2026-12-13T00:06:47.890858+00:00"
     }
   },
   {
@@ -40870,7 +40870,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 288,
-      "fetched_at": "2026-12-12T01:32:38.300779+00:00"
+      "fetched_at": "2026-12-13T00:06:48.477194+00:00"
     }
   },
   {
@@ -41026,7 +41026,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 289,
-      "fetched_at": "2026-12-12T01:32:38.845126+00:00"
+      "fetched_at": "2026-12-13T00:06:49.054644+00:00"
     }
   },
   {
@@ -41182,7 +41182,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 290,
-      "fetched_at": "2026-12-12T01:32:39.528696+00:00"
+      "fetched_at": "2026-12-13T00:06:49.656876+00:00"
     }
   },
   {
@@ -41338,7 +41338,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 291,
-      "fetched_at": "2026-12-12T01:32:40.107826+00:00"
+      "fetched_at": "2026-12-13T00:06:50.408782+00:00"
     }
   },
   {
@@ -41494,7 +41494,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 292,
-      "fetched_at": "2026-12-12T01:32:40.686043+00:00"
+      "fetched_at": "2026-12-13T00:06:51.169197+00:00"
     }
   },
   {
@@ -41650,7 +41650,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 293,
-      "fetched_at": "2026-12-12T01:32:41.230279+00:00"
+      "fetched_at": "2026-12-13T00:06:51.777360+00:00"
     }
   },
   {
@@ -41806,7 +41806,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 294,
-      "fetched_at": "2026-12-12T01:32:41.912136+00:00"
+      "fetched_at": "2026-12-13T00:06:52.454782+00:00"
     }
   },
   {
@@ -41962,7 +41962,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 295,
-      "fetched_at": "2026-12-12T01:32:42.469157+00:00"
+      "fetched_at": "2026-12-13T00:06:53.197876+00:00"
     }
   },
   {
@@ -42118,7 +42118,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 296,
-      "fetched_at": "2026-12-12T01:32:43.037796+00:00"
+      "fetched_at": "2026-12-13T00:06:53.820398+00:00"
     }
   },
   {
@@ -42274,7 +42274,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 297,
-      "fetched_at": "2026-12-12T01:32:43.679736+00:00"
+      "fetched_at": "2026-12-13T00:06:54.544546+00:00"
     }
   },
   {
@@ -42430,7 +42430,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 298,
-      "fetched_at": "2026-12-12T01:32:44.196967+00:00"
+      "fetched_at": "2026-12-13T00:06:55.244643+00:00"
     }
   },
   {
@@ -42586,7 +42586,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 299,
-      "fetched_at": "2026-12-12T01:32:44.760553+00:00"
+      "fetched_at": "2026-12-13T00:06:56.005021+00:00"
     }
   },
   {
@@ -42742,7 +42742,7 @@
       "type_id": "14",
       "type_name": "Fragestunde",
       "curia_rank": 300,
-      "fetched_at": "2026-12-12T01:32:45.322046+00:00"
+      "fetched_at": "2026-12-13T00:06:56.768762+00:00"
     }
   },
   {
@@ -42856,7 +42856,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 301,
-      "fetched_at": "2026-12-12T01:32:45.881066+00:00"
+      "fetched_at": "2026-12-13T00:06:57.445410+00:00"
     }
   },
   {
@@ -42982,7 +42982,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 302,
-      "fetched_at": "2026-12-12T01:32:46.414577+00:00"
+      "fetched_at": "2026-12-13T00:06:58.026789+00:00"
     }
   },
   {
@@ -43108,7 +43108,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 303,
-      "fetched_at": "2026-12-12T01:32:46.958660+00:00"
+      "fetched_at": "2026-12-13T00:06:58.573074+00:00"
     }
   },
   {
@@ -43234,7 +43234,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 304,
-      "fetched_at": "2026-12-12T01:32:47.566184+00:00"
+      "fetched_at": "2026-12-13T00:06:59.228331+00:00"
     }
   },
   {
@@ -43353,7 +43353,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 305,
-      "fetched_at": "2026-12-12T01:32:48.144878+00:00"
+      "fetched_at": "2026-12-13T00:06:59.853437+00:00"
     }
   },
   {
@@ -43472,7 +43472,7 @@
       "type_id": "8",
       "type_name": "Interpellation",
       "curia_rank": 306,
-      "fetched_at": "2026-12-12T01:32:48.778073+00:00"
+      "fetched_at": "2026-12-13T00:07:00.522008+00:00"
     }
   },
   {
@@ -43595,7 +43595,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 307,
-      "fetched_at": "2026-12-12T01:32:49.304194+00:00"
+      "fetched_at": "2026-12-13T00:07:01.209846+00:00"
     }
   },
   {
@@ -43707,7 +43707,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 308,
-      "fetched_at": "2026-12-12T01:32:49.828761+00:00"
+      "fetched_at": "2026-12-13T00:07:01.748480+00:00"
     }
   },
   {
@@ -43819,7 +43819,7 @@
       "type_id": "18",
       "type_name": "Anfrage",
       "curia_rank": 309,
-      "fetched_at": "2026-12-12T01:32:50.427539+00:00"
+      "fetched_at": "2026-12-13T00:07:02.335102+00:00"
     }
   },
   {
@@ -43942,7 +43942,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 310,
-      "fetched_at": "2026-12-12T01:32:50.968244+00:00"
+      "fetched_at": "2026-12-13T00:07:03.064412+00:00"
     }
   },
   {
@@ -44065,7 +44065,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 311,
-      "fetched_at": "2026-12-12T01:32:51.554552+00:00"
+      "fetched_at": "2026-12-13T00:07:03.645374+00:00"
     }
   },
   {
@@ -44188,7 +44188,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 312,
-      "fetched_at": "2026-12-12T01:32:52.122381+00:00"
+      "fetched_at": "2026-12-13T00:07:04.220853+00:00"
     }
   },
   {
@@ -44311,7 +44311,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 313,
-      "fetched_at": "2026-12-12T01:32:52.721792+00:00"
+      "fetched_at": "2026-12-13T00:07:04.886722+00:00"
     }
   },
   {
@@ -44421,7 +44421,7 @@
       "type_id": "3",
       "type_name": "Standesinitiative",
       "curia_rank": 314,
-      "fetched_at": "2026-12-12T01:32:53.303759+00:00"
+      "fetched_at": "2026-12-13T00:07:05.491897+00:00"
     }
   },
   {
@@ -44544,7 +44544,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 315,
-      "fetched_at": "2026-12-12T01:32:53.861159+00:00"
+      "fetched_at": "2026-12-13T00:07:06.111355+00:00"
     }
   },
   {
@@ -44667,7 +44667,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 316,
-      "fetched_at": "2026-12-12T01:32:54.662241+00:00"
+      "fetched_at": "2026-12-13T00:07:06.790099+00:00"
     }
   },
   {
@@ -44790,7 +44790,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 317,
-      "fetched_at": "2026-12-12T01:32:55.359357+00:00"
+      "fetched_at": "2026-12-13T00:07:07.429891+00:00"
     }
   },
   {
@@ -44882,7 +44882,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 318,
-      "fetched_at": "2026-12-12T01:32:55.901258+00:00"
+      "fetched_at": "2026-12-13T00:07:08.050367+00:00"
     }
   },
   {
@@ -45031,7 +45031,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 319,
-      "fetched_at": "2026-12-12T01:32:56.417226+00:00"
+      "fetched_at": "2026-12-13T00:07:08.702527+00:00"
     }
   },
   {
@@ -45178,7 +45178,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 320,
-      "fetched_at": "2026-12-12T01:32:57.009054+00:00"
+      "fetched_at": "2026-12-13T00:07:09.382611+00:00"
     }
   },
   {
@@ -45320,7 +45320,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 321,
-      "fetched_at": "2026-12-12T01:32:57.601657+00:00"
+      "fetched_at": "2026-12-13T00:07:09.968094+00:00"
     }
   },
   {
@@ -45467,7 +45467,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 322,
-      "fetched_at": "2026-12-12T01:32:58.208174+00:00"
+      "fetched_at": "2026-12-13T00:07:10.568409+00:00"
     }
   },
   {
@@ -45614,7 +45614,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 323,
-      "fetched_at": "2026-12-12T01:32:58.857691+00:00"
+      "fetched_at": "2026-12-13T00:07:11.142286+00:00"
     }
   },
   {
@@ -45761,7 +45761,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 324,
-      "fetched_at": "2026-12-12T01:32:59.445471+00:00"
+      "fetched_at": "2026-12-13T00:07:11.652636+00:00"
     }
   },
   {
@@ -46027,7 +46027,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 325,
-      "fetched_at": "2026-12-12T01:33:00.085989+00:00"
+      "fetched_at": "2026-12-13T00:07:12.247638+00:00"
     }
   },
   {
@@ -46150,7 +46150,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 326,
-      "fetched_at": "2026-12-12T01:33:00.638908+00:00"
+      "fetched_at": "2026-12-13T00:07:12.762197+00:00"
     }
   },
   {
@@ -46249,7 +46249,7 @@
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
       "curia_rank": 327,
-      "fetched_at": "2026-12-12T01:33:01.261100+00:00"
+      "fetched_at": "2026-12-13T00:07:13.426436+00:00"
     }
   },
   {
@@ -46457,7 +46457,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 328,
-      "fetched_at": "2026-12-12T01:33:01.869504+00:00"
+      "fetched_at": "2026-12-13T00:07:14.018219+00:00"
     }
   },
   {
@@ -46580,7 +46580,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 329,
-      "fetched_at": "2026-12-12T01:33:02.418880+00:00"
+      "fetched_at": "2026-12-13T00:07:14.629558+00:00"
     }
   },
   {
@@ -46834,7 +46834,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 330,
-      "fetched_at": "2026-12-12T01:33:02.960283+00:00"
+      "fetched_at": "2026-12-13T00:07:15.196329+00:00"
     }
   },
   {
@@ -47107,7 +47107,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 331,
-      "fetched_at": "2026-12-12T01:33:03.600304+00:00"
+      "fetched_at": "2026-12-13T00:07:15.869811+00:00"
     }
   },
   {
@@ -47380,7 +47380,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 332,
-      "fetched_at": "2026-12-12T01:33:04.150710+00:00"
+      "fetched_at": "2026-12-13T00:07:16.466378+00:00"
     }
   },
   {
@@ -47503,7 +47503,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 333,
-      "fetched_at": "2026-12-12T01:33:04.686898+00:00"
+      "fetched_at": "2026-12-13T00:07:17.021695+00:00"
     }
   },
   {
@@ -47720,7 +47720,7 @@
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
       "curia_rank": 334,
-      "fetched_at": "2026-12-12T01:33:05.229436+00:00"
+      "fetched_at": "2026-12-13T00:07:17.591749+00:00"
     }
   },
   {
@@ -47991,7 +47991,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 335,
-      "fetched_at": "2026-12-12T01:33:05.755010+00:00"
+      "fetched_at": "2026-12-13T00:07:18.189514+00:00"
     }
   },
   {
@@ -48264,7 +48264,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 336,
-      "fetched_at": "2026-12-12T01:33:06.345502+00:00"
+      "fetched_at": "2026-12-13T00:07:18.800159+00:00"
     }
   },
   {
@@ -48387,7 +48387,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 337,
-      "fetched_at": "2026-12-12T01:33:06.910820+00:00"
+      "fetched_at": "2026-12-13T00:07:19.357807+00:00"
     }
   },
   {
@@ -48510,7 +48510,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 338,
-      "fetched_at": "2026-12-12T01:33:07.455756+00:00"
+      "fetched_at": "2026-12-13T00:07:19.972755+00:00"
     }
   },
   {
@@ -48633,7 +48633,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 339,
-      "fetched_at": "2026-12-12T01:33:07.993675+00:00"
+      "fetched_at": "2026-12-13T00:07:20.562385+00:00"
     }
   },
   {
@@ -48756,7 +48756,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 340,
-      "fetched_at": "2026-12-12T01:33:08.529448+00:00"
+      "fetched_at": "2026-12-13T00:07:21.310494+00:00"
     }
   },
   {
@@ -48879,7 +48879,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 341,
-      "fetched_at": "2026-12-12T01:33:09.091696+00:00"
+      "fetched_at": "2026-12-13T00:07:21.906739+00:00"
     }
   },
   {
@@ -49002,7 +49002,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 342,
-      "fetched_at": "2026-12-12T01:33:09.606928+00:00"
+      "fetched_at": "2026-12-13T00:07:22.491799+00:00"
     }
   },
   {
@@ -49125,7 +49125,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 343,
-      "fetched_at": "2026-12-12T01:33:10.166060+00:00"
+      "fetched_at": "2026-12-13T00:07:23.357652+00:00"
     }
   },
   {
@@ -49248,7 +49248,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 344,
-      "fetched_at": "2026-12-12T01:33:10.712524+00:00"
+      "fetched_at": "2026-12-13T00:07:23.899031+00:00"
     }
   },
   {
@@ -49371,7 +49371,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 345,
-      "fetched_at": "2026-12-12T01:33:11.304624+00:00"
+      "fetched_at": "2026-12-13T00:07:24.464485+00:00"
     }
   },
   {
@@ -49494,7 +49494,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 346,
-      "fetched_at": "2026-12-12T01:33:11.833718+00:00"
+      "fetched_at": "2026-12-13T00:07:25.045073+00:00"
     }
   },
   {
@@ -49617,7 +49617,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 347,
-      "fetched_at": "2026-12-12T01:33:12.490900+00:00"
+      "fetched_at": "2026-12-13T00:07:25.626828+00:00"
     }
   },
   {
@@ -49740,7 +49740,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 348,
-      "fetched_at": "2026-12-12T01:33:13.180847+00:00"
+      "fetched_at": "2026-12-13T00:07:26.257205+00:00"
     }
   },
   {
@@ -49863,7 +49863,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 349,
-      "fetched_at": "2026-12-12T01:33:13.812770+00:00"
+      "fetched_at": "2026-12-13T00:07:26.806651+00:00"
     }
   },
   {
@@ -49986,7 +49986,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 350,
-      "fetched_at": "2026-12-12T01:33:14.366804+00:00"
+      "fetched_at": "2026-12-13T00:07:27.404129+00:00"
     }
   },
   {
@@ -50416,7 +50416,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 351,
-      "fetched_at": "2026-12-12T01:33:15.007835+00:00"
+      "fetched_at": "2026-12-13T00:07:28.216178+00:00"
     }
   },
   {
@@ -50690,7 +50690,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 352,
-      "fetched_at": "2026-12-12T01:33:15.673277+00:00"
+      "fetched_at": "2026-12-13T00:07:28.890825+00:00"
     }
   },
   {
@@ -50879,7 +50879,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 353,
-      "fetched_at": "2026-12-12T01:33:16.328224+00:00"
+      "fetched_at": "2026-12-13T00:07:29.439006+00:00"
     }
   },
   {
@@ -51152,7 +51152,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 354,
-      "fetched_at": "2026-12-12T01:33:16.852396+00:00"
+      "fetched_at": "2026-12-13T00:07:30.054981+00:00"
     }
   },
   {
@@ -51379,7 +51379,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 355,
-      "fetched_at": "2026-12-12T01:33:17.612766+00:00"
+      "fetched_at": "2026-12-13T00:07:30.736139+00:00"
     }
   },
   {
@@ -51633,7 +51633,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 356,
-      "fetched_at": "2026-12-12T01:33:18.244890+00:00"
+      "fetched_at": "2026-12-13T00:07:31.455719+00:00"
     }
   },
   {
@@ -51756,7 +51756,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 357,
-      "fetched_at": "2026-12-12T01:33:18.899249+00:00"
+      "fetched_at": "2026-12-13T00:07:31.971932+00:00"
     }
   },
   {
@@ -51879,7 +51879,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 358,
-      "fetched_at": "2026-12-12T01:33:19.440891+00:00"
+      "fetched_at": "2026-12-13T00:07:32.598376+00:00"
     }
   },
   {
@@ -51971,7 +51971,7 @@
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
       "curia_rank": 359,
-      "fetched_at": "2026-12-12T01:33:19.983416+00:00"
+      "fetched_at": "2026-12-13T00:07:33.254761+00:00"
     }
   },
   {
@@ -52070,7 +52070,7 @@
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
       "curia_rank": 360,
-      "fetched_at": "2026-12-12T01:33:20.533033+00:00"
+      "fetched_at": "2026-12-13T00:07:33.768007+00:00"
     }
   },
   {
@@ -52193,7 +52193,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 361,
-      "fetched_at": "2026-12-12T01:33:21.139645+00:00"
+      "fetched_at": "2026-12-13T00:07:34.397742+00:00"
     }
   },
   {
@@ -52445,7 +52445,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 362,
-      "fetched_at": "2026-12-12T01:33:21.696131+00:00"
+      "fetched_at": "2026-12-13T00:07:34.960814+00:00"
     }
   },
   {
@@ -52694,7 +52694,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 363,
-      "fetched_at": "2026-12-12T01:33:22.330020+00:00"
+      "fetched_at": "2026-12-13T00:07:35.532228+00:00"
     }
   },
   {
@@ -52817,7 +52817,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 364,
-      "fetched_at": "2026-12-12T01:33:22.864625+00:00"
+      "fetched_at": "2026-12-13T00:07:36.115367+00:00"
     }
   },
   {
@@ -52940,7 +52940,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 365,
-      "fetched_at": "2026-12-12T01:33:23.440825+00:00"
+      "fetched_at": "2026-12-13T00:07:36.717440+00:00"
     }
   },
   {
@@ -53063,7 +53063,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 366,
-      "fetched_at": "2026-12-12T01:33:24.014425+00:00"
+      "fetched_at": "2026-12-13T00:07:37.575445+00:00"
     }
   },
   {
@@ -53162,7 +53162,7 @@
       "type_id": "2",
       "type_name": "Geschäft des Parlaments",
       "curia_rank": 367,
-      "fetched_at": "2026-12-12T01:33:24.548406+00:00"
+      "fetched_at": "2026-12-13T00:07:38.349348+00:00"
     }
   },
   {
@@ -53285,7 +53285,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 368,
-      "fetched_at": "2026-12-12T01:33:25.189839+00:00"
+      "fetched_at": "2026-12-13T00:07:38.969320+00:00"
     }
   },
   {
@@ -53633,7 +53633,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 369,
-      "fetched_at": "2026-12-12T01:33:25.833086+00:00"
+      "fetched_at": "2026-12-13T00:07:39.704786+00:00"
     }
   },
   {
@@ -53927,7 +53927,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 370,
-      "fetched_at": "2026-12-12T01:33:26.433139+00:00"
+      "fetched_at": "2026-12-13T00:07:40.335309+00:00"
     }
   },
   {
@@ -54200,7 +54200,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 371,
-      "fetched_at": "2026-12-12T01:33:27.002701+00:00"
+      "fetched_at": "2026-12-13T00:07:41.165751+00:00"
     }
   },
   {
@@ -54473,7 +54473,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 372,
-      "fetched_at": "2026-12-12T01:33:27.555578+00:00"
+      "fetched_at": "2026-12-13T00:07:41.899936+00:00"
     }
   },
   {
@@ -54596,7 +54596,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 373,
-      "fetched_at": "2026-12-12T01:33:28.210662+00:00"
+      "fetched_at": "2026-12-13T00:07:42.483103+00:00"
     }
   },
   {
@@ -54808,7 +54808,7 @@
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
       "curia_rank": 374,
-      "fetched_at": "2026-12-12T01:33:28.756574+00:00"
+      "fetched_at": "2026-12-13T00:07:42.988657+00:00"
     }
   },
   {
@@ -55062,7 +55062,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 375,
-      "fetched_at": "2026-12-12T01:33:29.292681+00:00"
+      "fetched_at": "2026-12-13T00:07:43.517104+00:00"
     }
   },
   {
@@ -55286,7 +55286,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 376,
-      "fetched_at": "2026-12-12T01:33:29.949325+00:00"
+      "fetched_at": "2026-12-13T00:07:44.187615+00:00"
     }
   },
   {
@@ -55440,7 +55440,7 @@
       "type_id": "3",
       "type_name": "Standesinitiative",
       "curia_rank": 377,
-      "fetched_at": "2026-12-12T01:33:30.505063+00:00"
+      "fetched_at": "2026-12-13T00:07:44.775475+00:00"
     }
   },
   {
@@ -55594,7 +55594,7 @@
       "type_id": "3",
       "type_name": "Standesinitiative",
       "curia_rank": 378,
-      "fetched_at": "2026-12-12T01:33:31.025114+00:00"
+      "fetched_at": "2026-12-13T00:07:45.345428+00:00"
     }
   },
   {
@@ -55823,7 +55823,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 379,
-      "fetched_at": "2026-12-12T01:33:31.569195+00:00"
+      "fetched_at": "2026-12-13T00:07:46.017724+00:00"
     }
   },
   {
@@ -56045,7 +56045,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 380,
-      "fetched_at": "2026-12-12T01:33:32.096995+00:00"
+      "fetched_at": "2026-12-13T00:07:47.094009+00:00"
     }
   },
   {
@@ -56339,7 +56339,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 381,
-      "fetched_at": "2026-12-12T01:33:32.722229+00:00"
+      "fetched_at": "2026-12-13T00:07:47.708227+00:00"
     }
   },
   {
@@ -56735,7 +56735,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 382,
-      "fetched_at": "2026-12-12T01:33:33.299537+00:00"
+      "fetched_at": "2026-12-13T00:07:48.317447+00:00"
     }
   },
   {
@@ -56895,7 +56895,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 383,
-      "fetched_at": "2026-12-12T01:33:33.873822+00:00"
+      "fetched_at": "2026-12-13T00:07:48.999673+00:00"
     }
   },
   {
@@ -57149,7 +57149,7 @@
       "type_id": "1",
       "type_name": "Geschäft des Bundesrates",
       "curia_rank": 384,
-      "fetched_at": "2026-12-12T01:33:34.412701+00:00"
+      "fetched_at": "2026-12-13T00:07:49.641219+00:00"
     }
   },
   {
@@ -57402,7 +57402,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 385,
-      "fetched_at": "2026-12-12T01:33:34.945990+00:00"
+      "fetched_at": "2026-12-13T00:07:50.229730+00:00"
     }
   },
   {
@@ -57691,7 +57691,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 386,
-      "fetched_at": "2026-12-12T01:33:35.613875+00:00"
+      "fetched_at": "2026-12-13T00:07:50.862571+00:00"
     }
   },
   {
@@ -57814,7 +57814,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 387,
-      "fetched_at": "2026-12-12T01:33:36.150333+00:00"
+      "fetched_at": "2026-12-13T00:07:51.454804+00:00"
     }
   },
   {
@@ -58103,7 +58103,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 388,
-      "fetched_at": "2026-12-12T01:33:36.772049+00:00"
+      "fetched_at": "2026-12-13T00:07:52.240592+00:00"
     }
   },
   {
@@ -58392,7 +58392,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 389,
-      "fetched_at": "2026-12-12T01:33:37.323539+00:00"
+      "fetched_at": "2026-12-13T00:07:52.881732+00:00"
     }
   },
   {
@@ -58510,7 +58510,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 390,
-      "fetched_at": "2026-12-12T01:33:37.836509+00:00"
+      "fetched_at": "2026-12-13T00:07:53.613795+00:00"
     }
   },
   {
@@ -58633,7 +58633,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 391,
-      "fetched_at": "2026-12-12T01:33:38.449660+00:00"
+      "fetched_at": "2026-12-13T00:07:54.204084+00:00"
     }
   },
   {
@@ -58876,7 +58876,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 392,
-      "fetched_at": "2026-12-12T01:33:39.359550+00:00"
+      "fetched_at": "2026-12-13T00:07:54.883925+00:00"
     }
   },
   {
@@ -58999,7 +58999,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 393,
-      "fetched_at": "2026-12-12T01:33:39.933681+00:00"
+      "fetched_at": "2026-12-13T00:07:55.465296+00:00"
     }
   },
   {
@@ -59226,7 +59226,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 394,
-      "fetched_at": "2026-12-12T01:33:40.453963+00:00"
+      "fetched_at": "2026-12-13T00:07:56.085792+00:00"
     }
   },
   {
@@ -59412,7 +59412,7 @@
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
       "curia_rank": 395,
-      "fetched_at": "2026-12-12T01:33:41.040069+00:00"
+      "fetched_at": "2026-12-13T00:07:56.908975+00:00"
     }
   },
   {
@@ -59698,7 +59698,7 @@
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
       "curia_rank": 396,
-      "fetched_at": "2026-12-12T01:33:41.593901+00:00"
+      "fetched_at": "2026-12-13T00:07:57.808716+00:00"
     }
   },
   {
@@ -59871,7 +59871,7 @@
       "type_id": "6",
       "type_name": "Postulat",
       "curia_rank": 397,
-      "fetched_at": "2026-12-12T01:33:42.127888+00:00"
+      "fetched_at": "2026-12-13T00:07:58.507032+00:00"
     }
   },
   {
@@ -59994,7 +59994,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 398,
-      "fetched_at": "2026-12-12T01:33:42.666670+00:00"
+      "fetched_at": "2026-12-13T00:07:59.165996+00:00"
     }
   },
   {
@@ -60283,7 +60283,7 @@
       "type_id": "5",
       "type_name": "Motion",
       "curia_rank": 399,
-      "fetched_at": "2026-12-12T01:33:43.272875+00:00"
+      "fetched_at": "2026-12-13T00:07:59.817874+00:00"
     }
   },
   {
@@ -60406,7 +60406,7 @@
       "type_id": "10",
       "type_name": "Petition",
       "curia_rank": 400,
-      "fetched_at": "2026-12-12T01:33:43.840340+00:00"
+      "fetched_at": "2026-12-13T00:08:00.364688+00:00"
     }
   },
   {
