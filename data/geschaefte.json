@@ -1,5 +1,96 @@
 [
   {
+    "id": 20270020,
+    "updated": "2026-12-21T10:54:30Z",
+    "affairType": {
+      "abbreviation": "BRG",
+      "id": 1,
+      "name": "Geschäft des Bundesrates"
+    },
+    "deposit": {
+      "date": "2026-12-18T00:00:00Z",
+      "legislativePeriod": 52,
+      "session": "5216"
+    },
+    "descriptors": [],
+    "drafts": [
+      {
+        "consultation": {
+          "resolutions": []
+        },
+        "federalCouncilProposal": {},
+        "index": 0,
+        "links": [],
+        "preConsultations": [],
+        "references": [
+          {
+            "date": "/Date(1797548400000+0100)/",
+            "publication": {
+              "isOldFormat": false,
+              "type": {
+                "id": 1,
+                "name": "Bundesblatt",
+                "shortName": "BBl"
+              }
+            },
+            "type": {
+              "id": 1,
+              "name": "Beratungsgegenstand / Entwurf"
+            }
+          }
+        ],
+        "relatedDepartments": [
+          {
+            "abbreviation": "EDA",
+            "id": 3,
+            "name": "Departement für auswärtige Angelegenheiten",
+            "leading": true
+          }
+        ],
+        "states": [
+          {
+            "date": "/Date(1797462000000+0100)/",
+            "id": 201,
+            "name": "Angemeldet"
+          },
+          {
+            "date": "/Date(1797548400000+0100)/",
+            "id": 202,
+            "name": "Eingereicht"
+          }
+        ],
+        "texts": []
+      }
+    ],
+    "language": "de",
+    "relatedAffairs": [],
+    "roles": [],
+    "shortId": "27.020",
+    "state": {
+      "id": 202,
+      "name": "Eingereicht",
+      "doneKey": "0",
+      "newKey": 1
+    },
+    "texts": [
+      {
+        "type": {
+          "id": 1,
+          "name": "Titel des Geschäftes"
+        },
+        "value": "Für den Beitritt der Schweiz zum Vertrag der Vereinten Nationen über das Verbot von Atomwaffen (Atomwaffenverbots-Initiative). Volksinitiative"
+      }
+    ],
+    "title": "Für den Beitritt der Schweiz zum Vertrag der Vereinten Nationen über das Verbot von Atomwaffen (Atomwaffenverbots-Initiative). Volksinitiative",
+    "_site": {
+      "formatted_id": "27.020",
+      "type_id": "1",
+      "type_name": "Geschäft des Bundesrates",
+      "curia_rank": 1,
+      "fetched_at": "2026-12-21T17:54:44.742496+00:00"
+    }
+  },
+  {
     "id": 20265158,
     "updated": "2026-12-18T11:01:35Z",
     "affairType": {
@@ -113,8 +204,8 @@
       "formatted_id": "26.5158",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 1,
-      "fetched_at": "2026-12-20T19:19:34.686747+00:00"
+      "curia_rank": 2,
+      "fetched_at": "2026-12-21T17:54:45.436762+00:00"
     }
   },
   {
@@ -554,8 +645,8 @@
       "formatted_id": "26.5157",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 2,
-      "fetched_at": "2026-12-20T19:19:35.488307+00:00"
+      "curia_rank": 3,
+      "fetched_at": "2026-12-21T17:54:46.043373+00:00"
     }
   },
   {
@@ -679,8 +770,8 @@
       "formatted_id": "26.5156",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 3,
-      "fetched_at": "2026-12-20T19:19:35.969880+00:00"
+      "curia_rank": 4,
+      "fetched_at": "2026-12-21T17:54:46.673683+00:00"
     }
   },
   {
@@ -800,8 +891,8 @@
       "formatted_id": "26.5155",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 4,
-      "fetched_at": "2026-12-20T19:19:36.704066+00:00"
+      "curia_rank": 5,
+      "fetched_at": "2026-12-21T17:54:47.330493+00:00"
     }
   },
   {
@@ -925,8 +1016,8 @@
       "formatted_id": "26.5154",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 5,
-      "fetched_at": "2026-12-20T19:19:37.188077+00:00"
+      "curia_rank": 6,
+      "fetched_at": "2026-12-21T17:54:47.919428+00:00"
     }
   },
   {
@@ -1056,8 +1147,8 @@
       "formatted_id": "26.5153",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 6,
-      "fetched_at": "2026-12-20T19:19:37.731080+00:00"
+      "curia_rank": 7,
+      "fetched_at": "2026-12-21T17:54:48.496189+00:00"
     }
   },
   {
@@ -1241,8 +1332,8 @@
       "formatted_id": "26.5152",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 7,
-      "fetched_at": "2026-12-20T19:19:38.227875+00:00"
+      "curia_rank": 8,
+      "fetched_at": "2026-12-21T17:54:49.120106+00:00"
     }
   },
   {
@@ -1366,8 +1457,8 @@
       "formatted_id": "26.5151",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 8,
-      "fetched_at": "2026-12-20T19:19:38.914257+00:00"
+      "curia_rank": 9,
+      "fetched_at": "2026-12-21T17:54:49.792900+00:00"
     }
   },
   {
@@ -1491,8 +1582,8 @@
       "formatted_id": "26.5150",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 9,
-      "fetched_at": "2026-12-20T19:19:39.412094+00:00"
+      "curia_rank": 10,
+      "fetched_at": "2026-12-21T17:54:50.366371+00:00"
     }
   },
   {
@@ -1666,8 +1757,8 @@
       "formatted_id": "26.5149",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 10,
-      "fetched_at": "2026-12-20T19:19:40.062679+00:00"
+      "curia_rank": 11,
+      "fetched_at": "2026-12-21T17:54:50.986935+00:00"
     }
   },
   {
@@ -1887,8 +1978,8 @@
       "formatted_id": "26.5148",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 11,
-      "fetched_at": "2026-12-20T19:19:40.552378+00:00"
+      "curia_rank": 12,
+      "fetched_at": "2026-12-21T17:54:51.610369+00:00"
     }
   },
   {
@@ -2082,8 +2173,8 @@
       "formatted_id": "26.5147",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 12,
-      "fetched_at": "2026-12-20T19:19:41.113926+00:00"
+      "curia_rank": 13,
+      "fetched_at": "2026-12-21T17:54:52.209814+00:00"
     }
   },
   {
@@ -2303,8 +2394,8 @@
       "formatted_id": "26.5146",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 13,
-      "fetched_at": "2026-12-20T19:19:41.697755+00:00"
+      "curia_rank": 14,
+      "fetched_at": "2026-12-21T17:54:52.827361+00:00"
     }
   },
   {
@@ -2428,8 +2519,8 @@
       "formatted_id": "26.5145",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 14,
-      "fetched_at": "2026-12-20T19:19:42.197600+00:00"
+      "curia_rank": 15,
+      "fetched_at": "2026-12-21T17:54:53.472047+00:00"
     }
   },
   {
@@ -2619,8 +2710,8 @@
       "formatted_id": "26.5144",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 15,
-      "fetched_at": "2026-12-20T19:19:42.675286+00:00"
+      "curia_rank": 16,
+      "fetched_at": "2026-12-21T17:54:54.050688+00:00"
     }
   },
   {
@@ -2730,8 +2821,8 @@
       "formatted_id": "26.5143",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 16,
-      "fetched_at": "2026-12-20T19:19:43.181883+00:00"
+      "curia_rank": 17,
+      "fetched_at": "2026-12-21T17:54:54.672382+00:00"
     }
   },
   {
@@ -2938,8 +3029,8 @@
       "formatted_id": "26.5142",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 17,
-      "fetched_at": "2026-12-20T19:19:43.932547+00:00"
+      "curia_rank": 18,
+      "fetched_at": "2026-12-21T17:54:55.283578+00:00"
     }
   },
   {
@@ -3106,8 +3197,8 @@
       "formatted_id": "26.5141",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 18,
-      "fetched_at": "2026-12-20T19:19:44.509263+00:00"
+      "curia_rank": 19,
+      "fetched_at": "2026-12-21T17:54:55.907056+00:00"
     }
   },
   {
@@ -3364,8 +3455,8 @@
       "formatted_id": "26.5140",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 19,
-      "fetched_at": "2026-12-20T19:19:45.079843+00:00"
+      "curia_rank": 20,
+      "fetched_at": "2026-12-21T17:54:56.521386+00:00"
     }
   },
   {
@@ -3699,8 +3790,8 @@
       "formatted_id": "26.5139",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 20,
-      "fetched_at": "2026-12-20T19:19:45.661580+00:00"
+      "curia_rank": 21,
+      "fetched_at": "2026-12-21T17:54:57.161550+00:00"
     }
   },
   {
@@ -3984,13 +4075,14 @@
       "formatted_id": "26.5138",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 21,
-      "fetched_at": "2026-12-20T19:19:46.215136+00:00"
+      "curia_rank": 22,
+      "fetched_at": "2026-12-21T17:54:57.813911+00:00"
     }
   },
   {
     "id": 20265137,
-    "updated": "2026-12-18T10:22:49Z",
+    "updated": "2026-12-21T15:25:35Z",
+    "additionalIndexing": "34;28;1236",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -4335,13 +4427,14 @@
       "formatted_id": "26.5137",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 22,
-      "fetched_at": "2026-12-20T19:19:46.960805+00:00"
+      "curia_rank": 23,
+      "fetched_at": "2026-12-21T17:54:58.404881+00:00"
     }
   },
   {
     "id": 20265136,
-    "updated": "2026-12-18T10:21:50Z",
+    "updated": "2026-12-21T15:22:10Z",
+    "additionalIndexing": "15;2841;28",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -4610,13 +4703,14 @@
       "formatted_id": "26.5136",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 23,
-      "fetched_at": "2026-12-20T19:19:47.468405+00:00"
+      "curia_rank": 24,
+      "fetched_at": "2026-12-21T17:54:58.992429+00:00"
     }
   },
   {
     "id": 20265135,
-    "updated": "2026-12-18T10:35:47Z",
+    "updated": "2026-12-21T15:21:14Z",
+    "additionalIndexing": "34;10;08",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -4845,13 +4939,14 @@
       "formatted_id": "26.5135",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 24,
-      "fetched_at": "2026-12-20T19:19:48.066147+00:00"
+      "curia_rank": 25,
+      "fetched_at": "2026-12-21T17:54:59.626530+00:00"
     }
   },
   {
     "id": 20265134,
-    "updated": "2026-12-18T10:20:10Z",
+    "updated": "2026-12-21T15:20:18Z",
+    "additionalIndexing": "32;44",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -5053,13 +5148,14 @@
       "formatted_id": "26.5134",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 25,
-      "fetched_at": "2026-12-20T19:19:48.725192+00:00"
+      "curia_rank": 26,
+      "fetched_at": "2026-12-21T17:55:00.235344+00:00"
     }
   },
   {
     "id": 20265133,
-    "updated": "2026-12-18T10:19:18Z",
+    "updated": "2026-12-21T15:16:39Z",
+    "additionalIndexing": "2831;1236;28;32",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -5178,13 +5274,14 @@
       "formatted_id": "26.5133",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 26,
-      "fetched_at": "2026-12-20T19:19:49.206834+00:00"
+      "curia_rank": 27,
+      "fetched_at": "2026-12-21T17:55:00.829423+00:00"
     }
   },
   {
     "id": 20265132,
-    "updated": "2026-12-18T10:19:27Z",
+    "updated": "2026-12-21T15:15:07Z",
+    "additionalIndexing": "24;04",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -5389,13 +5486,14 @@
       "formatted_id": "26.5132",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 27,
-      "fetched_at": "2026-12-20T19:19:49.703103+00:00"
+      "curia_rank": 28,
+      "fetched_at": "2026-12-21T17:55:01.496118+00:00"
     }
   },
   {
     "id": 20265131,
-    "updated": "2026-12-18T10:38:14Z",
+    "updated": "2026-12-21T15:14:07Z",
+    "additionalIndexing": "28;2841",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -5737,13 +5835,14 @@
       "formatted_id": "26.5131",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 28,
-      "fetched_at": "2026-12-20T19:19:50.279584+00:00"
+      "curia_rank": 29,
+      "fetched_at": "2026-12-21T17:55:02.091884+00:00"
     }
   },
   {
     "id": 20265130,
-    "updated": "2026-12-18T10:17:56Z",
+    "updated": "2026-12-21T15:13:40Z",
+    "additionalIndexing": "04;34",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -6005,13 +6104,14 @@
       "formatted_id": "26.5130",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 29,
-      "fetched_at": "2026-12-20T19:19:50.776665+00:00"
+      "curia_rank": 30,
+      "fetched_at": "2026-12-21T17:55:02.795474+00:00"
     }
   },
   {
     "id": 20265129,
-    "updated": "2026-12-18T10:16:36Z",
+    "updated": "2026-12-21T15:12:34Z",
+    "additionalIndexing": "52;08;36",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -6123,13 +6223,14 @@
       "formatted_id": "26.5129",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 30,
-      "fetched_at": "2026-12-20T19:19:51.289944+00:00"
+      "curia_rank": 31,
+      "fetched_at": "2026-12-21T17:55:03.369187+00:00"
     }
   },
   {
     "id": 20265128,
-    "updated": "2026-12-18T10:16:57Z",
+    "updated": "2026-12-21T15:07:49Z",
+    "additionalIndexing": "44;34",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -6568,13 +6669,14 @@
       "formatted_id": "26.5128",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 31,
-      "fetched_at": "2026-12-20T19:19:51.816148+00:00"
+      "curia_rank": 32,
+      "fetched_at": "2026-12-21T17:55:03.975281+00:00"
     }
   },
   {
     "id": 20265127,
-    "updated": "2026-12-18T10:16:15Z",
+    "updated": "2026-12-21T15:07:02Z",
+    "additionalIndexing": "04",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -6723,13 +6825,14 @@
       "formatted_id": "26.5127",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 32,
-      "fetched_at": "2026-12-20T19:19:52.298626+00:00"
+      "curia_rank": 33,
+      "fetched_at": "2026-12-21T17:55:04.639681+00:00"
     }
   },
   {
     "id": 20265126,
-    "updated": "2026-12-18T10:15:18Z",
+    "updated": "2026-12-21T15:04:24Z",
+    "additionalIndexing": "2446;24;08",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -6834,13 +6937,14 @@
       "formatted_id": "26.5126",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 33,
-      "fetched_at": "2026-12-20T19:19:52.780948+00:00"
+      "curia_rank": 34,
+      "fetched_at": "2026-12-21T17:55:05.199573+00:00"
     }
   },
   {
     "id": 20265125,
-    "updated": "2026-12-18T10:14:31Z",
+    "updated": "2026-12-21T14:59:31Z",
+    "additionalIndexing": "66;52",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -6952,13 +7056,14 @@
       "formatted_id": "26.5125",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 34,
-      "fetched_at": "2026-12-20T19:19:53.298029+00:00"
+      "curia_rank": 35,
+      "fetched_at": "2026-12-21T17:55:05.854761+00:00"
     }
   },
   {
     "id": 20265124,
-    "updated": "2026-12-18T10:13:55Z",
+    "updated": "2026-12-21T14:58:19Z",
+    "additionalIndexing": "52;48",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -7070,13 +7175,14 @@
       "formatted_id": "26.5124",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 35,
-      "fetched_at": "2026-12-20T19:19:53.797944+00:00"
+      "curia_rank": 36,
+      "fetched_at": "2026-12-21T17:55:06.563680+00:00"
     }
   },
   {
     "id": 20265123,
-    "updated": "2026-12-18T10:13:51Z",
+    "updated": "2026-12-21T14:57:38Z",
+    "additionalIndexing": "2446;24;15",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -7235,13 +7341,14 @@
       "formatted_id": "26.5123",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 36,
-      "fetched_at": "2026-12-20T19:19:54.389624+00:00"
+      "curia_rank": 37,
+      "fetched_at": "2026-12-21T17:55:07.149089+00:00"
     }
   },
   {
     "id": 20265122,
-    "updated": "2026-12-18T10:12:39Z",
+    "updated": "2026-12-21T14:56:21Z",
+    "additionalIndexing": "28;2841",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -7470,13 +7577,14 @@
       "formatted_id": "26.5122",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 37,
-      "fetched_at": "2026-12-20T19:19:55.314615+00:00"
+      "curia_rank": 38,
+      "fetched_at": "2026-12-21T17:55:07.751322+00:00"
     }
   },
   {
     "id": 20265121,
-    "updated": "2026-12-18T10:12:04Z",
+    "updated": "2026-12-21T14:55:40Z",
+    "additionalIndexing": "15;34;32",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -7595,13 +7703,14 @@
       "formatted_id": "26.5121",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 38,
-      "fetched_at": "2026-12-20T19:19:56.321432+00:00"
+      "curia_rank": 39,
+      "fetched_at": "2026-12-21T17:55:08.323083+00:00"
     }
   },
   {
     "id": 20265120,
-    "updated": "2026-12-18T10:11:07Z",
+    "updated": "2026-12-21T14:54:39Z",
+    "additionalIndexing": "2841;04",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -7840,13 +7949,14 @@
       "formatted_id": "26.5120",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 39,
-      "fetched_at": "2026-12-20T19:19:56.924621+00:00"
+      "curia_rank": 40,
+      "fetched_at": "2026-12-21T17:55:08.969980+00:00"
     }
   },
   {
     "id": 20265119,
-    "updated": "2026-12-18T10:10:28Z",
+    "updated": "2026-12-21T14:53:28Z",
+    "additionalIndexing": "2841;34",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -8055,13 +8165,14 @@
       "formatted_id": "26.5119",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 40,
-      "fetched_at": "2026-12-20T19:19:57.437470+00:00"
+      "curia_rank": 41,
+      "fetched_at": "2026-12-21T17:55:09.653795+00:00"
     }
   },
   {
     "id": 20265118,
-    "updated": "2026-12-18T10:09:40Z",
+    "updated": "2026-12-21T14:52:07Z",
+    "additionalIndexing": "34;04;15;2836",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -8180,13 +8291,14 @@
       "formatted_id": "26.5118",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 41,
-      "fetched_at": "2026-12-20T19:19:57.916997+00:00"
+      "curia_rank": 42,
+      "fetched_at": "2026-12-21T17:55:10.264055+00:00"
     }
   },
   {
     "id": 20265117,
-    "updated": "2026-12-18T10:08:08Z",
+    "updated": "2026-12-21T14:50:15Z",
+    "additionalIndexing": "55;2831",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -8291,13 +8403,14 @@
       "formatted_id": "26.5117",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 42,
-      "fetched_at": "2026-12-20T19:19:58.400093+00:00"
+      "curia_rank": 43,
+      "fetched_at": "2026-12-21T17:55:10.833788+00:00"
     }
   },
   {
     "id": 20265116,
-    "updated": "2026-12-18T10:07:57Z",
+    "updated": "2026-12-21T14:49:39Z",
+    "additionalIndexing": "2836;44;15",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -8426,13 +8539,14 @@
       "formatted_id": "26.5116",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 43,
-      "fetched_at": "2026-12-20T19:19:58.882135+00:00"
+      "curia_rank": 44,
+      "fetched_at": "2026-12-21T17:55:11.405124+00:00"
     }
   },
   {
     "id": 20265115,
-    "updated": "2026-12-18T10:10:31Z",
+    "updated": "2026-12-21T14:48:43Z",
+    "additionalIndexing": "04;2446;24",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -8537,13 +8651,14 @@
       "formatted_id": "26.5115",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 44,
-      "fetched_at": "2026-12-20T19:19:59.387938+00:00"
+      "curia_rank": 45,
+      "fetched_at": "2026-12-21T17:55:11.977350+00:00"
     }
   },
   {
     "id": 20265114,
-    "updated": "2026-12-18T10:55:59Z",
+    "updated": "2026-12-21T14:47:56Z",
+    "additionalIndexing": "2841;28",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -8988,13 +9103,14 @@
       "formatted_id": "26.5114",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 45,
-      "fetched_at": "2026-12-20T19:19:59.882028+00:00"
+      "curia_rank": 46,
+      "fetched_at": "2026-12-21T17:55:12.571644+00:00"
     }
   },
   {
     "id": 20265113,
-    "updated": "2026-12-18T10:05:49Z",
+    "updated": "2026-12-21T14:47:05Z",
+    "additionalIndexing": "52",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -9159,13 +9275,14 @@
       "formatted_id": "26.5113",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 46,
-      "fetched_at": "2026-12-20T19:20:00.359515+00:00"
+      "curia_rank": 47,
+      "fetched_at": "2026-12-21T17:55:13.182585+00:00"
     }
   },
   {
     "id": 20265112,
-    "updated": "2026-12-18T10:04:23Z",
+    "updated": "2026-12-21T14:46:29Z",
+    "additionalIndexing": "32;24",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -9320,13 +9437,14 @@
       "formatted_id": "26.5112",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 47,
-      "fetched_at": "2026-12-20T19:20:00.896940+00:00"
+      "curia_rank": 48,
+      "fetched_at": "2026-12-21T17:55:13.778835+00:00"
     }
   },
   {
     "id": 20265111,
-    "updated": "2026-12-18T10:03:35Z",
+    "updated": "2026-12-21T14:45:23Z",
+    "additionalIndexing": "2841;28;52",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -9491,13 +9609,14 @@
       "formatted_id": "26.5111",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 48,
-      "fetched_at": "2026-12-20T19:20:01.408590+00:00"
+      "curia_rank": 49,
+      "fetched_at": "2026-12-21T17:55:14.368247+00:00"
     }
   },
   {
     "id": 20265110,
-    "updated": "2026-12-18T10:02:27Z",
+    "updated": "2026-12-21T14:43:56Z",
+    "additionalIndexing": "2841;24",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -9666,13 +9785,14 @@
       "formatted_id": "26.5110",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 49,
-      "fetched_at": "2026-12-20T19:20:01.897638+00:00"
+      "curia_rank": 50,
+      "fetched_at": "2026-12-21T17:55:14.987461+00:00"
     }
   },
   {
     "id": 20265109,
-    "updated": "2026-12-18T10:01:18Z",
+    "updated": "2026-12-21T14:26:07Z",
+    "additionalIndexing": "55;12",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -9824,13 +9944,14 @@
       "formatted_id": "26.5109",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 50,
-      "fetched_at": "2026-12-20T19:20:02.413814+00:00"
+      "curia_rank": 51,
+      "fetched_at": "2026-12-21T17:55:15.567569+00:00"
     }
   },
   {
     "id": 20265108,
-    "updated": "2026-12-18T09:59:22Z",
+    "updated": "2026-12-21T14:25:16Z",
+    "additionalIndexing": "34;44;32;36",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -10042,13 +10163,14 @@
       "formatted_id": "26.5108",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 51,
-      "fetched_at": "2026-12-20T19:20:02.914535+00:00"
+      "curia_rank": 52,
+      "fetched_at": "2026-12-21T17:55:16.260071+00:00"
     }
   },
   {
     "id": 20265107,
-    "updated": "2026-12-18T09:58:39Z",
+    "updated": "2026-12-21T14:22:27Z",
+    "additionalIndexing": "2841;28",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -10160,13 +10282,14 @@
       "formatted_id": "26.5107",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 52,
-      "fetched_at": "2026-12-20T19:20:03.395394+00:00"
+      "curia_rank": 53,
+      "fetched_at": "2026-12-21T17:55:16.859495+00:00"
     }
   },
   {
     "id": 20265106,
-    "updated": "2026-12-18T09:58:55Z",
+    "updated": "2026-12-21T14:21:36Z",
+    "additionalIndexing": "2841;28",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -10278,13 +10401,14 @@
       "formatted_id": "26.5106",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 53,
-      "fetched_at": "2026-12-20T19:20:03.883681+00:00"
+      "curia_rank": 54,
+      "fetched_at": "2026-12-21T17:55:17.450840+00:00"
     }
   },
   {
     "id": 20265105,
-    "updated": "2026-12-18T09:57:25Z",
+    "updated": "2026-12-21T14:20:51Z",
+    "additionalIndexing": "28;32;44",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -10613,13 +10737,14 @@
       "formatted_id": "26.5105",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 54,
-      "fetched_at": "2026-12-20T19:20:04.517563+00:00"
+      "curia_rank": 55,
+      "fetched_at": "2026-12-21T17:55:18.141105+00:00"
     }
   },
   {
     "id": 20265104,
-    "updated": "2026-12-18T09:55:24Z",
+    "updated": "2026-12-21T14:17:43Z",
+    "additionalIndexing": "08;09",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -10754,13 +10879,14 @@
       "formatted_id": "26.5104",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 55,
-      "fetched_at": "2026-12-20T19:20:05.091408+00:00"
+      "curia_rank": 56,
+      "fetched_at": "2026-12-21T17:55:18.816967+00:00"
     }
   },
   {
     "id": 20265103,
-    "updated": "2026-12-18T09:56:18Z",
+    "updated": "2026-12-21T14:15:50Z",
+    "additionalIndexing": "04;48;52",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -10912,13 +11038,14 @@
       "formatted_id": "26.5103",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 56,
-      "fetched_at": "2026-12-20T19:20:05.574315+00:00"
+      "curia_rank": 57,
+      "fetched_at": "2026-12-21T17:55:19.399057+00:00"
     }
   },
   {
     "id": 20265102,
-    "updated": "2026-12-18T09:55:25Z",
+    "updated": "2026-12-21T14:12:52Z",
+    "additionalIndexing": "55;2841;52;04",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -11070,13 +11197,14 @@
       "formatted_id": "26.5102",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 57,
-      "fetched_at": "2026-12-20T19:20:06.137404+00:00"
+      "curia_rank": 58,
+      "fetched_at": "2026-12-21T17:55:19.994193+00:00"
     }
   },
   {
     "id": 20265101,
-    "updated": "2026-12-18T09:53:25Z",
+    "updated": "2026-12-21T14:11:31Z",
+    "additionalIndexing": "28;66",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -11221,13 +11349,14 @@
       "formatted_id": "26.5101",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 58,
-      "fetched_at": "2026-12-20T19:20:06.676029+00:00"
+      "curia_rank": 59,
+      "fetched_at": "2026-12-21T17:55:20.582766+00:00"
     }
   },
   {
     "id": 20265100,
-    "updated": "2026-12-18T09:52:38Z",
+    "updated": "2026-12-21T14:06:25Z",
+    "additionalIndexing": "28;2836;32",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -11616,13 +11745,14 @@
       "formatted_id": "26.5100",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 59,
-      "fetched_at": "2026-12-20T19:20:07.670909+00:00"
+      "curia_rank": 60,
+      "fetched_at": "2026-12-21T17:55:21.171049+00:00"
     }
   },
   {
     "id": 20265099,
-    "updated": "2026-12-18T09:50:54Z",
+    "updated": "2026-12-21T14:04:58Z",
+    "additionalIndexing": "1211",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -11957,13 +12087,14 @@
       "formatted_id": "26.5099",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 60,
-      "fetched_at": "2026-12-20T19:20:08.162567+00:00"
+      "curia_rank": 61,
+      "fetched_at": "2026-12-21T17:55:21.810654+00:00"
     }
   },
   {
     "id": 20265098,
-    "updated": "2026-12-18T09:50:23Z",
+    "updated": "2026-12-21T14:03:57Z",
+    "additionalIndexing": "2841;28",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -12122,13 +12253,14 @@
       "formatted_id": "26.5098",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 61,
-      "fetched_at": "2026-12-20T19:20:08.656229+00:00"
+      "curia_rank": 62,
+      "fetched_at": "2026-12-21T17:55:22.392592+00:00"
     }
   },
   {
     "id": 20265097,
-    "updated": "2026-12-18T09:48:36Z",
+    "updated": "2026-12-21T14:02:10Z",
+    "additionalIndexing": "52;55;2841",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -12247,13 +12379,14 @@
       "formatted_id": "26.5097",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 62,
-      "fetched_at": "2026-12-20T19:20:09.164069+00:00"
+      "curia_rank": 63,
+      "fetched_at": "2026-12-21T17:55:22.993886+00:00"
     }
   },
   {
     "id": 20265096,
-    "updated": "2026-12-18T09:46:11Z",
+    "updated": "2026-12-21T14:01:40Z",
+    "additionalIndexing": "28;44;32",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -12492,13 +12625,14 @@
       "formatted_id": "26.5096",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 63,
-      "fetched_at": "2026-12-20T19:20:09.656521+00:00"
+      "curia_rank": 64,
+      "fetched_at": "2026-12-21T17:55:23.712592+00:00"
     }
   },
   {
     "id": 20265095,
-    "updated": "2026-12-18T09:45:54Z",
+    "updated": "2026-12-21T14:00:08Z",
+    "additionalIndexing": "52;09;04",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -12617,13 +12751,14 @@
       "formatted_id": "26.5095",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 64,
-      "fetched_at": "2026-12-20T19:20:10.188099+00:00"
+      "curia_rank": 65,
+      "fetched_at": "2026-12-21T17:55:24.339721+00:00"
     }
   },
   {
     "id": 20265094,
-    "updated": "2026-12-18T09:43:57Z",
+    "updated": "2026-12-21T13:58:55Z",
+    "additionalIndexing": "66",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -12835,13 +12970,14 @@
       "formatted_id": "26.5094",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 65,
-      "fetched_at": "2026-12-20T19:20:10.729051+00:00"
+      "curia_rank": 66,
+      "fetched_at": "2026-12-21T17:55:25.091268+00:00"
     }
   },
   {
     "id": 20265093,
-    "updated": "2026-12-18T09:41:03Z",
+    "updated": "2026-12-21T13:58:20Z",
+    "additionalIndexing": "04;24;34",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -12990,13 +13126,14 @@
       "formatted_id": "26.5093",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 66,
-      "fetched_at": "2026-12-20T19:20:11.225346+00:00"
+      "curia_rank": 67,
+      "fetched_at": "2026-12-21T17:55:25.682311+00:00"
     }
   },
   {
     "id": 20265092,
-    "updated": "2026-12-18T09:41:30Z",
+    "updated": "2026-12-21T13:56:28Z",
+    "additionalIndexing": "44",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -13115,13 +13252,14 @@
       "formatted_id": "26.5092",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 67,
-      "fetched_at": "2026-12-20T19:20:11.715171+00:00"
+      "curia_rank": 68,
+      "fetched_at": "2026-12-21T17:55:26.258816+00:00"
     }
   },
   {
     "id": 20265091,
-    "updated": "2026-12-18T09:38:37Z",
+    "updated": "2026-12-21T13:55:12Z",
+    "additionalIndexing": "52;15",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -13246,13 +13384,14 @@
       "formatted_id": "26.5091",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 68,
-      "fetched_at": "2026-12-20T19:20:12.341697+00:00"
+      "curia_rank": 69,
+      "fetched_at": "2026-12-21T17:55:26.876362+00:00"
     }
   },
   {
     "id": 20265090,
-    "updated": "2026-12-18T09:37:48Z",
+    "updated": "2026-12-21T13:54:16Z",
+    "additionalIndexing": "48",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -13581,13 +13720,14 @@
       "formatted_id": "26.5090",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 69,
-      "fetched_at": "2026-12-20T19:20:12.829377+00:00"
+      "curia_rank": 70,
+      "fetched_at": "2026-12-21T17:55:27.492669+00:00"
     }
   },
   {
     "id": 20265089,
-    "updated": "2026-12-18T09:37:21Z",
+    "updated": "2026-12-21T13:53:04Z",
+    "additionalIndexing": "44;32",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -13842,13 +13982,14 @@
       "formatted_id": "26.5089",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 70,
-      "fetched_at": "2026-12-20T19:20:13.420336+00:00"
+      "curia_rank": 71,
+      "fetched_at": "2026-12-21T17:55:28.128655+00:00"
     }
   },
   {
     "id": 20265088,
-    "updated": "2026-12-18T09:36:25Z",
+    "updated": "2026-12-21T13:52:24Z",
+    "additionalIndexing": "48;24",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -14037,13 +14178,14 @@
       "formatted_id": "26.5088",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 71,
-      "fetched_at": "2026-12-20T19:20:13.910098+00:00"
+      "curia_rank": 72,
+      "fetched_at": "2026-12-21T17:55:28.719270+00:00"
     }
   },
   {
     "id": 20265087,
-    "updated": "2026-12-18T09:35:18Z",
+    "updated": "2026-12-21T13:45:37Z",
+    "additionalIndexing": "34;28",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -14352,13 +14494,14 @@
       "formatted_id": "26.5087",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 72,
-      "fetched_at": "2026-12-20T19:20:14.564303+00:00"
+      "curia_rank": 73,
+      "fetched_at": "2026-12-21T17:55:29.436416+00:00"
     }
   },
   {
     "id": 20265086,
-    "updated": "2026-12-18T09:35:10Z",
+    "updated": "2026-12-21T13:43:29Z",
+    "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -14477,13 +14620,14 @@
       "formatted_id": "26.5086",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 73,
-      "fetched_at": "2026-12-20T19:20:15.055089+00:00"
+      "curia_rank": 74,
+      "fetched_at": "2026-12-21T17:55:30.113489+00:00"
     }
   },
   {
     "id": 20265085,
-    "updated": "2026-12-18T09:34:53Z",
+    "updated": "2026-12-21T13:41:47Z",
+    "additionalIndexing": "2836;44",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -14678,13 +14822,14 @@
       "formatted_id": "26.5085",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 74,
-      "fetched_at": "2026-12-20T19:20:15.727798+00:00"
+      "curia_rank": 75,
+      "fetched_at": "2026-12-21T17:55:30.780350+00:00"
     }
   },
   {
     "id": 20265084,
-    "updated": "2026-12-18T09:34:25Z",
+    "updated": "2026-12-21T13:41:01Z",
+    "additionalIndexing": "48;52",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -14796,13 +14941,14 @@
       "formatted_id": "26.5084",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 75,
-      "fetched_at": "2026-12-20T19:20:16.233771+00:00"
+      "curia_rank": 76,
+      "fetched_at": "2026-12-21T17:55:31.518904+00:00"
     }
   },
   {
     "id": 20265083,
-    "updated": "2026-12-18T09:33:48Z",
+    "updated": "2026-12-21T13:39:50Z",
+    "additionalIndexing": "24",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -14914,13 +15060,14 @@
       "formatted_id": "26.5083",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 76,
-      "fetched_at": "2026-12-20T19:20:16.968760+00:00"
+      "curia_rank": 77,
+      "fetched_at": "2026-12-21T17:55:32.114508+00:00"
     }
   },
   {
     "id": 20265082,
-    "updated": "2026-12-18T09:32:52Z",
+    "updated": "2026-12-21T13:36:31Z",
+    "additionalIndexing": "24;1216",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -15032,13 +15179,14 @@
       "formatted_id": "26.5082",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 77,
-      "fetched_at": "2026-12-20T19:20:17.561972+00:00"
+      "curia_rank": 78,
+      "fetched_at": "2026-12-21T17:55:32.723890+00:00"
     }
   },
   {
     "id": 20265081,
-    "updated": "2026-12-18T09:32:31Z",
+    "updated": "2026-12-21T13:34:04Z",
+    "additionalIndexing": "2841;28",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -15253,13 +15401,14 @@
       "formatted_id": "26.5081",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 78,
-      "fetched_at": "2026-12-20T19:20:18.190950+00:00"
+      "curia_rank": 79,
+      "fetched_at": "2026-12-21T17:55:33.376585+00:00"
     }
   },
   {
     "id": 20265080,
-    "updated": "2026-12-18T09:32:02Z",
+    "updated": "2026-12-21T13:32:27Z",
+    "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -15518,13 +15667,14 @@
       "formatted_id": "26.5080",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 79,
-      "fetched_at": "2026-12-20T19:20:19.646706+00:00"
+      "curia_rank": 80,
+      "fetched_at": "2026-12-21T17:55:34.030849+00:00"
     }
   },
   {
     "id": 20265079,
-    "updated": "2026-12-18T09:32:21Z",
+    "updated": "2026-12-21T13:31:06Z",
+    "additionalIndexing": "34;09;1236",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -15636,13 +15786,14 @@
       "formatted_id": "26.5079",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 80,
-      "fetched_at": "2026-12-20T19:20:20.274498+00:00"
+      "curia_rank": 81,
+      "fetched_at": "2026-12-21T17:55:34.649150+00:00"
     }
   },
   {
     "id": 20265078,
-    "updated": "2026-12-18T09:31:12Z",
+    "updated": "2026-12-21T13:29:39Z",
+    "additionalIndexing": "48;24",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -15797,13 +15948,14 @@
       "formatted_id": "26.5078",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 81,
-      "fetched_at": "2026-12-20T19:20:20.897615+00:00"
+      "curia_rank": 82,
+      "fetched_at": "2026-12-21T17:55:35.279347+00:00"
     }
   },
   {
     "id": 20265077,
-    "updated": "2026-12-18T09:30:13Z",
+    "updated": "2026-12-21T13:27:30Z",
+    "additionalIndexing": "04;55;52",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -15998,13 +16150,14 @@
       "formatted_id": "26.5077",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 82,
-      "fetched_at": "2026-12-20T19:20:21.392534+00:00"
+      "curia_rank": 83,
+      "fetched_at": "2026-12-21T17:55:35.883162+00:00"
     }
   },
   {
     "id": 20265076,
-    "updated": "2026-12-18T09:29:58Z",
+    "updated": "2026-12-21T13:24:57Z",
+    "additionalIndexing": "48;52",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -16179,13 +16332,14 @@
       "formatted_id": "26.5076",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 83,
-      "fetched_at": "2026-12-20T19:20:21.872069+00:00"
+      "curia_rank": 84,
+      "fetched_at": "2026-12-21T17:55:36.479724+00:00"
     }
   },
   {
     "id": 20265075,
-    "updated": "2026-12-18T09:28:41Z",
+    "updated": "2026-12-21T13:19:41Z",
+    "additionalIndexing": "2811;08",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -16334,13 +16488,14 @@
       "formatted_id": "26.5075",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 84,
-      "fetched_at": "2026-12-20T19:20:22.409619+00:00"
+      "curia_rank": 85,
+      "fetched_at": "2026-12-21T17:55:37.128490+00:00"
     }
   },
   {
     "id": 20265074,
-    "updated": "2026-12-18T09:27:37Z",
+    "updated": "2026-12-21T12:59:46Z",
+    "additionalIndexing": "32;44",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -16585,13 +16740,14 @@
       "formatted_id": "26.5074",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 85,
-      "fetched_at": "2026-12-20T19:20:23.062706+00:00"
+      "curia_rank": 86,
+      "fetched_at": "2026-12-21T17:55:37.723847+00:00"
     }
   },
   {
     "id": 20265073,
-    "updated": "2026-12-18T09:26:34Z",
+    "updated": "2026-12-21T12:58:30Z",
+    "additionalIndexing": "2841;52;55",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -16846,13 +17002,14 @@
       "formatted_id": "26.5073",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 86,
-      "fetched_at": "2026-12-20T19:20:23.634695+00:00"
+      "curia_rank": 87,
+      "fetched_at": "2026-12-21T17:55:38.325101+00:00"
     }
   },
   {
     "id": 20265072,
-    "updated": "2026-12-18T09:25:23Z",
+    "updated": "2026-12-21T12:57:43Z",
+    "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -17009,13 +17166,14 @@
       "formatted_id": "26.5072",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 87,
-      "fetched_at": "2026-12-20T19:20:24.196720+00:00"
+      "curia_rank": 88,
+      "fetched_at": "2026-12-21T17:55:38.998024+00:00"
     }
   },
   {
     "id": 20265071,
-    "updated": "2026-12-18T09:23:03Z",
+    "updated": "2026-12-21T12:56:57Z",
+    "additionalIndexing": "55;2846",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -17314,13 +17472,14 @@
       "formatted_id": "26.5071",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 88,
-      "fetched_at": "2026-12-20T19:20:24.894615+00:00"
+      "curia_rank": 89,
+      "fetched_at": "2026-12-21T17:55:39.603363+00:00"
     }
   },
   {
     "id": 20265070,
-    "updated": "2026-12-18T09:22:58Z",
+    "updated": "2026-12-21T12:55:51Z",
+    "additionalIndexing": "2811",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -17457,13 +17616,14 @@
       "formatted_id": "26.5070",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 89,
-      "fetched_at": "2026-12-20T19:20:25.410885+00:00"
+      "curia_rank": 90,
+      "fetched_at": "2026-12-21T17:55:40.281969+00:00"
     }
   },
   {
     "id": 20265069,
-    "updated": "2026-12-18T09:21:01Z",
+    "updated": "2026-12-21T12:55:16Z",
+    "additionalIndexing": "48;24",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -17625,13 +17785,14 @@
       "formatted_id": "26.5069",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 90,
-      "fetched_at": "2026-12-20T19:20:25.998353+00:00"
+      "curia_rank": 91,
+      "fetched_at": "2026-12-21T17:55:40.885217+00:00"
     }
   },
   {
     "id": 20265068,
-    "updated": "2026-12-18T09:21:27Z",
+    "updated": "2026-12-21T12:53:13Z",
+    "additionalIndexing": "36;52;55;04",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -17736,13 +17897,14 @@
       "formatted_id": "26.5068",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 91,
-      "fetched_at": "2026-12-20T19:20:26.713215+00:00"
+      "curia_rank": 92,
+      "fetched_at": "2026-12-21T17:55:41.465523+00:00"
     }
   },
   {
     "id": 20265067,
-    "updated": "2026-12-18T09:19:18Z",
+    "updated": "2026-12-21T12:52:22Z",
+    "additionalIndexing": "2811",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -17861,13 +18023,14 @@
       "formatted_id": "26.5067",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 92,
-      "fetched_at": "2026-12-20T19:20:27.230266+00:00"
+      "curia_rank": 93,
+      "fetched_at": "2026-12-21T17:55:42.051324+00:00"
     }
   },
   {
     "id": 20265066,
-    "updated": "2026-12-18T09:19:07Z",
+    "updated": "2026-12-21T12:50:56Z",
+    "additionalIndexing": "32;28",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -18136,13 +18299,14 @@
       "formatted_id": "26.5066",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 93,
-      "fetched_at": "2026-12-20T19:20:27.849326+00:00"
+      "curia_rank": 94,
+      "fetched_at": "2026-12-21T17:55:42.704197+00:00"
     }
   },
   {
     "id": 20265065,
-    "updated": "2026-12-18T09:17:17Z",
+    "updated": "2026-12-21T12:50:00Z",
+    "additionalIndexing": "2841;55;08",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -18327,13 +18491,14 @@
       "formatted_id": "26.5065",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 94,
-      "fetched_at": "2026-12-20T19:20:28.369298+00:00"
+      "curia_rank": 95,
+      "fetched_at": "2026-12-21T17:55:43.297718+00:00"
     }
   },
   {
     "id": 20265064,
-    "updated": "2026-12-18T09:17:05Z",
+    "updated": "2026-12-21T12:48:59Z",
+    "additionalIndexing": "55;52",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -18685,13 +18850,14 @@
       "formatted_id": "26.5064",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 95,
-      "fetched_at": "2026-12-20T19:20:28.855069+00:00"
+      "curia_rank": 96,
+      "fetched_at": "2026-12-21T17:55:43.965739+00:00"
     }
   },
   {
     "id": 20265063,
-    "updated": "2026-12-18T09:17:02Z",
+    "updated": "2026-12-21T12:48:29Z",
+    "additionalIndexing": "34;52;04",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -19053,13 +19219,14 @@
       "formatted_id": "26.5063",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 96,
-      "fetched_at": "2026-12-20T19:20:29.400482+00:00"
+      "curia_rank": 97,
+      "fetched_at": "2026-12-21T17:55:44.629421+00:00"
     }
   },
   {
     "id": 20265062,
-    "updated": "2026-12-18T09:15:11Z",
+    "updated": "2026-12-21T12:06:25Z",
+    "additionalIndexing": "2811",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -19184,13 +19351,14 @@
       "formatted_id": "26.5062",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 97,
-      "fetched_at": "2026-12-20T19:20:29.917580+00:00"
+      "curia_rank": 98,
+      "fetched_at": "2026-12-21T17:55:45.263803+00:00"
     }
   },
   {
     "id": 20265061,
-    "updated": "2026-12-18T09:15:01Z",
+    "updated": "2026-12-21T12:05:29Z",
+    "additionalIndexing": "421;04",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -19295,13 +19463,14 @@
       "formatted_id": "26.5061",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 98,
-      "fetched_at": "2026-12-20T19:20:30.415000+00:00"
+      "curia_rank": 99,
+      "fetched_at": "2026-12-21T17:55:45.836486+00:00"
     }
   },
   {
     "id": 20265060,
-    "updated": "2026-12-18T09:13:09Z",
+    "updated": "2026-12-21T12:04:33Z",
+    "additionalIndexing": "52;2841;55",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -19633,13 +19802,14 @@
       "formatted_id": "26.5060",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 99,
-      "fetched_at": "2026-12-20T19:20:31.066356+00:00"
+      "curia_rank": 100,
+      "fetched_at": "2026-12-21T17:55:46.561817+00:00"
     }
   },
   {
     "id": 20265059,
-    "updated": "2026-12-18T09:15:30Z",
+    "updated": "2026-12-21T12:02:31Z",
+    "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -19854,13 +20024,14 @@
       "formatted_id": "26.5059",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 100,
-      "fetched_at": "2026-12-20T19:20:31.542667+00:00"
+      "curia_rank": 101,
+      "fetched_at": "2026-12-21T17:55:47.156210+00:00"
     }
   },
   {
     "id": 20265058,
-    "updated": "2026-12-18T09:11:38Z",
+    "updated": "2026-12-21T11:43:34Z",
+    "additionalIndexing": "2811;09;1216",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -20019,13 +20190,14 @@
       "formatted_id": "26.5058",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 101,
-      "fetched_at": "2026-12-20T19:20:32.158160+00:00"
+      "curia_rank": 102,
+      "fetched_at": "2026-12-21T17:55:47.734007+00:00"
     }
   },
   {
     "id": 20265057,
-    "updated": "2026-12-18T09:12:37Z",
+    "updated": "2026-12-21T11:42:18Z",
+    "additionalIndexing": "52;48",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -20317,13 +20489,14 @@
       "formatted_id": "26.5057",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 102,
-      "fetched_at": "2026-12-20T19:20:32.701457+00:00"
+      "curia_rank": 103,
+      "fetched_at": "2026-12-21T17:55:48.502748+00:00"
     }
   },
   {
     "id": 20265056,
-    "updated": "2026-12-18T09:12:53Z",
+    "updated": "2026-12-21T11:40:57Z",
+    "additionalIndexing": "04",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -20512,13 +20685,14 @@
       "formatted_id": "26.5056",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 103,
-      "fetched_at": "2026-12-20T19:20:33.371988+00:00"
+      "curia_rank": 104,
+      "fetched_at": "2026-12-21T17:55:49.107513+00:00"
     }
   },
   {
     "id": 20265055,
-    "updated": "2026-12-18T09:09:30Z",
+    "updated": "2026-12-21T11:40:01Z",
+    "additionalIndexing": "2841;2836",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -20757,13 +20931,14 @@
       "formatted_id": "26.5055",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 104,
-      "fetched_at": "2026-12-20T19:20:34.015226+00:00"
+      "curia_rank": 105,
+      "fetched_at": "2026-12-21T17:55:49.718717+00:00"
     }
   },
   {
     "id": 20265054,
-    "updated": "2026-12-18T09:09:11Z",
+    "updated": "2026-12-21T11:38:45Z",
+    "additionalIndexing": "09;66;34",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -20882,13 +21057,14 @@
       "formatted_id": "26.5054",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 105,
-      "fetched_at": "2026-12-20T19:20:34.497043+00:00"
+      "curia_rank": 106,
+      "fetched_at": "2026-12-21T17:55:50.284706+00:00"
     }
   },
   {
     "id": 20265053,
-    "updated": "2026-12-18T09:08:21Z",
+    "updated": "2026-12-21T11:00:59Z",
+    "additionalIndexing": "2811;08",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -21027,13 +21203,14 @@
       "formatted_id": "26.5053",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 106,
-      "fetched_at": "2026-12-20T19:20:35.156151+00:00"
+      "curia_rank": 107,
+      "fetched_at": "2026-12-21T17:55:50.862949+00:00"
     }
   },
   {
     "id": 20265052,
-    "updated": "2026-12-18T10:52:52Z",
+    "updated": "2026-12-21T11:00:02Z",
+    "additionalIndexing": "48",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -21472,13 +21649,14 @@
       "formatted_id": "26.5052",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 107,
-      "fetched_at": "2026-12-20T19:20:35.734461+00:00"
+      "curia_rank": 108,
+      "fetched_at": "2026-12-21T17:55:51.505233+00:00"
     }
   },
   {
     "id": 20265051,
-    "updated": "2026-12-18T09:06:02Z",
+    "updated": "2026-12-21T10:58:35Z",
+    "additionalIndexing": "34;1211",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -21590,13 +21768,14 @@
       "formatted_id": "26.5051",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 108,
-      "fetched_at": "2026-12-20T19:20:36.605943+00:00"
+      "curia_rank": 109,
+      "fetched_at": "2026-12-21T17:55:52.079799+00:00"
     }
   },
   {
     "id": 20265050,
-    "updated": "2026-12-18T09:06:03Z",
+    "updated": "2026-12-21T10:55:32Z",
+    "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -21696,13 +21875,14 @@
       "formatted_id": "26.5050",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 109,
-      "fetched_at": "2026-12-20T19:20:37.096803+00:00"
+      "curia_rank": 110,
+      "fetched_at": "2026-12-21T17:55:52.691617+00:00"
     }
   },
   {
     "id": 20265049,
-    "updated": "2026-12-18T09:04:27Z",
+    "updated": "2026-12-21T10:54:04Z",
+    "additionalIndexing": "09;04",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -21854,13 +22034,14 @@
       "formatted_id": "26.5049",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 110,
-      "fetched_at": "2026-12-20T19:20:37.575903+00:00"
+      "curia_rank": 111,
+      "fetched_at": "2026-12-21T17:55:53.308424+00:00"
     }
   },
   {
     "id": 20265048,
-    "updated": "2026-12-18T09:04:33Z",
+    "updated": "2026-12-21T10:51:45Z",
+    "additionalIndexing": "2831;04",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -21953,13 +22134,14 @@
       "formatted_id": "26.5048",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 111,
-      "fetched_at": "2026-12-20T19:20:38.048588+00:00"
+      "curia_rank": 112,
+      "fetched_at": "2026-12-21T17:55:53.885788+00:00"
     }
   },
   {
     "id": 20265047,
-    "updated": "2026-12-18T09:03:07Z",
+    "updated": "2026-12-21T10:50:33Z",
+    "additionalIndexing": "08;1231",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -22121,13 +22303,14 @@
       "formatted_id": "26.5047",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 112,
-      "fetched_at": "2026-12-20T19:20:38.811895+00:00"
+      "curia_rank": 113,
+      "fetched_at": "2026-12-21T17:55:54.466258+00:00"
     }
   },
   {
     "id": 20265046,
-    "updated": "2026-12-18T09:03:18Z",
+    "updated": "2026-12-21T10:48:45Z",
+    "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -22239,13 +22422,14 @@
       "formatted_id": "26.5046",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 113,
-      "fetched_at": "2026-12-20T19:20:39.578260+00:00"
+      "curia_rank": 114,
+      "fetched_at": "2026-12-21T17:55:55.109582+00:00"
     }
   },
   {
     "id": 20265045,
-    "updated": "2026-12-18T09:01:42Z",
+    "updated": "2026-12-21T10:47:44Z",
+    "additionalIndexing": "1231;15;44",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -22338,13 +22522,14 @@
       "formatted_id": "26.5045",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 114,
-      "fetched_at": "2026-12-20T19:20:40.056615+00:00"
+      "curia_rank": 115,
+      "fetched_at": "2026-12-21T17:55:55.739581+00:00"
     }
   },
   {
     "id": 20265044,
-    "updated": "2026-12-18T09:01:59Z",
+    "updated": "2026-12-21T10:46:09Z",
+    "additionalIndexing": "2841;28",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -22456,13 +22641,14 @@
       "formatted_id": "26.5044",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 115,
-      "fetched_at": "2026-12-20T19:20:40.648202+00:00"
+      "curia_rank": 116,
+      "fetched_at": "2026-12-21T17:55:56.327724+00:00"
     }
   },
   {
     "id": 20265043,
-    "updated": "2026-12-18T08:59:39Z",
+    "updated": "2026-12-21T10:44:42Z",
+    "additionalIndexing": "48;1216",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -22581,13 +22767,14 @@
       "formatted_id": "26.5043",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 116,
-      "fetched_at": "2026-12-20T19:20:41.152731+00:00"
+      "curia_rank": 117,
+      "fetched_at": "2026-12-21T17:55:56.953811+00:00"
     }
   },
   {
     "id": 20265042,
-    "updated": "2026-12-18T09:01:00Z",
+    "updated": "2026-12-21T10:43:31Z",
+    "additionalIndexing": "2836;24",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -22687,13 +22874,14 @@
       "formatted_id": "26.5042",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 117,
-      "fetched_at": "2026-12-20T19:20:41.710485+00:00"
+      "curia_rank": 118,
+      "fetched_at": "2026-12-21T17:55:57.546948+00:00"
     }
   },
   {
     "id": 20265041,
-    "updated": "2026-12-18T08:58:01Z",
+    "updated": "2026-12-21T10:42:30Z",
+    "additionalIndexing": "2841;36;28",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -22805,13 +22993,14 @@
       "formatted_id": "26.5041",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 118,
-      "fetched_at": "2026-12-20T19:20:42.214771+00:00"
+      "curia_rank": 119,
+      "fetched_at": "2026-12-21T17:55:58.130000+00:00"
     }
   },
   {
     "id": 20265040,
-    "updated": "2026-12-18T08:56:40Z",
+    "updated": "2026-12-21T10:41:39Z",
+    "additionalIndexing": "2841;36;28",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -22923,13 +23112,14 @@
       "formatted_id": "26.5040",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 119,
-      "fetched_at": "2026-12-20T19:20:42.757323+00:00"
+      "curia_rank": 120,
+      "fetched_at": "2026-12-21T17:55:58.754425+00:00"
     }
   },
   {
     "id": 20265039,
-    "updated": "2026-12-18T08:57:13Z",
+    "updated": "2026-12-21T10:40:13Z",
+    "additionalIndexing": "2841",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -23088,13 +23278,14 @@
       "formatted_id": "26.5039",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 120,
-      "fetched_at": "2026-12-20T19:20:43.268434+00:00"
+      "curia_rank": 121,
+      "fetched_at": "2026-12-21T17:55:59.364374+00:00"
     }
   },
   {
     "id": 20265038,
-    "updated": "2026-12-18T08:55:09Z",
+    "updated": "2026-12-21T10:39:21Z",
+    "additionalIndexing": "15;09;08",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -23251,13 +23442,14 @@
       "formatted_id": "26.5038",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 121,
-      "fetched_at": "2026-12-20T19:20:43.754082+00:00"
+      "curia_rank": 122,
+      "fetched_at": "2026-12-21T17:56:00.059647+00:00"
     }
   },
   {
     "id": 20265037,
-    "updated": "2026-12-18T08:54:46Z",
+    "updated": "2026-12-21T10:37:55Z",
+    "additionalIndexing": "24;1216",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -23499,8 +23691,8 @@
       "formatted_id": "26.5037",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 122,
-      "fetched_at": "2026-12-20T19:20:44.251446+00:00"
+      "curia_rank": 123,
+      "fetched_at": "2026-12-21T17:56:00.643623+00:00"
     }
   },
   {
@@ -23634,8 +23826,8 @@
       "formatted_id": "26.5036",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 123,
-      "fetched_at": "2026-12-20T19:20:44.731854+00:00"
+      "curia_rank": 124,
+      "fetched_at": "2026-12-21T17:56:01.254560+00:00"
     }
   },
   {
@@ -23752,8 +23944,8 @@
       "formatted_id": "26.5035",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 124,
-      "fetched_at": "2026-12-20T19:20:45.224092+00:00"
+      "curia_rank": 125,
+      "fetched_at": "2026-12-21T17:56:01.843275+00:00"
     }
   },
   {
@@ -23863,8 +24055,8 @@
       "formatted_id": "26.5034",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 125,
-      "fetched_at": "2026-12-20T19:20:45.765038+00:00"
+      "curia_rank": 126,
+      "fetched_at": "2026-12-21T17:56:02.415772+00:00"
     }
   },
   {
@@ -24098,8 +24290,8 @@
       "formatted_id": "26.5033",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 126,
-      "fetched_at": "2026-12-20T19:20:46.253737+00:00"
+      "curia_rank": 127,
+      "fetched_at": "2026-12-21T17:56:03.034995+00:00"
     }
   },
   {
@@ -24231,8 +24423,8 @@
       "formatted_id": "26.5032",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 127,
-      "fetched_at": "2026-12-20T19:20:46.828106+00:00"
+      "curia_rank": 128,
+      "fetched_at": "2026-12-21T17:56:03.632506+00:00"
     }
   },
   {
@@ -24414,8 +24606,8 @@
       "formatted_id": "26.5031",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 128,
-      "fetched_at": "2026-12-20T19:20:47.316865+00:00"
+      "curia_rank": 129,
+      "fetched_at": "2026-12-21T17:56:04.272259+00:00"
     }
   },
   {
@@ -24545,8 +24737,8 @@
       "formatted_id": "26.5030",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 129,
-      "fetched_at": "2026-12-20T19:20:47.844799+00:00"
+      "curia_rank": 130,
+      "fetched_at": "2026-12-21T17:56:04.914470+00:00"
     }
   },
   {
@@ -24820,8 +25012,8 @@
       "formatted_id": "26.5029",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 130,
-      "fetched_at": "2026-12-20T19:20:48.392688+00:00"
+      "curia_rank": 131,
+      "fetched_at": "2026-12-21T17:56:05.611711+00:00"
     }
   },
   {
@@ -25095,8 +25287,8 @@
       "formatted_id": "26.5028",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 131,
-      "fetched_at": "2026-12-20T19:20:48.879310+00:00"
+      "curia_rank": 132,
+      "fetched_at": "2026-12-21T17:56:06.256049+00:00"
     }
   },
   {
@@ -25250,8 +25442,8 @@
       "formatted_id": "26.5027",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 132,
-      "fetched_at": "2026-12-20T19:20:49.385901+00:00"
+      "curia_rank": 133,
+      "fetched_at": "2026-12-21T17:56:06.868178+00:00"
     }
   },
   {
@@ -25735,8 +25927,8 @@
       "formatted_id": "26.5026",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 133,
-      "fetched_at": "2026-12-20T19:20:49.948200+00:00"
+      "curia_rank": 134,
+      "fetched_at": "2026-12-21T17:56:07.517853+00:00"
     }
   },
   {
@@ -25860,8 +26052,8 @@
       "formatted_id": "26.5025",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 134,
-      "fetched_at": "2026-12-20T19:20:50.472433+00:00"
+      "curia_rank": 135,
+      "fetched_at": "2026-12-21T17:56:08.122069+00:00"
     }
   },
   {
@@ -26015,8 +26207,8 @@
       "formatted_id": "26.5024",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 135,
-      "fetched_at": "2026-12-20T19:20:50.957607+00:00"
+      "curia_rank": 136,
+      "fetched_at": "2026-12-21T17:56:08.836675+00:00"
     }
   },
   {
@@ -26356,8 +26548,8 @@
       "formatted_id": "26.5023",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 136,
-      "fetched_at": "2026-12-20T19:20:51.443827+00:00"
+      "curia_rank": 137,
+      "fetched_at": "2026-12-21T17:56:09.421943+00:00"
     }
   },
   {
@@ -26481,8 +26673,8 @@
       "formatted_id": "26.5022",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 137,
-      "fetched_at": "2026-12-20T19:20:52.031971+00:00"
+      "curia_rank": 138,
+      "fetched_at": "2026-12-21T17:56:10.005365+00:00"
     }
   },
   {
@@ -26606,8 +26798,8 @@
       "formatted_id": "26.5021",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 138,
-      "fetched_at": "2026-12-20T19:20:52.643841+00:00"
+      "curia_rank": 139,
+      "fetched_at": "2026-12-21T17:56:10.640207+00:00"
     }
   },
   {
@@ -26897,8 +27089,8 @@
       "formatted_id": "26.5020",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 139,
-      "fetched_at": "2026-12-20T19:20:53.203218+00:00"
+      "curia_rank": 140,
+      "fetched_at": "2026-12-21T17:56:11.310153+00:00"
     }
   },
   {
@@ -27018,8 +27210,8 @@
       "formatted_id": "26.5019",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 140,
-      "fetched_at": "2026-12-20T19:20:53.747382+00:00"
+      "curia_rank": 141,
+      "fetched_at": "2026-12-21T17:56:12.087757+00:00"
     }
   },
   {
@@ -27125,8 +27317,8 @@
       "formatted_id": "26.5018",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 141,
-      "fetched_at": "2026-12-20T19:20:54.333924+00:00"
+      "curia_rank": 142,
+      "fetched_at": "2026-12-21T17:56:12.682088+00:00"
     }
   },
   {
@@ -27246,8 +27438,8 @@
       "formatted_id": "26.5017",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 142,
-      "fetched_at": "2026-12-20T19:20:54.894704+00:00"
+      "curia_rank": 143,
+      "fetched_at": "2026-12-21T17:56:13.263233+00:00"
     }
   },
   {
@@ -27697,8 +27889,8 @@
       "formatted_id": "26.5016",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 143,
-      "fetched_at": "2026-12-20T19:20:55.555969+00:00"
+      "curia_rank": 144,
+      "fetched_at": "2026-12-21T17:56:13.954196+00:00"
     }
   },
   {
@@ -27808,8 +28000,8 @@
       "formatted_id": "26.5015",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 144,
-      "fetched_at": "2026-12-20T19:20:56.109495+00:00"
+      "curia_rank": 145,
+      "fetched_at": "2026-12-21T17:56:14.521683+00:00"
     }
   },
   {
@@ -27926,8 +28118,8 @@
       "formatted_id": "26.5014",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 145,
-      "fetched_at": "2026-12-20T19:20:56.632374+00:00"
+      "curia_rank": 146,
+      "fetched_at": "2026-12-21T17:56:15.182956+00:00"
     }
   },
   {
@@ -28151,8 +28343,8 @@
       "formatted_id": "26.5013",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 146,
-      "fetched_at": "2026-12-20T19:20:57.387478+00:00"
+      "curia_rank": 147,
+      "fetched_at": "2026-12-21T17:56:15.780505+00:00"
     }
   },
   {
@@ -28376,8 +28568,8 @@
       "formatted_id": "26.5012",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 147,
-      "fetched_at": "2026-12-20T19:20:58.312449+00:00"
+      "curia_rank": 148,
+      "fetched_at": "2026-12-21T17:56:16.405381+00:00"
     }
   },
   {
@@ -28537,8 +28729,8 @@
       "formatted_id": "26.5011",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 148,
-      "fetched_at": "2026-12-20T19:20:59.002612+00:00"
+      "curia_rank": 149,
+      "fetched_at": "2026-12-21T17:56:17.075307+00:00"
     }
   },
   {
@@ -28655,8 +28847,8 @@
       "formatted_id": "26.5010",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 149,
-      "fetched_at": "2026-12-20T19:20:59.489332+00:00"
+      "curia_rank": 150,
+      "fetched_at": "2026-12-21T17:56:17.692729+00:00"
     }
   },
   {
@@ -28773,8 +28965,8 @@
       "formatted_id": "26.5009",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 150,
-      "fetched_at": "2026-12-20T19:20:59.974752+00:00"
+      "curia_rank": 151,
+      "fetched_at": "2026-12-21T17:56:18.310921+00:00"
     }
   },
   {
@@ -28884,8 +29076,8 @@
       "formatted_id": "26.5008",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 151,
-      "fetched_at": "2026-12-20T19:21:00.529897+00:00"
+      "curia_rank": 152,
+      "fetched_at": "2026-12-21T17:56:18.905162+00:00"
     }
   },
   {
@@ -29002,8 +29194,8 @@
       "formatted_id": "26.5007",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 152,
-      "fetched_at": "2026-12-20T19:21:01.019183+00:00"
+      "curia_rank": 153,
+      "fetched_at": "2026-12-21T17:56:19.491942+00:00"
     }
   },
   {
@@ -29220,8 +29412,8 @@
       "formatted_id": "26.5006",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 153,
-      "fetched_at": "2026-12-20T19:21:01.540662+00:00"
+      "curia_rank": 154,
+      "fetched_at": "2026-12-21T17:56:20.108922+00:00"
     }
   },
   {
@@ -29421,8 +29613,8 @@
       "formatted_id": "26.5005",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 154,
-      "fetched_at": "2026-12-20T19:21:02.073073+00:00"
+      "curia_rank": 155,
+      "fetched_at": "2026-12-21T17:56:20.687480+00:00"
     }
   },
   {
@@ -29662,8 +29854,8 @@
       "formatted_id": "26.5004",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 155,
-      "fetched_at": "2026-12-20T19:21:02.682644+00:00"
+      "curia_rank": 156,
+      "fetched_at": "2026-12-21T17:56:21.287370+00:00"
     }
   },
   {
@@ -29780,8 +29972,8 @@
       "formatted_id": "26.5003",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 156,
-      "fetched_at": "2026-12-20T19:21:03.441892+00:00"
+      "curia_rank": 157,
+      "fetched_at": "2026-12-21T17:56:21.915589+00:00"
     }
   },
   {
@@ -29898,8 +30090,8 @@
       "formatted_id": "26.5002",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 157,
-      "fetched_at": "2026-12-20T19:21:03.929057+00:00"
+      "curia_rank": 158,
+      "fetched_at": "2026-12-21T17:56:22.526659+00:00"
     }
   },
   {
@@ -30016,8 +30208,8 @@
       "formatted_id": "26.5001",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 158,
-      "fetched_at": "2026-12-20T19:21:04.562570+00:00"
+      "curia_rank": 159,
+      "fetched_at": "2026-12-21T17:56:23.096547+00:00"
     }
   },
   {
@@ -30191,13 +30383,13 @@
       "formatted_id": "26.5000",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 159,
-      "fetched_at": "2026-12-20T19:21:05.100840+00:00"
+      "curia_rank": 160,
+      "fetched_at": "2026-12-21T17:56:23.784290+00:00"
     }
   },
   {
     "id": 20264999,
-    "updated": "2026-12-18T08:27:08Z",
+    "updated": "2026-12-21T16:06:41Z",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -30241,7 +30433,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "BGer",
+            "id": 1482,
+            "name": "Bundesgericht",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1797548400000+0100)/",
@@ -30302,8 +30501,8 @@
       "formatted_id": "26.4999",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 160,
-      "fetched_at": "2026-12-20T19:21:05.904305+00:00"
+      "curia_rank": 161,
+      "fetched_at": "2026-12-21T17:56:24.519764+00:00"
     }
   },
   {
@@ -30413,8 +30612,8 @@
       "formatted_id": "26.4998",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 161,
-      "fetched_at": "2026-12-20T19:21:06.446343+00:00"
+      "curia_rank": 162,
+      "fetched_at": "2026-12-21T17:56:25.088751+00:00"
     }
   },
   {
@@ -30551,8 +30750,8 @@
       "formatted_id": "26.4997",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 162,
-      "fetched_at": "2026-12-20T19:21:07.223496+00:00"
+      "curia_rank": 163,
+      "fetched_at": "2026-12-21T17:56:25.836127+00:00"
     }
   },
   {
@@ -30699,8 +30898,8 @@
       "formatted_id": "26.4996",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 163,
-      "fetched_at": "2026-12-20T19:21:07.785400+00:00"
+      "curia_rank": 164,
+      "fetched_at": "2026-12-21T17:56:26.454849+00:00"
     }
   },
   {
@@ -30837,8 +31036,8 @@
       "formatted_id": "26.4995",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 164,
-      "fetched_at": "2026-12-20T19:21:08.267718+00:00"
+      "curia_rank": 165,
+      "fetched_at": "2026-12-21T17:56:27.074948+00:00"
     }
   },
   {
@@ -30978,8 +31177,8 @@
       "formatted_id": "26.4994",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 165,
-      "fetched_at": "2026-12-20T19:21:08.801206+00:00"
+      "curia_rank": 166,
+      "fetched_at": "2026-12-21T17:56:27.705242+00:00"
     }
   },
   {
@@ -31103,8 +31302,8 @@
       "formatted_id": "26.4993",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 166,
-      "fetched_at": "2026-12-20T19:21:09.282164+00:00"
+      "curia_rank": 167,
+      "fetched_at": "2026-12-21T17:56:28.276618+00:00"
     }
   },
   {
@@ -31228,8 +31427,8 @@
       "formatted_id": "26.4992",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 167,
-      "fetched_at": "2026-12-20T19:21:09.830759+00:00"
+      "curia_rank": 168,
+      "fetched_at": "2026-12-21T17:56:28.863399+00:00"
     }
   },
   {
@@ -31493,8 +31692,8 @@
       "formatted_id": "26.4991",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 168,
-      "fetched_at": "2026-12-20T19:21:10.368841+00:00"
+      "curia_rank": 169,
+      "fetched_at": "2026-12-21T17:56:29.524287+00:00"
     }
   },
   {
@@ -31638,8 +31837,8 @@
       "formatted_id": "26.4990",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 169,
-      "fetched_at": "2026-12-20T19:21:11.017607+00:00"
+      "curia_rank": 170,
+      "fetched_at": "2026-12-21T17:56:30.141953+00:00"
     }
   },
   {
@@ -31763,8 +31962,8 @@
       "formatted_id": "26.4989",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 170,
-      "fetched_at": "2026-12-20T19:21:11.506820+00:00"
+      "curia_rank": 171,
+      "fetched_at": "2026-12-21T17:56:30.787743+00:00"
     }
   },
   {
@@ -31874,8 +32073,8 @@
       "formatted_id": "26.4988",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 171,
-      "fetched_at": "2026-12-20T19:21:12.016912+00:00"
+      "curia_rank": 172,
+      "fetched_at": "2026-12-21T17:56:31.403765+00:00"
     }
   },
   {
@@ -31992,8 +32191,8 @@
       "formatted_id": "26.4987",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 172,
-      "fetched_at": "2026-12-20T19:21:12.504424+00:00"
+      "curia_rank": 173,
+      "fetched_at": "2026-12-21T17:56:32.119224+00:00"
     }
   },
   {
@@ -32117,8 +32316,8 @@
       "formatted_id": "26.4986",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 173,
-      "fetched_at": "2026-12-20T19:21:13.066978+00:00"
+      "curia_rank": 174,
+      "fetched_at": "2026-12-21T17:56:32.728328+00:00"
     }
   },
   {
@@ -32248,8 +32447,8 @@
       "formatted_id": "26.4985",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 174,
-      "fetched_at": "2026-12-20T19:21:13.602473+00:00"
+      "curia_rank": 175,
+      "fetched_at": "2026-12-21T17:56:33.324625+00:00"
     }
   },
   {
@@ -32359,8 +32558,8 @@
       "formatted_id": "26.4984",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 175,
-      "fetched_at": "2026-12-20T19:21:14.130253+00:00"
+      "curia_rank": 176,
+      "fetched_at": "2026-12-21T17:56:33.936146+00:00"
     }
   },
   {
@@ -32484,8 +32683,8 @@
       "formatted_id": "26.4983",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 176,
-      "fetched_at": "2026-12-20T19:21:15.068689+00:00"
+      "curia_rank": 177,
+      "fetched_at": "2026-12-21T17:56:34.553281+00:00"
     }
   },
   {
@@ -32609,8 +32808,8 @@
       "formatted_id": "26.4982",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 177,
-      "fetched_at": "2026-12-20T19:21:15.740500+00:00"
+      "curia_rank": 178,
+      "fetched_at": "2026-12-21T17:56:35.180113+00:00"
     }
   },
   {
@@ -32744,8 +32943,8 @@
       "formatted_id": "26.4981",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 178,
-      "fetched_at": "2026-12-20T19:21:16.265490+00:00"
+      "curia_rank": 179,
+      "fetched_at": "2026-12-21T17:56:35.793495+00:00"
     }
   },
   {
@@ -32855,8 +33054,8 @@
       "formatted_id": "26.4980",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 179,
-      "fetched_at": "2026-12-20T19:21:16.740703+00:00"
+      "curia_rank": 180,
+      "fetched_at": "2026-12-21T17:56:36.379030+00:00"
     }
   },
   {
@@ -32966,8 +33165,8 @@
       "formatted_id": "26.4979",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 180,
-      "fetched_at": "2026-12-20T19:21:17.293857+00:00"
+      "curia_rank": 181,
+      "fetched_at": "2026-12-21T17:56:37.084467+00:00"
     }
   },
   {
@@ -33084,8 +33283,8 @@
       "formatted_id": "26.4978",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 181,
-      "fetched_at": "2026-12-20T19:21:17.776661+00:00"
+      "curia_rank": 182,
+      "fetched_at": "2026-12-21T17:56:37.676475+00:00"
     }
   },
   {
@@ -33195,8 +33394,8 @@
       "formatted_id": "26.4977",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 182,
-      "fetched_at": "2026-12-20T19:21:18.265436+00:00"
+      "curia_rank": 183,
+      "fetched_at": "2026-12-21T17:56:38.306810+00:00"
     }
   },
   {
@@ -33306,8 +33505,8 @@
       "formatted_id": "26.4976",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 183,
-      "fetched_at": "2026-12-20T19:21:18.824279+00:00"
+      "curia_rank": 184,
+      "fetched_at": "2026-12-21T17:56:38.888102+00:00"
     }
   },
   {
@@ -33541,8 +33740,8 @@
       "formatted_id": "26.4975",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 184,
-      "fetched_at": "2026-12-20T19:21:19.320262+00:00"
+      "curia_rank": 185,
+      "fetched_at": "2026-12-21T17:56:39.542147+00:00"
     }
   },
   {
@@ -33662,8 +33861,8 @@
       "formatted_id": "26.4974",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 185,
-      "fetched_at": "2026-12-20T19:21:19.805451+00:00"
+      "curia_rank": 186,
+      "fetched_at": "2026-12-21T17:56:40.217783+00:00"
     }
   },
   {
@@ -33823,8 +34022,8 @@
       "formatted_id": "26.4973",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 186,
-      "fetched_at": "2026-12-20T19:21:20.294022+00:00"
+      "curia_rank": 187,
+      "fetched_at": "2026-12-21T17:56:40.811195+00:00"
     }
   },
   {
@@ -34044,8 +34243,8 @@
       "formatted_id": "26.4972",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 187,
-      "fetched_at": "2026-12-20T19:21:20.812421+00:00"
+      "curia_rank": 188,
+      "fetched_at": "2026-12-21T17:56:41.430566+00:00"
     }
   },
   {
@@ -34225,8 +34424,8 @@
       "formatted_id": "26.4971",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 188,
-      "fetched_at": "2026-12-20T19:21:21.371670+00:00"
+      "curia_rank": 189,
+      "fetched_at": "2026-12-21T17:56:42.199811+00:00"
     }
   },
   {
@@ -34346,8 +34545,8 @@
       "formatted_id": "26.4970",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 189,
-      "fetched_at": "2026-12-20T19:21:22.050591+00:00"
+      "curia_rank": 190,
+      "fetched_at": "2026-12-21T17:56:42.832393+00:00"
     }
   },
   {
@@ -34457,8 +34656,8 @@
       "formatted_id": "26.4969",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 190,
-      "fetched_at": "2026-12-20T19:21:22.561264+00:00"
+      "curia_rank": 191,
+      "fetched_at": "2026-12-21T17:56:43.413656+00:00"
     }
   },
   {
@@ -34582,8 +34781,8 @@
       "formatted_id": "26.4968",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 191,
-      "fetched_at": "2026-12-20T19:21:23.060701+00:00"
+      "curia_rank": 192,
+      "fetched_at": "2026-12-21T17:56:43.984671+00:00"
     }
   },
   {
@@ -34907,8 +35106,8 @@
       "formatted_id": "26.4967",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 192,
-      "fetched_at": "2026-12-20T19:21:23.559574+00:00"
+      "curia_rank": 193,
+      "fetched_at": "2026-12-21T17:56:44.579469+00:00"
     }
   },
   {
@@ -35212,8 +35411,8 @@
       "formatted_id": "26.4966",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 193,
-      "fetched_at": "2026-12-20T19:21:24.132643+00:00"
+      "curia_rank": 194,
+      "fetched_at": "2026-12-21T17:56:45.163855+00:00"
     }
   },
   {
@@ -35330,8 +35529,8 @@
       "formatted_id": "26.1087",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 194,
-      "fetched_at": "2026-12-20T19:21:24.612020+00:00"
+      "curia_rank": 195,
+      "fetched_at": "2026-12-21T17:56:45.810749+00:00"
     }
   },
   {
@@ -35448,8 +35647,8 @@
       "formatted_id": "26.1086",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 195,
-      "fetched_at": "2026-12-20T19:21:25.222198+00:00"
+      "curia_rank": 196,
+      "fetched_at": "2026-12-21T17:56:46.430979+00:00"
     }
   },
   {
@@ -35566,8 +35765,8 @@
       "formatted_id": "26.1085",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 196,
-      "fetched_at": "2026-12-20T19:21:25.742220+00:00"
+      "curia_rank": 197,
+      "fetched_at": "2026-12-21T17:56:47.053387+00:00"
     }
   },
   {
@@ -35684,8 +35883,8 @@
       "formatted_id": "26.1084",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 197,
-      "fetched_at": "2026-12-20T19:21:26.240911+00:00"
+      "curia_rank": 198,
+      "fetched_at": "2026-12-21T17:56:47.628211+00:00"
     }
   },
   {
@@ -35795,8 +35994,8 @@
       "formatted_id": "26.1083",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 198,
-      "fetched_at": "2026-12-20T19:21:26.761179+00:00"
+      "curia_rank": 199,
+      "fetched_at": "2026-12-21T17:56:48.261592+00:00"
     }
   },
   {
@@ -35913,8 +36112,8 @@
       "formatted_id": "26.1082",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 199,
-      "fetched_at": "2026-12-20T19:21:27.385921+00:00"
+      "curia_rank": 200,
+      "fetched_at": "2026-12-21T17:56:48.859264+00:00"
     }
   },
   {
@@ -36031,8 +36230,8 @@
       "formatted_id": "26.1081",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 200,
-      "fetched_at": "2026-12-20T19:21:27.872450+00:00"
+      "curia_rank": 201,
+      "fetched_at": "2026-12-21T17:56:49.561161+00:00"
     }
   },
   {
@@ -36182,8 +36381,8 @@
       "formatted_id": "26.1080",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 201,
-      "fetched_at": "2026-12-20T19:21:28.366195+00:00"
+      "curia_rank": 202,
+      "fetched_at": "2026-12-21T17:56:50.221346+00:00"
     }
   },
   {
@@ -36313,8 +36512,8 @@
       "formatted_id": "26.491",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 202,
-      "fetched_at": "2026-12-20T19:21:28.944531+00:00"
+      "curia_rank": 203,
+      "fetched_at": "2026-12-21T17:56:50.804530+00:00"
     }
   },
   {
@@ -36412,8 +36611,8 @@
       "formatted_id": "26.490",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 203,
-      "fetched_at": "2026-12-20T19:21:29.419245+00:00"
+      "curia_rank": 204,
+      "fetched_at": "2026-12-21T17:56:51.379560+00:00"
     }
   },
   {
@@ -36595,8 +36794,8 @@
       "formatted_id": "26.489",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 204,
-      "fetched_at": "2026-12-20T19:21:29.933731+00:00"
+      "curia_rank": 205,
+      "fetched_at": "2026-12-21T17:56:51.957313+00:00"
     }
   },
   {
@@ -36706,8 +36905,8 @@
       "formatted_id": "26.488",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 205,
-      "fetched_at": "2026-12-20T19:21:30.437490+00:00"
+      "curia_rank": 206,
+      "fetched_at": "2026-12-21T17:56:52.564759+00:00"
     }
   },
   {
@@ -36838,8 +37037,8 @@
       "formatted_id": "26.487",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 206,
-      "fetched_at": "2026-12-20T19:21:31.167687+00:00"
+      "curia_rank": 207,
+      "fetched_at": "2026-12-21T17:56:53.273334+00:00"
     }
   },
   {
@@ -37180,8 +37379,8 @@
       "formatted_id": "26.486",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 207,
-      "fetched_at": "2026-12-20T19:21:31.667332+00:00"
+      "curia_rank": 208,
+      "fetched_at": "2026-12-21T17:56:53.861859+00:00"
     }
   },
   {
@@ -37328,8 +37527,8 @@
       "formatted_id": "26.485",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 208,
-      "fetched_at": "2026-12-20T19:21:32.458450+00:00"
+      "curia_rank": 209,
+      "fetched_at": "2026-12-21T17:56:54.475641+00:00"
     }
   },
   {
@@ -37476,8 +37675,8 @@
       "formatted_id": "26.484",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 209,
-      "fetched_at": "2026-12-20T19:21:32.989609+00:00"
+      "curia_rank": 210,
+      "fetched_at": "2026-12-21T17:56:55.126749+00:00"
     }
   },
   {
@@ -37634,8 +37833,8 @@
       "formatted_id": "26.483",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 210,
-      "fetched_at": "2026-12-20T19:21:33.488948+00:00"
+      "curia_rank": 211,
+      "fetched_at": "2026-12-21T17:56:55.744646+00:00"
     }
   },
   {
@@ -37792,8 +37991,8 @@
       "formatted_id": "26.482",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 211,
-      "fetched_at": "2026-12-20T19:21:33.976639+00:00"
+      "curia_rank": 212,
+      "fetched_at": "2026-12-21T17:56:56.407821+00:00"
     }
   },
   {
@@ -37924,13 +38123,14 @@
       "formatted_id": "26.481",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 212,
-      "fetched_at": "2026-12-20T19:21:34.473945+00:00"
+      "curia_rank": 213,
+      "fetched_at": "2026-12-21T17:56:57.067299+00:00"
     }
   },
   {
     "id": 20264965,
-    "updated": "2026-12-17T12:20:05Z",
+    "updated": "2026-12-21T12:50:10Z",
+    "additionalIndexing": "28;34;09",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -38068,13 +38268,14 @@
       "formatted_id": "26.4965",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 213,
-      "fetched_at": "2026-12-20T19:21:35.513169+00:00"
+      "curia_rank": 214,
+      "fetched_at": "2026-12-21T17:56:57.723801+00:00"
     }
   },
   {
     "id": 20264964,
-    "updated": "2026-12-17T12:19:40Z",
+    "updated": "2026-12-21T12:49:04Z",
+    "additionalIndexing": "28;34;09",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -38304,13 +38505,14 @@
       "formatted_id": "26.4964",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 214,
-      "fetched_at": "2026-12-20T19:21:36.017879+00:00"
+      "curia_rank": 215,
+      "fetched_at": "2026-12-21T17:56:58.304981+00:00"
     }
   },
   {
     "id": 20264963,
-    "updated": "2026-12-17T12:17:58Z",
+    "updated": "2026-12-21T12:47:58Z",
+    "additionalIndexing": "28;34;09",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -38660,13 +38862,14 @@
       "formatted_id": "26.4963",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 215,
-      "fetched_at": "2026-12-20T19:21:36.504769+00:00"
+      "curia_rank": 216,
+      "fetched_at": "2026-12-21T17:56:58.915341+00:00"
     }
   },
   {
     "id": 20264962,
-    "updated": "2026-12-17T12:17:17Z",
+    "updated": "2026-12-21T12:46:26Z",
+    "additionalIndexing": "28;34;09",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -38916,13 +39119,14 @@
       "formatted_id": "26.4962",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 216,
-      "fetched_at": "2026-12-20T19:21:37.072037+00:00"
+      "curia_rank": 217,
+      "fetched_at": "2026-12-21T17:56:59.563732+00:00"
     }
   },
   {
     "id": 20264961,
-    "updated": "2026-12-17T13:16:33Z",
+    "updated": "2026-12-21T12:45:15Z",
+    "additionalIndexing": "28;34;09",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -39142,13 +39346,14 @@
       "formatted_id": "26.4961",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 217,
-      "fetched_at": "2026-12-20T19:21:37.884981+00:00"
+      "curia_rank": 218,
+      "fetched_at": "2026-12-21T17:57:00.234681+00:00"
     }
   },
   {
     "id": 20264960,
-    "updated": "2026-12-17T12:15:35Z",
+    "updated": "2026-12-21T12:43:38Z",
+    "additionalIndexing": "28;1236;34",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -39498,13 +39703,14 @@
       "formatted_id": "26.4960",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 218,
-      "fetched_at": "2026-12-20T19:21:38.379488+00:00"
+      "curia_rank": 219,
+      "fetched_at": "2026-12-21T17:57:00.847314+00:00"
     }
   },
   {
     "id": 20264959,
-    "updated": "2026-12-17T12:13:50Z",
+    "updated": "2026-12-21T12:41:11Z",
+    "additionalIndexing": "28;09",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -39623,13 +39829,14 @@
       "formatted_id": "26.4959",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 219,
-      "fetched_at": "2026-12-20T19:21:38.895061+00:00"
+      "curia_rank": 220,
+      "fetched_at": "2026-12-21T17:57:01.509423+00:00"
     }
   },
   {
     "id": 20264958,
-    "updated": "2026-12-17T12:11:28Z",
+    "updated": "2026-12-21T12:38:33Z",
+    "additionalIndexing": "48",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -39734,13 +39941,14 @@
       "formatted_id": "26.4958",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 220,
-      "fetched_at": "2026-12-20T19:21:39.375349+00:00"
+      "curia_rank": 221,
+      "fetched_at": "2026-12-21T17:57:02.158574+00:00"
     }
   },
   {
     "id": 20264957,
-    "updated": "2026-12-17T12:10:32Z",
+    "updated": "2026-12-21T12:37:12Z",
+    "additionalIndexing": "24;09;10",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -40189,13 +40397,14 @@
       "formatted_id": "26.4957",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 221,
-      "fetched_at": "2026-12-20T19:21:39.894988+00:00"
+      "curia_rank": 222,
+      "fetched_at": "2026-12-21T17:57:02.765554+00:00"
     }
   },
   {
     "id": 20264956,
-    "updated": "2026-12-17T12:08:34Z",
+    "updated": "2026-12-21T12:33:53Z",
+    "additionalIndexing": "52;15;2846",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -40490,13 +40699,14 @@
       "formatted_id": "26.4956",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 222,
-      "fetched_at": "2026-12-20T19:21:40.437712+00:00"
+      "curia_rank": 223,
+      "fetched_at": "2026-12-21T17:57:03.381661+00:00"
     }
   },
   {
     "id": 20264955,
-    "updated": "2026-12-17T12:08:54Z",
+    "updated": "2026-12-21T12:31:01Z",
+    "additionalIndexing": "2841;52;24",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -40648,13 +40858,14 @@
       "formatted_id": "26.4955",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 223,
-      "fetched_at": "2026-12-20T19:21:40.917973+00:00"
+      "curia_rank": 224,
+      "fetched_at": "2026-12-21T17:57:03.976641+00:00"
     }
   },
   {
     "id": 20264954,
-    "updated": "2026-12-17T12:06:36Z",
+    "updated": "2026-12-21T12:27:48Z",
+    "additionalIndexing": "2836;24",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -40773,13 +40984,14 @@
       "formatted_id": "26.4954",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 224,
-      "fetched_at": "2026-12-20T19:21:41.415583+00:00"
+      "curia_rank": 225,
+      "fetched_at": "2026-12-21T17:57:04.566459+00:00"
     }
   },
   {
     "id": 20264953,
-    "updated": "2026-12-17T12:04:33Z",
+    "updated": "2026-12-21T12:24:34Z",
+    "additionalIndexing": "09;1216;1221",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -40994,13 +41206,14 @@
       "formatted_id": "26.4953",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 225,
-      "fetched_at": "2026-12-20T19:21:41.906642+00:00"
+      "curia_rank": 226,
+      "fetched_at": "2026-12-21T17:57:05.144423+00:00"
     }
   },
   {
     "id": 20264952,
-    "updated": "2026-12-17T12:04:58Z",
+    "updated": "2026-12-21T12:21:32Z",
+    "additionalIndexing": "66;15;52",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -41155,8 +41368,8 @@
       "formatted_id": "26.4952",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 226,
-      "fetched_at": "2026-12-20T19:21:42.409667+00:00"
+      "curia_rank": 227,
+      "fetched_at": "2026-12-21T17:57:05.793365+00:00"
     }
   },
   {
@@ -41280,13 +41493,14 @@
       "formatted_id": "26.4951",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 227,
-      "fetched_at": "2026-12-20T19:21:43.116072+00:00"
+      "curia_rank": 228,
+      "fetched_at": "2026-12-21T17:57:06.387078+00:00"
     }
   },
   {
     "id": 20264950,
-    "updated": "2026-12-17T12:00:11Z",
+    "updated": "2026-12-21T12:14:46Z",
+    "additionalIndexing": "24;34;04",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -41459,13 +41673,14 @@
       "formatted_id": "26.4950",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 228,
-      "fetched_at": "2026-12-20T19:21:43.620470+00:00"
+      "curia_rank": 229,
+      "fetched_at": "2026-12-21T17:57:06.998749+00:00"
     }
   },
   {
     "id": 20264949,
-    "updated": "2026-12-17T11:57:42Z",
+    "updated": "2026-12-21T12:11:58Z",
+    "additionalIndexing": "34;04;24",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -41620,13 +41835,14 @@
       "formatted_id": "26.4949",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 229,
-      "fetched_at": "2026-12-20T19:21:44.195162+00:00"
+      "curia_rank": 230,
+      "fetched_at": "2026-12-21T17:57:07.769594+00:00"
     }
   },
   {
     "id": 20264948,
-    "updated": "2026-12-17T11:55:30Z",
+    "updated": "2026-12-21T12:08:12Z",
+    "additionalIndexing": "2841;15",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -41751,13 +41967,14 @@
       "formatted_id": "26.4948",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 230,
-      "fetched_at": "2026-12-20T19:21:44.676658+00:00"
+      "curia_rank": 231,
+      "fetched_at": "2026-12-21T17:57:08.403900+00:00"
     }
   },
   {
     "id": 20264947,
-    "updated": "2026-12-17T13:12:34Z",
+    "updated": "2026-12-21T08:57:35Z",
+    "additionalIndexing": "2846;52;66;24",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -41946,13 +42163,14 @@
       "formatted_id": "26.4947",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 231,
-      "fetched_at": "2026-12-20T19:21:45.167697+00:00"
+      "curia_rank": 232,
+      "fetched_at": "2026-12-21T17:57:09.108903+00:00"
     }
   },
   {
     "id": 20264946,
-    "updated": "2026-12-17T12:10:06Z",
+    "updated": "2026-12-21T08:54:16Z",
+    "additionalIndexing": "55;52;24",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -42134,13 +42352,14 @@
       "formatted_id": "26.4946",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 232,
-      "fetched_at": "2026-12-20T19:21:45.667917+00:00"
+      "curia_rank": 233,
+      "fetched_at": "2026-12-21T17:57:09.764309+00:00"
     }
   },
   {
     "id": 20264945,
-    "updated": "2026-12-17T12:05:49Z",
+    "updated": "2026-12-21T08:52:18Z",
+    "additionalIndexing": "15;2846;34",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -42349,13 +42568,14 @@
       "formatted_id": "26.4945",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 233,
-      "fetched_at": "2026-12-20T19:21:46.146525+00:00"
+      "curia_rank": 234,
+      "fetched_at": "2026-12-21T17:57:10.471711+00:00"
     }
   },
   {
     "id": 20264944,
-    "updated": "2026-12-17T11:48:39Z",
+    "updated": "2026-12-21T08:34:23Z",
+    "additionalIndexing": "36;32",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -42474,13 +42694,14 @@
       "formatted_id": "26.4944",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 234,
-      "fetched_at": "2026-12-20T19:21:46.622599+00:00"
+      "curia_rank": 235,
+      "fetched_at": "2026-12-21T17:57:11.078369+00:00"
     }
   },
   {
     "id": 20264943,
-    "updated": "2026-12-17T11:45:46Z",
+    "updated": "2026-12-21T08:30:48Z",
+    "additionalIndexing": "52;55",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -42615,13 +42836,14 @@
       "formatted_id": "26.4943",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 235,
-      "fetched_at": "2026-12-20T19:21:47.149590+00:00"
+      "curia_rank": 236,
+      "fetched_at": "2026-12-21T17:57:11.742270+00:00"
     }
   },
   {
     "id": 20264942,
-    "updated": "2026-12-17T11:43:05Z",
+    "updated": "2026-12-21T08:28:21Z",
+    "additionalIndexing": "08;1236",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -42714,13 +42936,14 @@
       "formatted_id": "26.4942",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 236,
-      "fetched_at": "2026-12-20T19:21:47.647772+00:00"
+      "curia_rank": 237,
+      "fetched_at": "2026-12-21T17:57:12.466453+00:00"
     }
   },
   {
     "id": 20264941,
-    "updated": "2026-12-17T11:39:33Z",
+    "updated": "2026-12-21T08:21:13Z",
+    "additionalIndexing": "2811;34;04;24",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -42832,13 +43055,14 @@
       "formatted_id": "26.4941",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 237,
-      "fetched_at": "2026-12-20T19:21:48.157233+00:00"
+      "curia_rank": 238,
+      "fetched_at": "2026-12-21T17:57:13.151656+00:00"
     }
   },
   {
     "id": 20264940,
-    "updated": "2026-12-17T11:36:07Z",
+    "updated": "2026-12-21T08:18:29Z",
+    "additionalIndexing": "2811;04;24",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -42950,13 +43174,14 @@
       "formatted_id": "26.4940",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 238,
-      "fetched_at": "2026-12-20T19:21:48.629912+00:00"
+      "curia_rank": 239,
+      "fetched_at": "2026-12-21T17:57:13.737336+00:00"
     }
   },
   {
     "id": 20264939,
-    "updated": "2026-12-17T11:32:33Z",
+    "updated": "2026-12-21T08:16:21Z",
+    "additionalIndexing": "2811;09;12;08",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -43068,13 +43293,14 @@
       "formatted_id": "26.4939",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 239,
-      "fetched_at": "2026-12-20T19:21:49.116099+00:00"
+      "curia_rank": 240,
+      "fetched_at": "2026-12-21T17:57:14.370961+00:00"
     }
   },
   {
     "id": 20264938,
-    "updated": "2026-12-17T11:29:52Z",
+    "updated": "2026-12-21T08:14:04Z",
+    "additionalIndexing": "2811;12;10",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -43186,13 +43412,14 @@
       "formatted_id": "26.4938",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 240,
-      "fetched_at": "2026-12-20T19:21:49.795684+00:00"
+      "curia_rank": 241,
+      "fetched_at": "2026-12-21T17:57:15.050049+00:00"
     }
   },
   {
     "id": 20264937,
-    "updated": "2026-12-17T11:26:12Z",
+    "updated": "2026-12-21T08:11:06Z",
+    "additionalIndexing": "04;34;15;09",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -43414,13 +43641,14 @@
       "formatted_id": "26.4937",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 241,
-      "fetched_at": "2026-12-20T19:21:50.356548+00:00"
+      "curia_rank": 242,
+      "fetched_at": "2026-12-21T17:57:15.658880+00:00"
     }
   },
   {
     "id": 20264936,
-    "updated": "2026-12-17T10:55:19Z",
+    "updated": "2026-12-21T08:08:49Z",
+    "additionalIndexing": "04",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -43539,13 +43767,14 @@
       "formatted_id": "26.4936",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 242,
-      "fetched_at": "2026-12-20T19:21:50.874611+00:00"
+      "curia_rank": 243,
+      "fetched_at": "2026-12-21T17:57:16.251248+00:00"
     }
   },
   {
     "id": 20264935,
-    "updated": "2026-12-17T10:25:46Z",
+    "updated": "2026-12-21T08:05:15Z",
+    "additionalIndexing": "10;04;08",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -43677,13 +43906,14 @@
       "formatted_id": "26.4935",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 243,
-      "fetched_at": "2026-12-20T19:21:51.377953+00:00"
+      "curia_rank": 244,
+      "fetched_at": "2026-12-21T17:57:16.898480+00:00"
     }
   },
   {
     "id": 20264934,
-    "updated": "2026-12-17T10:22:27Z",
+    "updated": "2026-12-21T08:00:08Z",
+    "additionalIndexing": "04;34;2836;24",
     "affairType": {
       "abbreviation": "Po.",
       "id": 6,
@@ -43872,13 +44102,14 @@
       "formatted_id": "26.4934",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 244,
-      "fetched_at": "2026-12-20T19:21:51.862357+00:00"
+      "curia_rank": 245,
+      "fetched_at": "2026-12-21T17:57:17.661039+00:00"
     }
   },
   {
     "id": 20264933,
-    "updated": "2026-12-17T11:00:26Z",
+    "updated": "2026-12-21T07:55:22Z",
+    "additionalIndexing": "34;44",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -44163,13 +44394,14 @@
       "formatted_id": "26.4933",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 245,
-      "fetched_at": "2026-12-20T19:21:52.376330+00:00"
+      "curia_rank": 246,
+      "fetched_at": "2026-12-21T17:57:18.289757+00:00"
     }
   },
   {
     "id": 20264932,
-    "updated": "2026-12-17T09:49:56Z",
+    "updated": "2026-12-21T07:51:38Z",
+    "additionalIndexing": "48;2846",
     "affairType": {
       "abbreviation": "Ip.",
       "id": 8,
@@ -44342,13 +44574,14 @@
       "formatted_id": "26.4932",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 246,
-      "fetched_at": "2026-12-20T19:21:53.103475+00:00"
+      "curia_rank": 247,
+      "fetched_at": "2026-12-21T17:57:18.968930+00:00"
     }
   },
   {
     "id": 20264931,
-    "updated": "2026-12-17T11:13:13Z",
+    "updated": "2026-12-21T07:49:45Z",
+    "additionalIndexing": "32;28;34",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -44623,13 +44856,14 @@
       "formatted_id": "26.4931",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 247,
-      "fetched_at": "2026-12-20T19:21:53.649588+00:00"
+      "curia_rank": 248,
+      "fetched_at": "2026-12-21T17:57:19.550428+00:00"
     }
   },
   {
     "id": 20264930,
-    "updated": "2026-12-17T11:05:49Z",
+    "updated": "2026-12-21T07:48:08Z",
+    "additionalIndexing": "32;28;34",
     "affairType": {
       "abbreviation": "Mo.",
       "id": 5,
@@ -44904,8 +45138,8 @@
       "formatted_id": "26.4930",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 248,
-      "fetched_at": "2026-12-20T19:21:54.169930+00:00"
+      "curia_rank": 249,
+      "fetched_at": "2026-12-21T17:57:20.290614+00:00"
     }
   },
   {
@@ -45128,8 +45362,8 @@
       "formatted_id": "26.4929",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 249,
-      "fetched_at": "2026-12-20T19:21:54.690186+00:00"
+      "curia_rank": 250,
+      "fetched_at": "2026-12-21T17:57:20.870195+00:00"
     }
   },
   {
@@ -45240,8 +45474,8 @@
       "formatted_id": "26.4928",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 250,
-      "fetched_at": "2026-12-20T19:21:55.181804+00:00"
+      "curia_rank": 251,
+      "fetched_at": "2026-12-21T17:57:21.452299+00:00"
     }
   },
   {
@@ -45366,8 +45600,8 @@
       "formatted_id": "26.4927",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 251,
-      "fetched_at": "2026-12-20T19:21:55.953370+00:00"
+      "curia_rank": 252,
+      "fetched_at": "2026-12-21T17:57:22.050806+00:00"
     }
   },
   {
@@ -45478,8 +45712,8 @@
       "formatted_id": "26.4926",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 252,
-      "fetched_at": "2026-12-20T19:21:56.428071+00:00"
+      "curia_rank": 253,
+      "fetched_at": "2026-12-21T17:57:22.648075+00:00"
     }
   },
   {
@@ -45740,8 +45974,8 @@
       "formatted_id": "26.4925",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 253,
-      "fetched_at": "2026-12-20T19:21:56.920725+00:00"
+      "curia_rank": 254,
+      "fetched_at": "2026-12-21T17:57:23.249364+00:00"
     }
   },
   {
@@ -45852,8 +46086,8 @@
       "formatted_id": "26.4924",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 254,
-      "fetched_at": "2026-12-20T19:21:57.653593+00:00"
+      "curia_rank": 255,
+      "fetched_at": "2026-12-21T17:57:23.858840+00:00"
     }
   },
   {
@@ -46044,8 +46278,8 @@
       "formatted_id": "26.4923",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 255,
-      "fetched_at": "2026-12-20T19:21:58.148711+00:00"
+      "curia_rank": 256,
+      "fetched_at": "2026-12-21T17:57:24.451257+00:00"
     }
   },
   {
@@ -46243,8 +46477,8 @@
       "formatted_id": "26.4922",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 256,
-      "fetched_at": "2026-12-20T19:21:58.728809+00:00"
+      "curia_rank": 257,
+      "fetched_at": "2026-12-21T17:57:25.115311+00:00"
     }
   },
   {
@@ -46362,8 +46596,8 @@
       "formatted_id": "26.4921",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 257,
-      "fetched_at": "2026-12-20T19:21:59.246411+00:00"
+      "curia_rank": 258,
+      "fetched_at": "2026-12-21T17:57:25.765037+00:00"
     }
   },
   {
@@ -46604,8 +46838,8 @@
       "formatted_id": "26.4920",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 258,
-      "fetched_at": "2026-12-20T19:21:59.752283+00:00"
+      "curia_rank": 259,
+      "fetched_at": "2026-12-21T17:57:26.359825+00:00"
     }
   },
   {
@@ -46786,8 +47020,8 @@
       "formatted_id": "26.4919",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 259,
-      "fetched_at": "2026-12-20T19:22:00.254199+00:00"
+      "curia_rank": 260,
+      "fetched_at": "2026-12-21T17:57:27.070650+00:00"
     }
   },
   {
@@ -47082,8 +47316,8 @@
       "formatted_id": "26.4918",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 260,
-      "fetched_at": "2026-12-20T19:22:00.766424+00:00"
+      "curia_rank": 261,
+      "fetched_at": "2026-12-21T17:57:27.746564+00:00"
     }
   },
   {
@@ -47194,8 +47428,8 @@
       "formatted_id": "26.4917",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 261,
-      "fetched_at": "2026-12-20T19:22:01.328158+00:00"
+      "curia_rank": 262,
+      "fetched_at": "2026-12-21T17:57:28.406924+00:00"
     }
   },
   {
@@ -47390,8 +47624,8 @@
       "formatted_id": "26.4916",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 262,
-      "fetched_at": "2026-12-20T19:22:01.845942+00:00"
+      "curia_rank": 263,
+      "fetched_at": "2026-12-21T17:57:29.042494+00:00"
     }
   },
   {
@@ -47674,8 +47908,8 @@
       "formatted_id": "26.4915",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 263,
-      "fetched_at": "2026-12-20T19:22:02.354296+00:00"
+      "curia_rank": 264,
+      "fetched_at": "2026-12-21T17:57:29.673603+00:00"
     }
   },
   {
@@ -47919,8 +48153,8 @@
       "formatted_id": "26.4914",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 264,
-      "fetched_at": "2026-12-20T19:22:02.852485+00:00"
+      "curia_rank": 265,
+      "fetched_at": "2026-12-21T17:57:30.604123+00:00"
     }
   },
   {
@@ -48045,8 +48279,8 @@
       "formatted_id": "26.4913",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 265,
-      "fetched_at": "2026-12-20T19:22:03.562843+00:00"
+      "curia_rank": 266,
+      "fetched_at": "2026-12-21T17:57:31.176832+00:00"
     }
   },
   {
@@ -48157,8 +48391,8 @@
       "formatted_id": "26.4912",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 266,
-      "fetched_at": "2026-12-20T19:22:04.032079+00:00"
+      "curia_rank": 267,
+      "fetched_at": "2026-12-21T17:57:31.923462+00:00"
     }
   },
   {
@@ -48283,8 +48517,8 @@
       "formatted_id": "26.4911",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 267,
-      "fetched_at": "2026-12-20T19:22:04.787814+00:00"
+      "curia_rank": 268,
+      "fetched_at": "2026-12-21T17:57:32.604739+00:00"
     }
   },
   {
@@ -48405,8 +48639,8 @@
       "formatted_id": "26.4910",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 268,
-      "fetched_at": "2026-12-20T19:22:05.288223+00:00"
+      "curia_rank": 269,
+      "fetched_at": "2026-12-21T17:57:33.216221+00:00"
     }
   },
   {
@@ -48527,8 +48761,8 @@
       "formatted_id": "26.4909",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 269,
-      "fetched_at": "2026-12-20T19:22:05.855322+00:00"
+      "curia_rank": 270,
+      "fetched_at": "2026-12-21T17:57:33.813176+00:00"
     }
   },
   {
@@ -48646,8 +48880,8 @@
       "formatted_id": "26.1079",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 270,
-      "fetched_at": "2026-12-20T19:22:06.397747+00:00"
+      "curia_rank": 271,
+      "fetched_at": "2026-12-21T17:57:34.464950+00:00"
     }
   },
   {
@@ -48765,8 +48999,8 @@
       "formatted_id": "26.1078",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 271,
-      "fetched_at": "2026-12-20T19:22:06.870734+00:00"
+      "curia_rank": 272,
+      "fetched_at": "2026-12-21T17:57:35.080774+00:00"
     }
   },
   {
@@ -48886,8 +49120,8 @@
       "formatted_id": "26.480",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 272,
-      "fetched_at": "2026-12-20T19:22:07.418799+00:00"
+      "curia_rank": 273,
+      "fetched_at": "2026-12-21T17:57:35.759147+00:00"
     }
   },
   {
@@ -49259,8 +49493,8 @@
       "formatted_id": "26.479",
       "type_id": "4",
       "type_name": "Parlamentarische Initiative",
-      "curia_rank": 273,
-      "fetched_at": "2026-12-20T19:22:07.969207+00:00"
+      "curia_rank": 274,
+      "fetched_at": "2026-12-21T17:57:36.467604+00:00"
     }
   },
   {
@@ -49483,8 +49717,8 @@
       "formatted_id": "26.4908",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 274,
-      "fetched_at": "2026-12-20T19:22:08.497870+00:00"
+      "curia_rank": 275,
+      "fetched_at": "2026-12-21T17:57:37.138397+00:00"
     }
   },
   {
@@ -49595,8 +49829,8 @@
       "formatted_id": "26.4907",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 275,
-      "fetched_at": "2026-12-20T19:22:08.972970+00:00"
+      "curia_rank": 276,
+      "fetched_at": "2026-12-21T17:57:37.854882+00:00"
     }
   },
   {
@@ -49871,8 +50105,8 @@
       "formatted_id": "26.4906",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 276,
-      "fetched_at": "2026-12-20T19:22:09.455807+00:00"
+      "curia_rank": 277,
+      "fetched_at": "2026-12-21T17:57:38.538342+00:00"
     }
   },
   {
@@ -49993,8 +50227,8 @@
       "formatted_id": "26.4905",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 277,
-      "fetched_at": "2026-12-20T19:22:09.943559+00:00"
+      "curia_rank": 278,
+      "fetched_at": "2026-12-21T17:57:39.217738+00:00"
     }
   },
   {
@@ -50155,8 +50389,8 @@
       "formatted_id": "26.4904",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 278,
-      "fetched_at": "2026-12-20T19:22:10.516420+00:00"
+      "curia_rank": 279,
+      "fetched_at": "2026-12-21T17:57:39.841696+00:00"
     }
   },
   {
@@ -50309,8 +50543,8 @@
       "formatted_id": "26.4903",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 279,
-      "fetched_at": "2026-12-20T19:22:11.023996+00:00"
+      "curia_rank": 280,
+      "fetched_at": "2026-12-21T17:57:40.503394+00:00"
     }
   },
   {
@@ -50435,8 +50669,8 @@
       "formatted_id": "26.4902",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 280,
-      "fetched_at": "2026-12-20T19:22:11.536205+00:00"
+      "curia_rank": 281,
+      "fetched_at": "2026-12-21T17:57:41.118041+00:00"
     }
   },
   {
@@ -50561,8 +50795,8 @@
       "formatted_id": "26.4901",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 281,
-      "fetched_at": "2026-12-20T19:22:12.022238+00:00"
+      "curia_rank": 282,
+      "fetched_at": "2026-12-21T17:57:41.902396+00:00"
     }
   },
   {
@@ -50841,8 +51075,8 @@
       "formatted_id": "26.4900",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 282,
-      "fetched_at": "2026-12-20T19:22:12.540493+00:00"
+      "curia_rank": 283,
+      "fetched_at": "2026-12-21T17:57:42.810030+00:00"
     }
   },
   {
@@ -51041,8 +51275,8 @@
       "formatted_id": "26.4899",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 283,
-      "fetched_at": "2026-12-20T19:22:13.015150+00:00"
+      "curia_rank": 284,
+      "fetched_at": "2026-12-21T17:57:43.530835+00:00"
     }
   },
   {
@@ -51148,8 +51382,8 @@
       "formatted_id": "26.4898",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 284,
-      "fetched_at": "2026-12-20T19:22:13.515275+00:00"
+      "curia_rank": 285,
+      "fetched_at": "2026-12-21T17:57:44.214235+00:00"
     }
   },
   {
@@ -51248,8 +51482,8 @@
       "formatted_id": "26.4897",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 285,
-      "fetched_at": "2026-12-20T19:22:14.018948+00:00"
+      "curia_rank": 286,
+      "fetched_at": "2026-12-21T17:57:44.848422+00:00"
     }
   },
   {
@@ -51368,8 +51602,8 @@
       "formatted_id": "26.4896",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 286,
-      "fetched_at": "2026-12-20T19:22:14.488569+00:00"
+      "curia_rank": 287,
+      "fetched_at": "2026-12-21T17:57:45.507498+00:00"
     }
   },
   {
@@ -51482,8 +51716,8 @@
       "formatted_id": "26.4895",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 287,
-      "fetched_at": "2026-12-20T19:22:14.987105+00:00"
+      "curia_rank": 288,
+      "fetched_at": "2026-12-21T17:57:46.214838+00:00"
     }
   },
   {
@@ -51594,8 +51828,8 @@
       "formatted_id": "26.4894",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 288,
-      "fetched_at": "2026-12-20T19:22:15.561762+00:00"
+      "curia_rank": 289,
+      "fetched_at": "2026-12-21T17:57:46.876843+00:00"
     }
   },
   {
@@ -51716,8 +51950,8 @@
       "formatted_id": "26.4893",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 289,
-      "fetched_at": "2026-12-20T19:22:16.197507+00:00"
+      "curia_rank": 290,
+      "fetched_at": "2026-12-21T17:57:47.544626+00:00"
     }
   },
   {
@@ -51860,8 +52094,8 @@
       "formatted_id": "26.4892",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 290,
-      "fetched_at": "2026-12-20T19:22:16.698542+00:00"
+      "curia_rank": 291,
+      "fetched_at": "2026-12-21T17:57:48.213718+00:00"
     }
   },
   {
@@ -51972,8 +52206,8 @@
       "formatted_id": "26.4891",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 291,
-      "fetched_at": "2026-12-20T19:22:17.195476+00:00"
+      "curia_rank": 292,
+      "fetched_at": "2026-12-21T17:57:48.965131+00:00"
     }
   },
   {
@@ -52294,8 +52528,8 @@
       "formatted_id": "26.4890",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 292,
-      "fetched_at": "2026-12-20T19:22:17.710042+00:00"
+      "curia_rank": 293,
+      "fetched_at": "2026-12-21T17:57:49.676860+00:00"
     }
   },
   {
@@ -52406,8 +52640,8 @@
       "formatted_id": "26.4889",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 293,
-      "fetched_at": "2026-12-20T19:22:18.185297+00:00"
+      "curia_rank": 294,
+      "fetched_at": "2026-12-21T17:57:50.323010+00:00"
     }
   },
   {
@@ -52525,8 +52759,8 @@
       "formatted_id": "26.4888",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 294,
-      "fetched_at": "2026-12-20T19:22:18.666041+00:00"
+      "curia_rank": 295,
+      "fetched_at": "2026-12-21T17:57:51.092234+00:00"
     }
   },
   {
@@ -52651,8 +52885,8 @@
       "formatted_id": "26.4887",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 295,
-      "fetched_at": "2026-12-20T19:22:19.167906+00:00"
+      "curia_rank": 296,
+      "fetched_at": "2026-12-21T17:57:51.720895+00:00"
     }
   },
   {
@@ -52777,8 +53011,8 @@
       "formatted_id": "26.4886",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 296,
-      "fetched_at": "2026-12-20T19:22:19.679074+00:00"
+      "curia_rank": 297,
+      "fetched_at": "2026-12-21T17:57:52.299821+00:00"
     }
   },
   {
@@ -52903,8 +53137,8 @@
       "formatted_id": "26.4885",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 297,
-      "fetched_at": "2026-12-20T19:22:20.158639+00:00"
+      "curia_rank": 298,
+      "fetched_at": "2026-12-21T17:57:52.991622+00:00"
     }
   },
   {
@@ -53029,8 +53263,8 @@
       "formatted_id": "26.4884",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 298,
-      "fetched_at": "2026-12-20T19:22:20.641718+00:00"
+      "curia_rank": 299,
+      "fetched_at": "2026-12-21T17:57:53.690669+00:00"
     }
   },
   {
@@ -53271,8 +53505,8 @@
       "formatted_id": "26.4883",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 299,
-      "fetched_at": "2026-12-20T19:22:21.126768+00:00"
+      "curia_rank": 300,
+      "fetched_at": "2026-12-21T17:57:54.283705+00:00"
     }
   },
   {
@@ -53385,8 +53619,8 @@
       "formatted_id": "26.4882",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 300,
-      "fetched_at": "2026-12-20T19:22:21.648816+00:00"
+      "curia_rank": 301,
+      "fetched_at": "2026-12-21T17:57:54.867595+00:00"
     }
   },
   {
@@ -53541,8 +53775,8 @@
       "formatted_id": "26.4881",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 301,
-      "fetched_at": "2026-12-20T19:22:22.150725+00:00"
+      "curia_rank": 302,
+      "fetched_at": "2026-12-21T17:57:55.494647+00:00"
     }
   },
   {
@@ -53655,8 +53889,8 @@
       "formatted_id": "26.4880",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 302,
-      "fetched_at": "2026-12-20T19:22:22.643029+00:00"
+      "curia_rank": 303,
+      "fetched_at": "2026-12-21T17:57:56.081528+00:00"
     }
   },
   {
@@ -53897,8 +54131,8 @@
       "formatted_id": "26.4879",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 303,
-      "fetched_at": "2026-12-20T19:22:23.136296+00:00"
+      "curia_rank": 304,
+      "fetched_at": "2026-12-21T17:57:56.723537+00:00"
     }
   },
   {
@@ -54039,8 +54273,8 @@
       "formatted_id": "26.4878",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 304,
-      "fetched_at": "2026-12-20T19:22:23.620526+00:00"
+      "curia_rank": 305,
+      "fetched_at": "2026-12-21T17:57:57.359594+00:00"
     }
   },
   {
@@ -54151,8 +54385,8 @@
       "formatted_id": "26.4877",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 305,
-      "fetched_at": "2026-12-20T19:22:24.115910+00:00"
+      "curia_rank": 306,
+      "fetched_at": "2026-12-21T17:57:58.979409+00:00"
     }
   },
   {
@@ -54277,8 +54511,8 @@
       "formatted_id": "26.4876",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 306,
-      "fetched_at": "2026-12-20T19:22:24.595036+00:00"
+      "curia_rank": 307,
+      "fetched_at": "2026-12-21T17:57:59.572678+00:00"
     }
   },
   {
@@ -54389,8 +54623,8 @@
       "formatted_id": "26.4875",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 307,
-      "fetched_at": "2026-12-20T19:22:25.093802+00:00"
+      "curia_rank": 308,
+      "fetched_at": "2026-12-21T17:58:00.143076+00:00"
     }
   },
   {
@@ -54501,8 +54735,8 @@
       "formatted_id": "26.4874",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 308,
-      "fetched_at": "2026-12-20T19:22:25.597406+00:00"
+      "curia_rank": 309,
+      "fetched_at": "2026-12-21T17:58:00.733604+00:00"
     }
   },
   {
@@ -54613,8 +54847,8 @@
       "formatted_id": "26.4873",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 309,
-      "fetched_at": "2026-12-20T19:22:26.079239+00:00"
+      "curia_rank": 310,
+      "fetched_at": "2026-12-21T17:58:01.346180+00:00"
     }
   },
   {
@@ -54853,8 +55087,8 @@
       "formatted_id": "26.4872",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 310,
-      "fetched_at": "2026-12-20T19:22:26.627732+00:00"
+      "curia_rank": 311,
+      "fetched_at": "2026-12-21T17:58:02.005810+00:00"
     }
   },
   {
@@ -54960,8 +55194,8 @@
       "formatted_id": "26.4871",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 311,
-      "fetched_at": "2026-12-20T19:22:27.140865+00:00"
+      "curia_rank": 312,
+      "fetched_at": "2026-12-21T17:58:02.600171+00:00"
     }
   },
   {
@@ -55072,8 +55306,8 @@
       "formatted_id": "26.4870",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 312,
-      "fetched_at": "2026-12-20T19:22:27.622085+00:00"
+      "curia_rank": 313,
+      "fetched_at": "2026-12-21T17:58:03.188963+00:00"
     }
   },
   {
@@ -55198,8 +55432,8 @@
       "formatted_id": "26.4869",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 313,
-      "fetched_at": "2026-12-20T19:22:28.134608+00:00"
+      "curia_rank": 314,
+      "fetched_at": "2026-12-21T17:58:03.774174+00:00"
     }
   },
   {
@@ -55324,8 +55558,8 @@
       "formatted_id": "26.4868",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 314,
-      "fetched_at": "2026-12-20T19:22:28.615769+00:00"
+      "curia_rank": 315,
+      "fetched_at": "2026-12-21T17:58:04.349387+00:00"
     }
   },
   {
@@ -55446,8 +55680,8 @@
       "formatted_id": "26.4867",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 315,
-      "fetched_at": "2026-12-20T19:22:29.108860+00:00"
+      "curia_rank": 316,
+      "fetched_at": "2026-12-21T17:58:04.999871+00:00"
     }
   },
   {
@@ -55568,13 +55802,13 @@
       "formatted_id": "26.4866",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 316,
-      "fetched_at": "2026-12-20T19:22:29.594655+00:00"
+      "curia_rank": 317,
+      "fetched_at": "2026-12-21T17:58:05.605691+00:00"
     }
   },
   {
     "id": 20264865,
-    "updated": "2026-12-17T09:34:37Z",
+    "updated": "2026-12-21T14:26:37Z",
     "additionalIndexing": "55;24",
     "affairType": {
       "abbreviation": "Ip.",
@@ -55694,8 +55928,8 @@
       "formatted_id": "26.4865",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 317,
-      "fetched_at": "2026-12-20T19:22:30.078288+00:00"
+      "curia_rank": 318,
+      "fetched_at": "2026-12-21T17:58:06.219298+00:00"
     }
   },
   {
@@ -55946,8 +56180,8 @@
       "formatted_id": "26.4864",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 318,
-      "fetched_at": "2026-12-20T19:22:30.559413+00:00"
+      "curia_rank": 319,
+      "fetched_at": "2026-12-21T17:58:06.848388+00:00"
     }
   },
   {
@@ -56138,8 +56372,8 @@
       "formatted_id": "26.4863",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 319,
-      "fetched_at": "2026-12-20T19:22:31.047315+00:00"
+      "curia_rank": 320,
+      "fetched_at": "2026-12-21T17:58:07.477986+00:00"
     }
   },
   {
@@ -56340,8 +56574,8 @@
       "formatted_id": "26.4862",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 320,
-      "fetched_at": "2026-12-20T19:22:31.535153+00:00"
+      "curia_rank": 321,
+      "fetched_at": "2026-12-21T17:58:08.098391+00:00"
     }
   },
   {
@@ -56492,8 +56726,8 @@
       "formatted_id": "26.4861",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 321,
-      "fetched_at": "2026-12-20T19:22:32.018218+00:00"
+      "curia_rank": 322,
+      "fetched_at": "2026-12-21T17:58:08.731996+00:00"
     }
   },
   {
@@ -56611,8 +56845,8 @@
       "formatted_id": "26.4860",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 322,
-      "fetched_at": "2026-12-20T19:22:32.539314+00:00"
+      "curia_rank": 323,
+      "fetched_at": "2026-12-21T17:58:09.359046+00:00"
     }
   },
   {
@@ -56873,8 +57107,8 @@
       "formatted_id": "26.4859",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 323,
-      "fetched_at": "2026-12-20T19:22:33.023083+00:00"
+      "curia_rank": 324,
+      "fetched_at": "2026-12-21T17:58:09.987698+00:00"
     }
   },
   {
@@ -56985,8 +57219,8 @@
       "formatted_id": "26.4858",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 324,
-      "fetched_at": "2026-12-20T19:22:33.502544+00:00"
+      "curia_rank": 325,
+      "fetched_at": "2026-12-21T17:58:10.571004+00:00"
     }
   },
   {
@@ -57105,8 +57339,8 @@
       "formatted_id": "26.4857",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 325,
-      "fetched_at": "2026-12-20T19:22:34.016334+00:00"
+      "curia_rank": 326,
+      "fetched_at": "2026-12-21T17:58:11.162065+00:00"
     }
   },
   {
@@ -57243,8 +57477,8 @@
       "formatted_id": "26.4856",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 326,
-      "fetched_at": "2026-12-20T19:22:34.498707+00:00"
+      "curia_rank": 327,
+      "fetched_at": "2026-12-21T17:58:11.831329+00:00"
     }
   },
   {
@@ -57381,8 +57615,8 @@
       "formatted_id": "26.4855",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 327,
-      "fetched_at": "2026-12-20T19:22:34.986697+00:00"
+      "curia_rank": 328,
+      "fetched_at": "2026-12-21T17:58:12.414929+00:00"
     }
   },
   {
@@ -57519,8 +57753,8 @@
       "formatted_id": "26.4854",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 328,
-      "fetched_at": "2026-12-20T19:22:35.508395+00:00"
+      "curia_rank": 329,
+      "fetched_at": "2026-12-21T17:58:13.008306+00:00"
     }
   },
   {
@@ -57657,8 +57891,8 @@
       "formatted_id": "26.4853",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 329,
-      "fetched_at": "2026-12-20T19:22:35.989176+00:00"
+      "curia_rank": 330,
+      "fetched_at": "2026-12-21T17:58:13.710950+00:00"
     }
   },
   {
@@ -57795,8 +58029,8 @@
       "formatted_id": "26.4852",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 330,
-      "fetched_at": "2026-12-20T19:22:36.613472+00:00"
+      "curia_rank": 331,
+      "fetched_at": "2026-12-21T17:58:14.553049+00:00"
     }
   },
   {
@@ -57933,8 +58167,8 @@
       "formatted_id": "26.4851",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 331,
-      "fetched_at": "2026-12-20T19:22:37.138080+00:00"
+      "curia_rank": 332,
+      "fetched_at": "2026-12-21T17:58:15.184861+00:00"
     }
   },
   {
@@ -58100,8 +58334,8 @@
       "formatted_id": "26.4850",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 332,
-      "fetched_at": "2026-12-20T19:22:37.680587+00:00"
+      "curia_rank": 333,
+      "fetched_at": "2026-12-21T17:58:15.837022+00:00"
     }
   },
   {
@@ -58214,8 +58448,8 @@
       "formatted_id": "26.4849",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 333,
-      "fetched_at": "2026-12-20T19:22:38.151526+00:00"
+      "curia_rank": 334,
+      "fetched_at": "2026-12-21T17:58:16.437661+00:00"
     }
   },
   {
@@ -58470,8 +58704,8 @@
       "formatted_id": "26.4848",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 334,
-      "fetched_at": "2026-12-20T19:22:38.701413+00:00"
+      "curia_rank": 335,
+      "fetched_at": "2026-12-21T17:58:17.031429+00:00"
     }
   },
   {
@@ -58736,8 +58970,8 @@
       "formatted_id": "26.4847",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 335,
-      "fetched_at": "2026-12-20T19:22:39.191693+00:00"
+      "curia_rank": 336,
+      "fetched_at": "2026-12-21T17:58:17.642177+00:00"
     }
   },
   {
@@ -58848,8 +59082,8 @@
       "formatted_id": "26.4846",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 336,
-      "fetched_at": "2026-12-20T19:22:39.683639+00:00"
+      "curia_rank": 337,
+      "fetched_at": "2026-12-21T17:58:18.243356+00:00"
     }
   },
   {
@@ -58971,8 +59205,8 @@
       "formatted_id": "26.2099",
       "type_id": "10",
       "type_name": "Petition",
-      "curia_rank": 337,
-      "fetched_at": "2026-12-20T19:22:40.163666+00:00"
+      "curia_rank": 338,
+      "fetched_at": "2026-12-21T17:58:18.833177+00:00"
     }
   },
   {
@@ -59082,8 +59316,8 @@
       "formatted_id": "26.1077",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 338,
-      "fetched_at": "2026-12-20T19:22:40.652620+00:00"
+      "curia_rank": 339,
+      "fetched_at": "2026-12-21T17:58:19.418542+00:00"
     }
   },
   {
@@ -59201,13 +59435,13 @@
       "formatted_id": "26.1076",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 339,
-      "fetched_at": "2026-12-20T19:22:41.145951+00:00"
+      "curia_rank": 340,
+      "fetched_at": "2026-12-21T17:58:20.023485+00:00"
     }
   },
   {
     "id": 20264845,
-    "updated": "2026-12-16T14:01:34Z",
+    "updated": "2026-12-21T16:07:32Z",
     "additionalIndexing": "1231;09;1216",
     "affairType": {
       "abbreviation": "Ip.",
@@ -59252,7 +59486,14 @@
         "links": [],
         "preConsultations": [],
         "references": [],
-        "relatedDepartments": [],
+        "relatedDepartments": [
+          {
+            "abbreviation": "AB-BA",
+            "id": 12,
+            "name": "Aufsichtsbehörde über die Bundesanwaltschaft",
+            "leading": true
+          }
+        ],
         "states": [
           {
             "date": "/Date(1797289200000+0100)/",
@@ -59327,8 +59568,8 @@
       "formatted_id": "26.4845",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 344,
-      "fetched_at": "2026-12-20T19:22:43.499291+00:00"
+      "curia_rank": 345,
+      "fetched_at": "2026-12-21T17:58:22.947205+00:00"
     }
   },
   {
@@ -59446,8 +59687,8 @@
       "formatted_id": "26.4844",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 345,
-      "fetched_at": "2026-12-20T19:22:44.015501+00:00"
+      "curia_rank": 346,
+      "fetched_at": "2026-12-21T17:58:23.545454+00:00"
     }
   },
   {
@@ -59563,8 +59804,8 @@
       "formatted_id": "26.4843",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 346,
-      "fetched_at": "2026-12-20T19:22:44.580473+00:00"
+      "curia_rank": 347,
+      "fetched_at": "2026-12-21T17:58:24.232085+00:00"
     }
   },
   {
@@ -59689,8 +59930,8 @@
       "formatted_id": "26.4842",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 347,
-      "fetched_at": "2026-12-20T19:22:45.056996+00:00"
+      "curia_rank": 348,
+      "fetched_at": "2026-12-21T17:58:24.869725+00:00"
     }
   },
   {
@@ -59843,8 +60084,8 @@
       "formatted_id": "26.4841",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 348,
-      "fetched_at": "2026-12-20T19:22:45.532795+00:00"
+      "curia_rank": 349,
+      "fetched_at": "2026-12-21T17:58:25.490795+00:00"
     }
   },
   {
@@ -60129,8 +60370,8 @@
       "formatted_id": "26.4840",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 349,
-      "fetched_at": "2026-12-20T19:22:46.020361+00:00"
+      "curia_rank": 350,
+      "fetched_at": "2026-12-21T17:58:26.085320+00:00"
     }
   },
   {
@@ -60241,8 +60482,8 @@
       "formatted_id": "26.4839",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 350,
-      "fetched_at": "2026-12-20T19:22:46.498490+00:00"
+      "curia_rank": 351,
+      "fetched_at": "2026-12-21T17:58:26.720725+00:00"
     }
   },
   {
@@ -60348,13 +60589,13 @@
       "formatted_id": "26.4838",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 351,
-      "fetched_at": "2026-12-20T19:22:46.981845+00:00"
+      "curia_rank": 352,
+      "fetched_at": "2026-12-21T17:58:27.313618+00:00"
     }
   },
   {
     "id": 20264837,
-    "updated": "2026-12-16T13:49:47Z",
+    "updated": "2026-12-21T11:18:23Z",
     "additionalIndexing": "1211;2446",
     "affairType": {
       "abbreviation": "Ip.",
@@ -60448,8 +60689,8 @@
       "formatted_id": "26.4837",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 352,
-      "fetched_at": "2026-12-20T19:22:47.487598+00:00"
+      "curia_rank": 353,
+      "fetched_at": "2026-12-21T17:58:27.939248+00:00"
     }
   },
   {
@@ -60652,8 +60893,8 @@
       "formatted_id": "26.4836",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 353,
-      "fetched_at": "2026-12-20T19:22:47.961725+00:00"
+      "curia_rank": 354,
+      "fetched_at": "2026-12-21T17:58:28.567236+00:00"
     }
   },
   {
@@ -60854,8 +61095,8 @@
       "formatted_id": "26.4835",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 354,
-      "fetched_at": "2026-12-20T19:22:48.463241+00:00"
+      "curia_rank": 355,
+      "fetched_at": "2026-12-21T17:58:29.232127+00:00"
     }
   },
   {
@@ -60980,8 +61221,8 @@
       "formatted_id": "26.4834",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 355,
-      "fetched_at": "2026-12-20T19:22:48.987850+00:00"
+      "curia_rank": 356,
+      "fetched_at": "2026-12-21T17:58:29.845248+00:00"
     }
   },
   {
@@ -61472,8 +61713,8 @@
       "formatted_id": "26.4833",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 356,
-      "fetched_at": "2026-12-20T19:22:49.475449+00:00"
+      "curia_rank": 357,
+      "fetched_at": "2026-12-21T17:58:30.440122+00:00"
     }
   },
   {
@@ -61688,8 +61929,8 @@
       "formatted_id": "26.4832",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 357,
-      "fetched_at": "2026-12-20T19:22:49.961182+00:00"
+      "curia_rank": 358,
+      "fetched_at": "2026-12-21T17:58:31.031460+00:00"
     }
   },
   {
@@ -61800,8 +62041,8 @@
       "formatted_id": "26.4831",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 358,
-      "fetched_at": "2026-12-20T19:22:50.452603+00:00"
+      "curia_rank": 359,
+      "fetched_at": "2026-12-21T17:58:31.648252+00:00"
     }
   },
   {
@@ -61919,13 +62160,13 @@
       "formatted_id": "26.1075",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 359,
-      "fetched_at": "2026-12-20T19:22:50.925291+00:00"
+      "curia_rank": 360,
+      "fetched_at": "2026-12-21T17:58:32.252249+00:00"
     }
   },
   {
     "id": 20264830,
-    "updated": "2026-12-15T09:38:35Z",
+    "updated": "2026-12-21T14:26:58Z",
     "additionalIndexing": "55;52",
     "affairType": {
       "abbreviation": "Po.",
@@ -62191,8 +62432,8 @@
       "formatted_id": "26.4830",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 360,
-      "fetched_at": "2026-12-20T19:22:51.401821+00:00"
+      "curia_rank": 361,
+      "fetched_at": "2026-12-21T17:58:32.844856+00:00"
     }
   },
   {
@@ -62320,8 +62561,8 @@
       "formatted_id": "26.4829",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 361,
-      "fetched_at": "2026-12-20T19:22:51.874341+00:00"
+      "curia_rank": 362,
+      "fetched_at": "2026-12-21T17:58:33.487767+00:00"
     }
   },
   {
@@ -62432,13 +62673,13 @@
       "formatted_id": "26.4828",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 362,
-      "fetched_at": "2026-12-20T19:22:52.359438+00:00"
+      "curia_rank": 363,
+      "fetched_at": "2026-12-21T17:58:34.126101+00:00"
     }
   },
   {
     "id": 20264827,
-    "updated": "2026-12-18T16:03:13Z",
+    "updated": "2026-12-21T11:18:44Z",
     "additionalIndexing": "28;1216",
     "affairType": {
       "abbreviation": "Ip.",
@@ -62558,13 +62799,13 @@
       "formatted_id": "26.4827",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 363,
-      "fetched_at": "2026-12-20T19:22:52.850558+00:00"
+      "curia_rank": 364,
+      "fetched_at": "2026-12-21T17:58:34.810872+00:00"
     }
   },
   {
     "id": 20264826,
-    "updated": "2026-12-15T09:36:00Z",
+    "updated": "2026-12-21T11:19:04Z",
     "additionalIndexing": "2811;32",
     "affairType": {
       "abbreviation": "Ip.",
@@ -62790,8 +63031,8 @@
       "formatted_id": "26.4826",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 364,
-      "fetched_at": "2026-12-20T19:22:53.395063+00:00"
+      "curia_rank": 365,
+      "fetched_at": "2026-12-21T17:58:35.453759+00:00"
     }
   },
   {
@@ -62902,8 +63143,8 @@
       "formatted_id": "26.4825",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 365,
-      "fetched_at": "2026-12-20T19:22:53.946118+00:00"
+      "curia_rank": 366,
+      "fetched_at": "2026-12-21T17:58:36.030273+00:00"
     }
   },
   {
@@ -63014,8 +63255,8 @@
       "formatted_id": "26.4824",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 366,
-      "fetched_at": "2026-12-20T19:22:54.460002+00:00"
+      "curia_rank": 367,
+      "fetched_at": "2026-12-21T17:58:36.650107+00:00"
     }
   },
   {
@@ -63126,8 +63367,8 @@
       "formatted_id": "26.4823",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 367,
-      "fetched_at": "2026-12-20T19:22:55.026085+00:00"
+      "curia_rank": 368,
+      "fetched_at": "2026-12-21T17:58:37.251228+00:00"
     }
   },
   {
@@ -63238,8 +63479,8 @@
       "formatted_id": "26.4822",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 368,
-      "fetched_at": "2026-12-20T19:22:55.544325+00:00"
+      "curia_rank": 369,
+      "fetched_at": "2026-12-21T17:58:37.831538+00:00"
     }
   },
   {
@@ -63350,8 +63591,8 @@
       "formatted_id": "26.4821",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 369,
-      "fetched_at": "2026-12-20T19:22:56.103752+00:00"
+      "curia_rank": 370,
+      "fetched_at": "2026-12-21T17:58:38.400888+00:00"
     }
   },
   {
@@ -63476,8 +63717,8 @@
       "formatted_id": "26.4820",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 370,
-      "fetched_at": "2026-12-20T19:22:56.575157+00:00"
+      "curia_rank": 371,
+      "fetched_at": "2026-12-21T17:58:39.095050+00:00"
     }
   },
   {
@@ -63708,8 +63949,8 @@
       "formatted_id": "26.4819",
       "type_id": "6",
       "type_name": "Postulat",
-      "curia_rank": 371,
-      "fetched_at": "2026-12-20T19:22:57.178929+00:00"
+      "curia_rank": 372,
+      "fetched_at": "2026-12-21T17:58:39.722334+00:00"
     }
   },
   {
@@ -63808,8 +64049,8 @@
       "formatted_id": "26.4818",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 372,
-      "fetched_at": "2026-12-20T19:22:57.738503+00:00"
+      "curia_rank": 373,
+      "fetched_at": "2026-12-21T17:58:40.314668+00:00"
     }
   },
   {
@@ -63922,8 +64163,8 @@
       "formatted_id": "26.4817",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 373,
-      "fetched_at": "2026-12-20T19:22:58.439708+00:00"
+      "curia_rank": 374,
+      "fetched_at": "2026-12-21T17:58:40.926505+00:00"
     }
   },
   {
@@ -64102,13 +64343,13 @@
       "formatted_id": "26.4816",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 374,
-      "fetched_at": "2026-12-20T19:22:58.941583+00:00"
+      "curia_rank": 375,
+      "fetched_at": "2026-12-21T17:58:41.525037+00:00"
     }
   },
   {
     "id": 20264815,
-    "updated": "2026-12-18T16:03:38Z",
+    "updated": "2026-12-21T11:19:40Z",
     "additionalIndexing": "2811",
     "affairType": {
       "abbreviation": "Ip.",
@@ -64351,13 +64592,13 @@
       "formatted_id": "26.4815",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 375,
-      "fetched_at": "2026-12-20T19:22:59.465262+00:00"
+      "curia_rank": 376,
+      "fetched_at": "2026-12-21T17:58:42.138036+00:00"
     }
   },
   {
     "id": 20264814,
-    "updated": "2026-12-18T14:49:07Z",
+    "updated": "2026-12-21T11:20:00Z",
     "additionalIndexing": "1211;28",
     "affairType": {
       "abbreviation": "Ip.",
@@ -64470,8 +64711,8 @@
       "formatted_id": "26.4814",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 376,
-      "fetched_at": "2026-12-20T19:23:00.039669+00:00"
+      "curia_rank": 377,
+      "fetched_at": "2026-12-21T17:58:42.814424+00:00"
     }
   },
   {
@@ -64582,8 +64823,8 @@
       "formatted_id": "26.4813",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 377,
-      "fetched_at": "2026-12-20T19:23:00.546610+00:00"
+      "curia_rank": 378,
+      "fetched_at": "2026-12-21T17:58:43.386154+00:00"
     }
   },
   {
@@ -64694,8 +64935,8 @@
       "formatted_id": "26.4812",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 378,
-      "fetched_at": "2026-12-20T19:23:01.233853+00:00"
+      "curia_rank": 379,
+      "fetched_at": "2026-12-21T17:58:44.130973+00:00"
     }
   },
   {
@@ -64886,8 +65127,8 @@
       "formatted_id": "26.4811",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 379,
-      "fetched_at": "2026-12-20T19:23:01.819293+00:00"
+      "curia_rank": 380,
+      "fetched_at": "2026-12-21T17:58:44.740759+00:00"
     }
   },
   {
@@ -65088,8 +65329,8 @@
       "formatted_id": "26.4810",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 380,
-      "fetched_at": "2026-12-20T19:23:02.422050+00:00"
+      "curia_rank": 381,
+      "fetched_at": "2026-12-21T17:58:45.341899+00:00"
     }
   },
   {
@@ -65200,8 +65441,8 @@
       "formatted_id": "26.4809",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 381,
-      "fetched_at": "2026-12-20T19:23:03.070440+00:00"
+      "curia_rank": 382,
+      "fetched_at": "2026-12-21T17:58:45.911332+00:00"
     }
   },
   {
@@ -65312,13 +65553,13 @@
       "formatted_id": "26.4808",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 382,
-      "fetched_at": "2026-12-20T19:23:03.624560+00:00"
+      "curia_rank": 383,
+      "fetched_at": "2026-12-21T17:58:46.486022+00:00"
     }
   },
   {
     "id": 20264807,
-    "updated": "2026-12-15T09:16:03Z",
+    "updated": "2026-12-21T16:40:11Z",
     "additionalIndexing": "24;2446",
     "affairType": {
       "abbreviation": "Ip.",
@@ -65401,19 +65642,26 @@
     "texts": [
       {
         "type": {
+          "id": 5,
+          "name": "Eingereichter Text"
+        },
+        "value": "<p>Im Zusammenhang mit der Mitteilung der Eidgenössischen Finanzmarktaufsicht (FINMA) vom November betreffend die Aufsicht über die Versicherungsvermittlerinnen und -vermittler bitte ich den Bundesrat, die folgenden Fragen zu beantworten:</p><ol><li>Gemäss Artikel 5a der Allgemeinen Gebührenverordnung lädt die federführende Verwaltungseinheit bei der Vorbereitung von Anträgen zur Änderung von Gebührenregelungen die Preisüberwachung zur Stellungnahme ein. Der Preisüberwacher hat sich im SonntagsBlick vom 29.&nbsp;November 2026 jedoch dahingehend geäussert, dass ihn die FINMA im vorliegenden Fall nicht konsultiert hat. Trifft das zu? Falls ja, wie beurteilt der Bundesrat die Rechtmässigkeit dieses Vorgehens?</li><li>Wie setzen sich die Aufsichtskosten der FINMA im Bereich der Versicherungsvermittlung seit 2024 zusammen, aufgeschlüsselt nach Personal-, Sach-, Informatik- und Registerführungskosten, Kosten für Enforcement-Verfahren und dem Anteil der Gemeinkosten?</li><li>Gemäss der Antwort des Bundesrats auf die Fragen&nbsp;26.8131 und 26.8143 sind derzeit rund 35&nbsp;Vollzeitstellen mit der Registrierung und Aufsicht der Versicherungsvermittler befasst.&nbsp;Wie hat sich der Personalbestand in diesem Bereich entwickelt?</li><li>In ihrer Jahresrechnung&nbsp;2025 nennt die FINMA für den Bereich Versicherungsvermittlung einen Aufwand von 12&nbsp;174&nbsp;000 Franken. Wie hat sich dieser Betrag seit 2024 entwickelt? Sind diese Kosten proportional zum Personalbestand gestiegen? Falls nein, warum nicht?</li><li>Warum wird eine identische jährliche Aufsichtsabgabe sowohl von den juristischen Personen als auch ihren Mitarbeitenden erhoben, die eine Vermittlungstätigkeit ausüben, wenn doch die wichtigsten regulatorischen Pflichten zentral auf Unternehmensstufe erfüllt werden?</li><li>Welche Schritte plant der Bundesrat, um die Aufsichtskosten nachhaltig zu senken, insbesondere durch organisatorische Massnahmen, die Digitalisierung oder allenfalls eine risikoorientierte Aufsicht?</li></ol>"
+      },
+      {
+        "type": {
           "id": 1,
           "name": "Titel des Geschäftes"
         },
-        "value": "Titel folgt"
+        "value": "Massive Erhöhung der FINMA-Aufsichtsabgabe für ungebundene Versicherungsvermittlerinnen und -vermittler"
       }
     ],
-    "title": "Titel folgt",
+    "title": "Massive Erhöhung der FINMA-Aufsichtsabgabe für ungebundene Versicherungsvermittlerinnen und -vermittler",
     "_site": {
       "formatted_id": "26.4807",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 383,
-      "fetched_at": "2026-12-20T19:23:04.118166+00:00"
+      "curia_rank": 384,
+      "fetched_at": "2026-12-21T17:58:47.070743+00:00"
     }
   },
   {
@@ -65524,8 +65772,8 @@
       "formatted_id": "26.4806",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 384,
-      "fetched_at": "2026-12-20T19:23:04.635156+00:00"
+      "curia_rank": 385,
+      "fetched_at": "2026-12-21T17:58:47.696821+00:00"
     }
   },
   {
@@ -65636,8 +65884,8 @@
       "formatted_id": "26.4805",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 385,
-      "fetched_at": "2026-12-20T19:23:05.190470+00:00"
+      "curia_rank": 386,
+      "fetched_at": "2026-12-21T17:58:48.301494+00:00"
     }
   },
   {
@@ -65748,8 +65996,8 @@
       "formatted_id": "26.4804",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 386,
-      "fetched_at": "2026-12-20T19:23:05.692023+00:00"
+      "curia_rank": 387,
+      "fetched_at": "2026-12-21T17:58:48.904105+00:00"
     }
   },
   {
@@ -65848,13 +66096,13 @@
       "formatted_id": "26.4803",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 387,
-      "fetched_at": "2026-12-20T19:23:06.252409+00:00"
+      "curia_rank": 388,
+      "fetched_at": "2026-12-21T17:58:49.604587+00:00"
     }
   },
   {
     "id": 20264802,
-    "updated": "2026-12-15T09:11:22Z",
+    "updated": "2026-12-21T16:39:50Z",
     "additionalIndexing": "55;2841;10",
     "affairType": {
       "abbreviation": "Ip.",
@@ -65949,19 +66197,33 @@
     "texts": [
       {
         "type": {
+          "id": 6,
+          "name": "Begründung"
+        },
+        "value": "<p>--</p>"
+      },
+      {
+        "type": {
+          "id": 5,
+          "name": "Eingereichter Text"
+        },
+        "value": "<p>Fludioxonil wurde von der Europäischen Behörde für Lebensmittelsicherheit (EFSA) als endokriner Disruptor eingestuft, und der oberste Verwaltungsgerichtshof für Handel und Industrie der Niederlande (CBb) hat in einem Urteil vom 11.&nbsp;August 2026 festgehalten, dass Fludioxonil schädliche Auswirkungen auf den Menschen hat und die Exposition nicht vernachlässigbar ist. Als Folge davon haben die niederländischen Behörden die Zulassung eines Pflanzenschutzmittels, das Fludioxonil enthält, widerrufen.</p><p>Des Weiteren hat der Gerichtshof der Europäischen Union (EuGH) in seinem <a href=\"https://che01.safelinks.protection.outlook.com/?url=https%3A%2F%2Finfocuria.curia.europa.eu%2Ftabs%2Faffair%3Fsort%3DAFF_NUM-DESC%26searchTerm%3D%252522C%25252D308%25252F22%252522%26publishedId%3DC-308%252F22&amp;data=05%7C02%7Craphael.mahaim%40parl.ch%7C036c79390f7d4366901208df5775aed8%7C0cf3ddc638a5480885f1cae22925a1b0%7C0%7C0%7C639325835104036895%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=JrxRKyYKNhTEUHY8iIXj1aMEOJPzhxZ3Trk61Cfz17Y%3D&amp;reserved=0\"><u>Urteil&nbsp;C-308/22 vom 25.&nbsp;April 2024</u></a> bestimmt, dass die Zulassungsbehörden die endokrinschädigenden Auswirkungen auf der Grundlage von zum Zeitpunkt der Prüfung verfügbaren einschlägigen und zuverlässigen wissenschaftlichen und technischen Erkenntnissen berücksichtigen müssen.</p><p>In der Schweiz ist Fludioxonil nach wie vor zugelassen. Gemäss dem <a href=\"https://che01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.dashboard.blv.admin.ch%2Fnutrition%2Ffood-safety%2Fpesticide-residues&amp;data=05%7C02%7Craphael.mahaim%40parl.ch%7C036c79390f7d4366901208df5775aed8%7C0cf3ddc638a5480885f1cae22925a1b0%7C0%7C0%7C639325835104078856%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=thd25FtYKuvAmV94d3YZy8BoXT%2FtnvCGoURbLiyJq2Y%3D&amp;reserved=0\"><u>Monitoring der Rückstände von Pflanzenschutzmitteln</u></a> durch das Bundesamt für Lebensmittelsicherheit und Veterinärwesen ist es in 8&nbsp;Prozent der Proben und in 42&nbsp;Prozent der untersuchten Erdbeeren enthalten. In der EU wurde die Zulassung bis zum 30.&nbsp;September 2027 verlängert. Zurzeit ist der Entscheid betreffend eine erneute Zulassung hängig.</p><p>&nbsp;</p><p>Ich bitte den Bundesrat, die folgenden Fragen zu beantworten:</p><p>1.&nbsp;Wie hat der Bundesrat das Risiko, dass die Bevölkerung (insbesondere schwangere Frauen und Kinder) gegenüber Fludioxonil-Rückständen exponiert ist – namentlich durch den Erdbeerkonsum – evaluiert? Sind bei den Höchstmengen für die Rückstände die endokrinschädigenden Auswirkungen berücksichtigt?</p><p>2. Sind die schweizerischen Zulassungsbehörden nach schweizerischem Recht verpflichtet, bei einer Überprüfung die neusten einschlägigen wissenschaftlichen und technischen Erkenntnisse zu berücksichtigen? Wie wird die Rechtsprechung des EuGH (Urteil C-308/22) in der Schweizer Praxis berücksichtigt?</p><p>3. Welche Kriterien wendet die Schweiz bei der Zulassung von endokrinen Disruptoren an, und sind sie vergleichbar mit jenen der EU (vernachlässigbare Exposition)?</p><p>4. Werden die Produkte auf Fludioxonil-Basis überprüft? Falls ja, wann? Beabsichtigt der Bundesrat, den Entscheid der EU abzuwarten, oder wird er unabhängig davon tätig? Falls nein, warum nicht?</p><p>5. Es ist vorgesehen, dass die Schweiz die Zulassungen für Wirkstoffe aus bestimmten EU-Ländern übernimmt. Was ist vorgesehen, falls eines dieser EU-Länder die Zulassung eines Stoffs widerruft?</p>"
+      },
+      {
+        "type": {
           "id": 1,
           "name": "Titel des Geschäftes"
         },
-        "value": "Titel folgt"
+        "value": "Endokrine Disruptoren in Pflanzenschutzmitteln: Berücksichtigt die Schweiz die neusten wissenschaftlichen Erkenntnisse?"
       }
     ],
-    "title": "Titel folgt",
+    "title": "Endokrine Disruptoren in Pflanzenschutzmitteln: Berücksichtigt die Schweiz die neusten wissenschaftlichen Erkenntnisse?",
     "_site": {
       "formatted_id": "26.4802",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 388,
-      "fetched_at": "2026-12-20T19:23:06.751028+00:00"
+      "curia_rank": 389,
+      "fetched_at": "2026-12-21T17:58:50.216203+00:00"
     }
   },
   {
@@ -66086,8 +66348,8 @@
       "formatted_id": "26.4801",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 389,
-      "fetched_at": "2026-12-20T19:23:07.323270+00:00"
+      "curia_rank": 390,
+      "fetched_at": "2026-12-21T17:58:50.954907+00:00"
     }
   },
   {
@@ -66198,8 +66460,8 @@
       "formatted_id": "26.4800",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 390,
-      "fetched_at": "2026-12-20T19:23:07.798602+00:00"
+      "curia_rank": 391,
+      "fetched_at": "2026-12-21T17:58:51.543019+00:00"
     }
   },
   {
@@ -66310,8 +66572,8 @@
       "formatted_id": "26.4799",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 391,
-      "fetched_at": "2026-12-20T19:23:08.300586+00:00"
+      "curia_rank": 392,
+      "fetched_at": "2026-12-21T17:58:52.162973+00:00"
     }
   },
   {
@@ -66422,8 +66684,8 @@
       "formatted_id": "26.4798",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 392,
-      "fetched_at": "2026-12-20T19:23:08.794371+00:00"
+      "curia_rank": 393,
+      "fetched_at": "2026-12-21T17:58:52.738774+00:00"
     }
   },
   {
@@ -66536,8 +66798,8 @@
       "formatted_id": "26.4797",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 393,
-      "fetched_at": "2026-12-20T19:23:09.293825+00:00"
+      "curia_rank": 394,
+      "fetched_at": "2026-12-21T17:58:53.390712+00:00"
     }
   },
   {
@@ -66655,8 +66917,8 @@
       "formatted_id": "26.4796",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 394,
-      "fetched_at": "2026-12-20T19:23:09.903416+00:00"
+      "curia_rank": 395,
+      "fetched_at": "2026-12-21T17:58:53.982813+00:00"
     }
   },
   {
@@ -66847,8 +67109,8 @@
       "formatted_id": "26.4795",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 395,
-      "fetched_at": "2026-12-20T19:23:10.408417+00:00"
+      "curia_rank": 396,
+      "fetched_at": "2026-12-21T17:58:54.571258+00:00"
     }
   },
   {
@@ -66973,8 +67235,8 @@
       "formatted_id": "26.4794",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 396,
-      "fetched_at": "2026-12-20T19:23:10.904281+00:00"
+      "curia_rank": 397,
+      "fetched_at": "2026-12-21T17:58:55.280983+00:00"
     }
   },
   {
@@ -67099,13 +67361,13 @@
       "formatted_id": "26.4793",
       "type_id": "8",
       "type_name": "Interpellation",
-      "curia_rank": 397,
-      "fetched_at": "2026-12-20T19:23:11.497200+00:00"
+      "curia_rank": 398,
+      "fetched_at": "2026-12-21T17:58:55.949554+00:00"
     }
   },
   {
     "id": 20264792,
-    "updated": "2026-12-18T14:49:38Z",
+    "updated": "2026-12-21T11:20:21Z",
     "additionalIndexing": "1221;12",
     "affairType": {
       "abbreviation": "Mo.",
@@ -67375,8 +67637,8 @@
       "formatted_id": "26.4792",
       "type_id": "5",
       "type_name": "Motion",
-      "curia_rank": 398,
-      "fetched_at": "2026-12-20T19:23:12.067834+00:00"
+      "curia_rank": 399,
+      "fetched_at": "2026-12-21T17:58:56.621286+00:00"
     }
   },
   {
@@ -67494,8 +67756,8 @@
       "formatted_id": "26.1074",
       "type_id": "18",
       "type_name": "Anfrage",
-      "curia_rank": 399,
-      "fetched_at": "2026-12-20T19:23:12.585652+00:00"
+      "curia_rank": 400,
+      "fetched_at": "2026-12-21T17:58:57.246708+00:00"
     }
   },
   {
