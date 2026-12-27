@@ -1,3 +1,4 @@
+from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
 import requests
 import json
@@ -34,40 +35,68 @@ def hole_aktuelle_geschaefte():
             url = f"{CURIA_URL}#k=#s={start}#l=1033"
             responses = []
 
+            events = []
+            def path_of(url):
+                parts = urlsplit(url)
+                return (parts.hostname or "") + parts.path[:150]
+
             def handle_response(response):
+                if response.request.resource_type in ("document", "xhr", "fetch") or response.status >= 400:
+                    events.append(f"HTTP {response.status} {path_of(response.url)}")
                 if "ProcessQuery" in response.url:
                     try:
                         responses.append(response.text())
-                    except Exception:
-                        pass
+                    except Exception as exc:
+                        events.append(f"ProcessQuery Lesefehler: {type(exc).__name__} {str(exc)[:160]}")
+
+            def failed(request):
+                events.append(f"Fehlgeschlagen: {path_of(request.url)} {request.failure}")
+
+            def js_error(error):
+                events.append(f"JavaScript: {str(error)[:180]}")
+
+            def diagnose():
+                print(f"DIAGNOSE Curia Vista Seite {seite + 1}", flush=True)
+                print("Ziel:", path_of(page.url))
+                print("ProcessQuery-Antworten:", len(responses))
+                for event in events[:30]:
+                    print(" ", event)
+                try:
+                    print("Titel:", page.title())
+                    body = page.locator("body").inner_text(timeout=3000)
+                    print("Seiteninhalt:", " ".join(body.split())[:1200])
+                except Exception as exc:
+                    print("Seiteninhalt nicht lesbar:", type(exc).__name__)
+                print("ENDE DIAGNOSE", flush=True)
 
             page.on("response", handle_response)
-
-            print(f"Curia Vista Seite {seite + 1}/{anzahl_seiten} (Treffer ab {start}) ...")
-            page.goto(url, wait_until="networkidle", timeout=60000)
-            page.wait_for_timeout(1200)
+            page.on("requestfailed", failed)
+            page.on("pageerror", js_error)
+            print(f"Curia Vista Seite {seite + 1}/{anzahl_seiten} (Treffer ab {start}) ...", flush=True)
+            try:
+                page.goto(url, wait_until="networkidle", timeout=60000)
+                page.wait_for_timeout(1200)
+                if seite == 0 and not responses:
+                    print("Noch keine ProcessQuery-Antwort. Warte bis zu 10 Sekunden zusätzlich.")
+                    for _ in range(20):
+                        page.wait_for_timeout(500)
+                        if responses:
+                            print("Verspätete Antwort eingetroffen.")
+                            break
+                if seite == 0 or (not responses and seite < 3):
+                    diagnose()
+            except Exception:
+                diagnose()
+                raise
+            finally:
+                page.remove_listener("response", handle_response)
+                page.remove_listener("requestfailed", failed)
+                page.remove_listener("pageerror", js_error)
 
             if not responses:
                 print(f"Warnung: Seite {seite + 1} lieferte keine Daten.")
-                page.remove_listener("response", handle_response)
                 continue
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-            
-
-            
             affairs = []
 
             def extrahiere(obj):
@@ -151,8 +180,6 @@ def hole_aktuelle_geschaefte():
                     break
 
             print(f"  {neu_auf_seite} Geschäfte gefunden")
-            page.remove_listener("response", handle_response)
-
             if len(alle) >= ANZAHL_AKTUALISIEREN:
                 break
 
