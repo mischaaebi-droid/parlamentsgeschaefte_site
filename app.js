@@ -155,7 +155,7 @@ function getPreview(html) {
 }
 
 function parliamentUrl(a) {
-  const n = getNumber(a);
+  const n = a.id;
   return `https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=${encodeURIComponent(n)}`;
 }
 
